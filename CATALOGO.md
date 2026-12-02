@@ -10,6 +10,47 @@ Dal brief al concept: programma, distribuzione, pianta, sezione, prospetti, inte
 
 Plugin: `progettazione-tipologie@architettura-skill`
 
+### Skill (36)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`analisi-sito`](skills/analisi-sito) | Analisi sito | Cosa decide il sito prima che si disegni |
+| [`analisi-viste`](skills/analisi-viste) | Analisi viste | Cosa vede ogni locale, chi lo vede e come proteggerlo |
+| [`confronto-opzioni`](skills/confronto-opzioni) | Confronto opzioni | Un confronto affiancato tra opzioni per una decisione reale |
+| [`critica-per-riferimenti`](skills/critica-per-riferimenti) | Critica per riferimenti | Critica il progetto con i principi dei riferimenti che scegli |
+| [`critica-progetto`](skills/critica-progetto) | Critica progetto | Una critica strutturata su sei assi, confrontabile tra versioni |
+| [`diagramma-distribuzione-piani`](skills/diagramma-distribuzione-piani) | Diagramma distribuzione piani | Impila il programma su ciò che piano e nucleo possono contenere |
+| [`lettura-programma-funzionale`](skills/lettura-programma-funzionale) | Lettura programma funzionale | Su cosa poggiano i numeri di un programma funzionale |
+| [`lettura-schizzo`](skills/lettura-schizzo) | Lettura schizzo | Cosa impegna uno schizzo, un plastico o un render |
+| [`matrice-adiacenze`](skills/matrice-adiacenze) | Matrice adiacenze | La matrice nasce da chi si sposta davvero, non da chi vuole stare vicino |
+| [`misurazione-superfici`](skills/misurazione-superfici) | Misurazione superfici | Quale superficie si usa, cosa ci rientra e come si calcola |
+| [`progetto-ampliamento`](skills/progetto-ampliamento) | Progetto ampliamento | Come il nuovo incontra l'esistente: giunto, quote, involucro, norme |
+| [`progetto-arredi-su-misura`](skills/progetto-arredi-su-misura) | Progetto arredi su misura | Dettaglia gli arredi fissi perché si possano preventivare e appendere |
+| [`progetto-bagno`](skills/progetto-bagno) | Progetto bagno | Imposta un bagno attorno alla colonna di scarico e alla porta |
+| [`progetto-cucina`](skills/progetto-cucina) | Progetto cucina | Imposta una cucina sul lavoro che vi si svolge e sugli impianti |
+| [`progetto-ingresso`](skills/progetto-ingresso) | Progetto ingresso | L'ingresso come sequenza dalla strada alla seconda porta |
+| [`progetto-interni`](skills/progetto-interni) | Progetto interni | Cosa devono fare gli interni, ambiente per ambiente, prima dei dettagli |
+| [`progetto-nucleo-distributivo`](skills/progetto-nucleo-distributivo) | Progetto nucleo distributivo | Somma il nucleo con le tue dimensioni e verifica la quota di piano che occupa |
+| [`progetto-tramezzi`](skills/progetto-tramezzi) | Progetto tramezzi | Stratigrafia di una partizione interna e dove deve arrivare |
+| [`programma-spazi`](skills/programma-spazi) | Programma spazi | Locali, superfici obiettivo e progettate, e come cambiano |
+| [`relazione-illustrativa`](skills/relazione-illustrativa) | Relazione illustrativa | Racconta il progetto a chi non era nella stanza |
+| [`revisione-brief`](skills/revisione-brief) | Revisione brief e DIP | Trova lacune, contraddizioni e assunzioni del brief o del DIP |
+| [`revisione-pianta`](skills/revisione-pianta) | Revisione pianta | Cosa c'è, cosa manca e cosa implica una pianta |
+| [`revisione-prospetti`](skills/revisione-prospetti) | Revisione prospetti | Cosa decide un prospetto e cosa nasconde la proiezione |
+| [`revisione-security`](skills/revisione-security) | Revisione security | Leggi la pianta per come verrà usata male |
+| [`revisione-sezione`](skills/revisione-sezione) | Revisione sezione | Cosa risolve una sezione e cosa disegna attorno |
+| [`ricerca-riferimenti`](skills/ricerca-riferimenti) | Ricerca riferimenti | Trova riferimenti per un concetto o una condizione, con fonte |
+| [`riconciliazione-budget`](skills/riconciliazione-budget) | Riconciliazione budget | Chiudi il divario tra programma e budget e dai un prezzo a ciò che si taglia |
+| [`rilievo-stato-di-fatto`](skills/rilievo-stato-di-fatto) | Rilievo stato di fatto | Registra cosa c'è davvero, e segna ciò che non hai verificato |
+| [`sito-progetto-builder`](skills/sito-progetto-builder) | Sito progetto builder | Da PDF o immagini a una pagina web da inviare con un link |
+| [`studio-allestimento`](skills/studio-allestimento) | Studio allestimento | Inserisci un programma in un involucro costruito da altri |
+| [`studio-concept`](skills/studio-concept) | Studio concept | Trova l'idea che organizza davvero il progetto e mettila alla prova |
+| [`studio-fasi-esecutive`](skills/studio-fasi-esecutive) | Studio fasi esecutive | Fasi di cantiere attorno a un edificio che resta aperto |
+| [`studio-illuminazione-naturale`](skills/studio-illuminazione-naturale) | Studio illuminazione naturale | Fin dove arriva la luce naturale e quali locali restano bui |
+| [`studio-ombre`](skills/studio-ombre) | Studio ombre | Angoli solari e ombre portate per massa, data e luogo |
+| [`studio-percorsi`](skills/studio-percorsi) | Studio percorsi | Segui ogni percorso e trova dove due flussi si incontrano senza dover |
+| [`verifica-capacita-lotto`](skills/verifica-capacita-lotto) | Verifica capacità lotto | I conti su quanto si costruisce sul lotto con i tuoi limiti |
+
 ## Normativa, urbanistica e sicurezza
 
 Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.
@@ -63,11 +104,66 @@ Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predi
 
 Plugin: `strutture-impianti@architettura-skill`
 
+### Skill (18)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`bilancio-potenze-quadro`](skills/bilancio-potenze-quadro) | Bilancio potenze quadro | Potenza installata e richiesta con i tuoi coefficienti |
+| [`dimensionamento-canali`](skills/dimensionamento-canali) | Dimensionamento canali | Sezione e ingombro di un canale dalla portata e dai limiti che fissi |
+| [`lettura-relazione-calcolo`](skills/lettura-relazione-calcolo) | Lettura relazione di calcolo | Leggi un calcolo per i dati di ingresso, non per l'aritmetica |
+| [`lettura-scheda-tecnica`](skills/lettura-scheda-tecnica) | Lettura scheda tecnica | Cosa l'edificio deve dare a un'apparecchiatura o a un prodotto |
+| [`lettura-tabelle-consulenti`](skills/lettura-tabelle-consulenti) | Lettura tabelle consulenti | Cosa significa per l'architettura una tabella del consulente |
+| [`predimensionamento-trave`](skills/predimensionamento-trave) | Predimensionamento trave | Altezza indicativa di una trave in acciaio, legno o c.a. |
+| [`progetto-ascensore`](skills/progetto-ascensore) | Progetto ascensore | Spazio per vano, fossa, testata e macchina, prima della scelta del modello |
+| [`progetto-cabina-elettrica`](skills/progetto-cabina-elettrica) | Progetto cabina elettrica | Locale quadri o cabina MT attorno agli spazi che non si possono occupare |
+| [`progetto-centrale-termica`](skills/progetto-centrale-termica) | Progetto centrale termica | Locale per impianti meccanici: macchine, aria e via d'uscita |
+| [`progetto-controsoffitto`](skills/progetto-controsoffitto) | Progetto controsoffitto | Fissa la quota del controsoffitto da ciò che deve passare sopra |
+| [`progetto-isolamento-acustico`](skills/progetto-isolamento-acustico) | Progetto isolamento acustico | Separazione acustica dove le trasmissioni laterali decidono il risultato |
+| [`progetto-ventilazione`](skills/progetto-ventilazione) | Progetto ventilazione | Portate d'aria esterna per zona dalla tabella che fornisci |
+| [`revisione-attraversamenti`](skills/revisione-attraversamenti) | Revisione attraversamenti | Trova ogni foro in un elemento con prestazione e dì cosa lo chiude |
+| [`revisione-impianti`](skills/revisione-impianti) | Revisione impianti | Leggi il progetto impianti per spazi, percorsi e conflitti |
+| [`revisione-tavole-consulenti`](skills/revisione-tavole-consulenti) | Revisione tavole consulenti | Leggi le tavole di un consulente contro l'architettonico |
+| [`revisione-tavole-strutturali`](skills/revisione-tavole-strutturali) | Revisione tavole strutturali | Leggi il progetto strutturale dal lato dell'architetto |
+| [`verifica-pilastro`](skills/verifica-pilastro) | Verifica pilastro | Verifica indicativa di un pilastro compresso con i valori della norma |
+| [`verifica-plinto`](skills/verifica-plinto) | Verifica plinto | Ingombro indicativo di un plinto con la resistenza della tua relazione |
+
 ## Involucro, energia e sostenibilità
 
 Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.
 
 Plugin: `involucro-energia@architettura-skill`
+
+### Skill (27)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`bonus-edilizi-tracker`](skills/bonus-edilizi-tracker) | Bonus edilizi tracker | Requisiti, documenti e scadenze degli incentivi, con le regole vigenti |
+| [`cam-edilizia-tracker`](skills/cam-edilizia-tracker) | CAM edilizia tracker | Criteri Ambientali Minimi: criterio, elaborato e mezzo di verifica |
+| [`carbonio-incorporato-tracker`](skills/carbonio-incorporato-tracker) | Carbonio incorporato tracker | Carbonio incorporato per fase con i fattori che fornisci |
+| [`checklist-involucro`](skills/checklist-involucro) | Checklist involucro | La checklist dell'involucro per la fase e i sistemi che hai |
+| [`confronto-involucro`](skills/confronto-involucro) | Confronto involucro | Confronta due versioni di una stratigrafia e dai un prezzo al cambiamento |
+| [`continuita-strati-involucro`](skills/continuita-strati-involucro) | Continuità strati involucro | Segui acqua, aria, vapore e isolamento lungo la sezione e trova le rotture |
+| [`diagnosi-infiltrazioni`](skills/diagnosi-infiltrazioni) | Diagnosi infiltrazioni | Capisci di quale acqua si tratta prima di aprire qualcosa |
+| [`leed-tracker`](skills/leed-tracker) | LEED tracker | Scorecard LEED con punteggio e livello previsto |
+| [`lettura-ape`](skills/lettura-ape) | Lettura APE | Cosa dice, e cosa non dice, un attestato di prestazione energetica |
+| [`manutenzione-facciate`](skills/manutenzione-facciate) | Manutenzione facciate | Come ogni faccia sarà raggiunta, pulita e sostituita |
+| [`modulo-facciata`](skills/modulo-facciata) | Modulo facciata | Dividi il prospetto in pannelli e gestisci i resti, opzione per opzione |
+| [`passivhaus-casaclima-tracker`](skills/passivhaus-casaclima-tracker) | Passivhaus e CasaClima tracker | Prestazioni modellate contro i criteri del protocollo scelto |
+| [`posa-serramento`](skills/posa-serramento) | Posa serramento | Nodo del serramento nell'ordine in cui si posa |
+| [`progetto-balcone`](skills/progetto-balcone) | Progetto balcone | Struttura, acqua e isolamento oltre la parete, senza perderne nessuno |
+| [`progetto-copertura`](skills/progetto-copertura) | Progetto copertura | Pacchetto di copertura e strati di controllo che non può far asciugare |
+| [`progetto-giunti`](skills/progetto-giunti) | Progetto giunti | Colloca i giunti e porta gli strati attraverso un'apertura che si muove |
+| [`progetto-involucro`](skills/progetto-involucro) | Progetto involucro | Decidi cosa deve essere ogni faccia prima di dettagliarne una |
+| [`progetto-parapetto-copertura`](skills/progetto-parapetto-copertura) | Progetto parapetto di copertura | Il bordo della copertura piana, l'angolo che perde di più |
+| [`progetto-parete-esterna`](skills/progetto-parete-esterna) | Progetto parete esterna | Componi una parete esterna e posiziona i suoi quattro strati di controllo |
+| [`progetto-strutture-interrate`](skills/progetto-strutture-interrate) | Progetto strutture interrate | Pareti e platee contro terra: prima l'acqua, poi il resto |
+| [`relazione-legge-10`](skills/relazione-legge-10) | Relazione Legge 10 | Organizza la relazione energetica: schema, verifiche e dati da fornire |
+| [`revisione-facciata-continua`](skills/revisione-facciata-continua) | Revisione facciata continua | Cosa controllare nei costruttivi di una facciata continua |
+| [`revisione-stratigrafia`](skills/revisione-stratigrafia) | Revisione stratigrafia | Leggi una stratigrafia altrui e dì cosa non fa |
+| [`smaltimento-acque-copertura`](skills/smaltimento-acque-copertura) | Smaltimento acque di copertura | Togli l'acqua dalla copertura e dì dove va se un bocchettone si ostruisce |
+| [`strategia-decarbonizzazione`](skills/strategia-decarbonizzazione) | Strategia di decarbonizzazione | Un percorso pluriennale verso emissioni più basse per edificio o patrimonio |
+| [`tenuta-aria-tracker`](skills/tenuta-aria-tracker) | Tenuta all'aria tracker | Un obiettivo di tenuta all'aria dal capitolato al Blower Door Test |
+| [`verifica-condensa`](skills/verifica-condensa) | Verifica condensa | Profilo di temperatura e vapore e punto di condensa nella stratigrafia |
 
 ## Elaborati, appalto e direzione lavori
 

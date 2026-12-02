@@ -20,44 +20,125 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Tutto il catalogo per la professione di architetto in Italia: 36 skill, 0 agenti e 0 comandi.",
+      "description": "Tutto il catalogo per la professione di architetto in Italia: 117 skill, 0 agenti e 0 comandi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/",
       "skills": [
         "./skills/accessibilita-lotto",
         "./skills/affollamento",
+        "./skills/analisi-sito",
+        "./skills/analisi-viste",
         "./skills/azioni-neve-vento",
         "./skills/bagno-accessibile",
         "./skills/barriere-architettoniche-tracker",
+        "./skills/bilancio-potenze-quadro",
+        "./skills/bonus-edilizi-tracker",
+        "./skills/cam-edilizia-tracker",
+        "./skills/carbonio-incorporato-tracker",
+        "./skills/checklist-involucro",
         "./skills/compartimentazione",
+        "./skills/confronto-involucro",
+        "./skills/confronto-opzioni",
+        "./skills/continuita-strati-involucro",
         "./skills/controllo-puntuale-norma",
+        "./skills/critica-per-riferimenti",
+        "./skills/critica-progetto",
+        "./skills/diagnosi-infiltrazioni",
+        "./skills/diagramma-distribuzione-piani",
+        "./skills/dimensionamento-canali",
         "./skills/distanze-legali",
+        "./skills/leed-tracker",
+        "./skills/lettura-ape",
         "./skills/lettura-norma",
         "./skills/lettura-norma-uni",
         "./skills/lettura-prg-comunale",
+        "./skills/lettura-programma-funzionale",
         "./skills/lettura-provvedimento-ente",
         "./skills/lettura-relazione-asseverata",
+        "./skills/lettura-relazione-calcolo",
+        "./skills/lettura-scheda-tecnica",
+        "./skills/lettura-schizzo",
+        "./skills/lettura-tabelle-consulenti",
+        "./skills/manutenzione-facciate",
+        "./skills/matrice-adiacenze",
+        "./skills/misurazione-superfici",
+        "./skills/modulo-facciata",
         "./skills/parametri-sismici",
+        "./skills/passivhaus-casaclima-tracker",
         "./skills/permesso-in-deroga-builder",
         "./skills/piano-attuativo-tracker",
+        "./skills/posa-serramento",
         "./skills/pratica-antincendio",
+        "./skills/predimensionamento-trave",
         "./skills/profilo-normativo",
+        "./skills/progetto-ampliamento",
+        "./skills/progetto-arredi-su-misura",
+        "./skills/progetto-ascensore",
+        "./skills/progetto-bagno",
+        "./skills/progetto-balcone",
+        "./skills/progetto-cabina-elettrica",
+        "./skills/progetto-centrale-termica",
+        "./skills/progetto-controsoffitto",
+        "./skills/progetto-copertura",
+        "./skills/progetto-cucina",
         "./skills/progetto-esodo",
+        "./skills/progetto-giunti",
+        "./skills/progetto-ingresso",
+        "./skills/progetto-interni",
+        "./skills/progetto-involucro",
+        "./skills/progetto-isolamento-acustico",
+        "./skills/progetto-nucleo-distributivo",
+        "./skills/progetto-parapetto-copertura",
         "./skills/progetto-parcheggi",
+        "./skills/progetto-parete-esterna",
         "./skills/progetto-scala",
+        "./skills/progetto-strutture-interrate",
+        "./skills/progetto-tramezzi",
+        "./skills/progetto-ventilazione",
+        "./skills/programma-spazi",
         "./skills/quadro-normativo-builder",
+        "./skills/relazione-illustrativa",
+        "./skills/relazione-legge-10",
         "./skills/requisiti-igienico-sanitari",
+        "./skills/revisione-attraversamenti",
+        "./skills/revisione-brief",
+        "./skills/revisione-facciata-continua",
+        "./skills/revisione-impianti",
+        "./skills/revisione-pianta",
         "./skills/revisione-progetto-urbanizzazioni",
+        "./skills/revisione-prospetti",
         "./skills/revisione-relazione-geologica",
         "./skills/revisione-rilievo",
+        "./skills/revisione-security",
+        "./skills/revisione-sezione",
+        "./skills/revisione-stratigrafia",
+        "./skills/revisione-tavole-consulenti",
+        "./skills/revisione-tavole-strutturali",
+        "./skills/ricerca-riferimenti",
+        "./skills/riconciliazione-budget",
+        "./skills/rilievo-stato-di-fatto",
         "./skills/risposta-integrazioni-builder",
         "./skills/sintesi-urbanistica",
+        "./skills/sito-progetto-builder",
+        "./skills/smaltimento-acque-copertura",
         "./skills/soluzione-alternativa-builder",
         "./skills/stato-legittimo",
+        "./skills/strategia-decarbonizzazione",
+        "./skills/studio-allestimento",
+        "./skills/studio-concept",
+        "./skills/studio-fasi-esecutive",
+        "./skills/studio-illuminazione-naturale",
+        "./skills/studio-ombre",
+        "./skills/studio-percorsi",
+        "./skills/tenuta-aria-tracker",
         "./skills/titoli-abilitativi-tracker",
         "./skills/verifica-applicabilita",
+        "./skills/verifica-capacita-lotto",
         "./skills/verifica-citazioni",
+        "./skills/verifica-condensa",
         "./skills/verifica-conformita-progetto",
+        "./skills/verifica-pilastro",
+        "./skills/verifica-plinto",
         "./skills/vincoli-paesaggistici",
         "./skills/zona-climatica"
       ]
@@ -72,9 +153,47 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Progettazione e tipologie: 0 skill, 0 agenti e 0 comandi. Dal brief al concept: programma, distribuzione, pianta, sezione, prospetti, interni e lettura critica del progetto, con i consulenti per tipologia edilizia.",
+      "description": "Progettazione e tipologie: 36 skill, 0 agenti e 0 comandi. Dal brief al concept: programma, distribuzione, pianta, sezione, prospetti, interni e lettura critica del progetto, con i consulenti per tipologia edilizia.",
       "category": "bundle",
-      "homepage": "https://max3007.github.io/architettura-skill/#/area/progettazione"
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/progettazione",
+      "skills": [
+        "./skills/analisi-sito",
+        "./skills/analisi-viste",
+        "./skills/confronto-opzioni",
+        "./skills/critica-per-riferimenti",
+        "./skills/critica-progetto",
+        "./skills/diagramma-distribuzione-piani",
+        "./skills/lettura-programma-funzionale",
+        "./skills/lettura-schizzo",
+        "./skills/matrice-adiacenze",
+        "./skills/misurazione-superfici",
+        "./skills/progetto-ampliamento",
+        "./skills/progetto-arredi-su-misura",
+        "./skills/progetto-bagno",
+        "./skills/progetto-cucina",
+        "./skills/progetto-ingresso",
+        "./skills/progetto-interni",
+        "./skills/progetto-nucleo-distributivo",
+        "./skills/progetto-tramezzi",
+        "./skills/programma-spazi",
+        "./skills/relazione-illustrativa",
+        "./skills/revisione-brief",
+        "./skills/revisione-pianta",
+        "./skills/revisione-prospetti",
+        "./skills/revisione-security",
+        "./skills/revisione-sezione",
+        "./skills/ricerca-riferimenti",
+        "./skills/riconciliazione-budget",
+        "./skills/rilievo-stato-di-fatto",
+        "./skills/sito-progetto-builder",
+        "./skills/studio-allestimento",
+        "./skills/studio-concept",
+        "./skills/studio-fasi-esecutive",
+        "./skills/studio-illuminazione-naturale",
+        "./skills/studio-ombre",
+        "./skills/studio-percorsi",
+        "./skills/verifica-capacita-lotto"
+      ]
     },
     {
       "name": "normativa-urbanistica",
@@ -138,9 +257,29 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Strutture e impianti: 0 skill, 0 agenti e 0 comandi. Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predimensionamenti, cavedi, locali tecnici, acustica e attraversamenti.",
+      "description": "Strutture e impianti: 18 skill, 0 agenti e 0 comandi. Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predimensionamenti, cavedi, locali tecnici, acustica e attraversamenti.",
       "category": "bundle",
-      "homepage": "https://max3007.github.io/architettura-skill/#/area/strutture-impianti"
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/strutture-impianti",
+      "skills": [
+        "./skills/bilancio-potenze-quadro",
+        "./skills/dimensionamento-canali",
+        "./skills/lettura-relazione-calcolo",
+        "./skills/lettura-scheda-tecnica",
+        "./skills/lettura-tabelle-consulenti",
+        "./skills/predimensionamento-trave",
+        "./skills/progetto-ascensore",
+        "./skills/progetto-cabina-elettrica",
+        "./skills/progetto-centrale-termica",
+        "./skills/progetto-controsoffitto",
+        "./skills/progetto-isolamento-acustico",
+        "./skills/progetto-ventilazione",
+        "./skills/revisione-attraversamenti",
+        "./skills/revisione-impianti",
+        "./skills/revisione-tavole-consulenti",
+        "./skills/revisione-tavole-strutturali",
+        "./skills/verifica-pilastro",
+        "./skills/verifica-plinto"
+      ]
     },
     {
       "name": "involucro-energia",
@@ -152,9 +291,38 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Involucro, energia e sostenibilità: 0 skill, 0 agenti e 0 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
+      "description": "Involucro, energia e sostenibilità: 27 skill, 0 agenti e 0 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
       "category": "bundle",
-      "homepage": "https://max3007.github.io/architettura-skill/#/area/involucro-energia"
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/involucro-energia",
+      "skills": [
+        "./skills/bonus-edilizi-tracker",
+        "./skills/cam-edilizia-tracker",
+        "./skills/carbonio-incorporato-tracker",
+        "./skills/checklist-involucro",
+        "./skills/confronto-involucro",
+        "./skills/continuita-strati-involucro",
+        "./skills/diagnosi-infiltrazioni",
+        "./skills/leed-tracker",
+        "./skills/lettura-ape",
+        "./skills/manutenzione-facciate",
+        "./skills/modulo-facciata",
+        "./skills/passivhaus-casaclima-tracker",
+        "./skills/posa-serramento",
+        "./skills/progetto-balcone",
+        "./skills/progetto-copertura",
+        "./skills/progetto-giunti",
+        "./skills/progetto-involucro",
+        "./skills/progetto-parapetto-copertura",
+        "./skills/progetto-parete-esterna",
+        "./skills/progetto-strutture-interrate",
+        "./skills/relazione-legge-10",
+        "./skills/revisione-facciata-continua",
+        "./skills/revisione-stratigrafia",
+        "./skills/smaltimento-acque-copertura",
+        "./skills/strategia-decarbonizzazione",
+        "./skills/tenuta-aria-tracker",
+        "./skills/verifica-condensa"
+      ]
     },
     {
       "name": "appalto-cantiere",
@@ -228,6 +396,50 @@
       ]
     },
     {
+      "name": "analisi-sito",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa decide il sito prima che si disegni",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/analisi-sito",
+      "keywords": [
+        "Contesto",
+        "Fattibilità",
+        "Progetto preliminare"
+      ],
+      "skills": [
+        "./skills/analisi-sito"
+      ]
+    },
+    {
+      "name": "analisi-viste",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa vede ogni locale, chi lo vede e come proteggerlo",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/analisi-viste",
+      "keywords": [
+        "Contesto",
+        "Paesaggio",
+        "Comfort"
+      ],
+      "skills": [
+        "./skills/analisi-viste"
+      ]
+    },
+    {
       "name": "azioni-neve-vento",
       "author": {
         "name": "architettura-skill",
@@ -293,6 +505,116 @@
       ]
     },
     {
+      "name": "bilancio-potenze-quadro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Potenza installata e richiesta con i tuoi coefficienti",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/bilancio-potenze-quadro",
+      "keywords": [
+        "Impianti",
+        "Calcolo",
+        "Energia"
+      ],
+      "skills": [
+        "./skills/bilancio-potenze-quadro"
+      ]
+    },
+    {
+      "name": "bonus-edilizi-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Requisiti, documenti e scadenze degli incentivi, con le regole vigenti",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/bonus-edilizi-tracker",
+      "keywords": [
+        "Incentivi",
+        "Scadenze",
+        "Residenziale"
+      ],
+      "skills": [
+        "./skills/bonus-edilizi-tracker"
+      ]
+    },
+    {
+      "name": "cam-edilizia-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Criteri Ambientali Minimi: criterio, elaborato e mezzo di verifica",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/cam-edilizia-tracker",
+      "keywords": [
+        "Sostenibilità",
+        "Lavori pubblici",
+        "Verifica"
+      ],
+      "skills": [
+        "./skills/cam-edilizia-tracker"
+      ]
+    },
+    {
+      "name": "carbonio-incorporato-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Carbonio incorporato per fase con i fattori che fornisci",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/carbonio-incorporato-tracker",
+      "keywords": [
+        "Sostenibilità",
+        "Calcolo",
+        "Materiali"
+      ],
+      "skills": [
+        "./skills/carbonio-incorporato-tracker"
+      ]
+    },
+    {
+      "name": "checklist-involucro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "La checklist dell'involucro per la fase e i sistemi che hai",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/checklist-involucro",
+      "keywords": [
+        "Involucro",
+        "Verifica",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/checklist-involucro"
+      ]
+    },
+    {
       "name": "compartimentazione",
       "author": {
         "name": "architettura-skill",
@@ -312,6 +634,72 @@
       ],
       "skills": [
         "./skills/compartimentazione"
+      ]
+    },
+    {
+      "name": "confronto-involucro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Confronta due versioni di una stratigrafia e dai un prezzo al cambiamento",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/confronto-involucro",
+      "keywords": [
+        "Involucro",
+        "Varianti",
+        "Costi"
+      ],
+      "skills": [
+        "./skills/confronto-involucro"
+      ]
+    },
+    {
+      "name": "confronto-opzioni",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un confronto affiancato tra opzioni per una decisione reale",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/confronto-opzioni",
+      "keywords": [
+        "Decisioni",
+        "Comunicazione",
+        "Concept"
+      ],
+      "skills": [
+        "./skills/confronto-opzioni"
+      ]
+    },
+    {
+      "name": "continuita-strati-involucro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Segui acqua, aria, vapore e isolamento lungo la sezione e trova le rotture",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/continuita-strati-involucro",
+      "keywords": [
+        "Involucro",
+        "Dettagli",
+        "Ponti termici"
+      ],
+      "skills": [
+        "./skills/continuita-strati-involucro"
       ]
     },
     {
@@ -336,6 +724,116 @@
       ]
     },
     {
+      "name": "critica-per-riferimenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Critica il progetto con i principi dei riferimenti che scegli",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/critica-per-riferimenti",
+      "keywords": [
+        "Critica",
+        "Riferimenti",
+        "Concept"
+      ],
+      "skills": [
+        "./skills/critica-per-riferimenti"
+      ]
+    },
+    {
+      "name": "critica-progetto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una critica strutturata su sei assi, confrontabile tra versioni",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/critica-progetto",
+      "keywords": [
+        "Revisione",
+        "Concept",
+        "Concorsi"
+      ],
+      "skills": [
+        "./skills/critica-progetto"
+      ]
+    },
+    {
+      "name": "diagnosi-infiltrazioni",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Capisci di quale acqua si tratta prima di aprire qualcosa",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/diagnosi-infiltrazioni",
+      "keywords": [
+        "Esistente",
+        "Involucro",
+        "Contenzioso"
+      ],
+      "skills": [
+        "./skills/diagnosi-infiltrazioni"
+      ]
+    },
+    {
+      "name": "diagramma-distribuzione-piani",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Impila il programma su ciò che piano e nucleo possono contenere",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/diagramma-distribuzione-piani",
+      "keywords": [
+        "Programma",
+        "Concept",
+        "Distribuzione"
+      ],
+      "skills": [
+        "./skills/diagramma-distribuzione-piani"
+      ]
+    },
+    {
+      "name": "dimensionamento-canali",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Sezione e ingombro di un canale dalla portata e dai limiti che fissi",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/dimensionamento-canali",
+      "keywords": [
+        "Impianti",
+        "Calcolo",
+        "Coordinamento"
+      ],
+      "skills": [
+        "./skills/dimensionamento-canali"
+      ]
+    },
+    {
       "name": "distanze-legali",
       "author": {
         "name": "architettura-skill",
@@ -355,6 +853,50 @@
       ],
       "skills": [
         "./skills/distanze-legali"
+      ]
+    },
+    {
+      "name": "leed-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Scorecard LEED con punteggio e livello previsto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/leed-tracker",
+      "keywords": [
+        "Sostenibilità",
+        "Certificazioni",
+        "Verifica"
+      ],
+      "skills": [
+        "./skills/leed-tracker"
+      ]
+    },
+    {
+      "name": "lettura-ape",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa dice, e cosa non dice, un attestato di prestazione energetica",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-ape",
+      "keywords": [
+        "Energia",
+        "Lettura documenti",
+        "Due diligence"
+      ],
+      "skills": [
+        "./skills/lettura-ape"
       ]
     },
     {
@@ -421,6 +963,28 @@
       ]
     },
     {
+      "name": "lettura-programma-funzionale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Su cosa poggiano i numeri di un programma funzionale",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-programma-funzionale",
+      "keywords": [
+        "Programma",
+        "Lettura documenti",
+        "Avvio progetto"
+      ],
+      "skills": [
+        "./skills/lettura-programma-funzionale"
+      ]
+    },
+    {
       "name": "lettura-provvedimento-ente",
       "author": {
         "name": "architettura-skill",
@@ -465,6 +1029,181 @@
       ]
     },
     {
+      "name": "lettura-relazione-calcolo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi un calcolo per i dati di ingresso, non per l'aritmetica",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-relazione-calcolo",
+      "keywords": [
+        "Strutture",
+        "Coordinamento",
+        "Lettura documenti"
+      ],
+      "skills": [
+        "./skills/lettura-relazione-calcolo"
+      ]
+    },
+    {
+      "name": "lettura-scheda-tecnica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa l'edificio deve dare a un'apparecchiatura o a un prodotto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-scheda-tecnica",
+      "keywords": [
+        "Impianti",
+        "Lettura documenti",
+        "Campionature"
+      ],
+      "skills": [
+        "./skills/lettura-scheda-tecnica"
+      ]
+    },
+    {
+      "name": "lettura-schizzo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa impegna uno schizzo, un plastico o un render",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-schizzo",
+      "keywords": [
+        "Concept",
+        "Lettura documenti"
+      ],
+      "skills": [
+        "./skills/lettura-schizzo"
+      ]
+    },
+    {
+      "name": "lettura-tabelle-consulenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa significa per l'architettura una tabella del consulente",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-tabelle-consulenti",
+      "keywords": [
+        "Coordinamento",
+        "Lettura documenti",
+        "Impianti"
+      ],
+      "skills": [
+        "./skills/lettura-tabelle-consulenti"
+      ]
+    },
+    {
+      "name": "manutenzione-facciate",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Come ogni faccia sarà raggiunta, pulita e sostituita",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/manutenzione-facciate",
+      "keywords": [
+        "Involucro",
+        "Sicurezza",
+        "Manutenzione"
+      ],
+      "skills": [
+        "./skills/manutenzione-facciate"
+      ]
+    },
+    {
+      "name": "matrice-adiacenze",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "La matrice nasce da chi si sposta davvero, non da chi vuole stare vicino",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/matrice-adiacenze",
+      "keywords": [
+        "Programma",
+        "Concept",
+        "Distribuzione"
+      ],
+      "skills": [
+        "./skills/matrice-adiacenze"
+      ]
+    },
+    {
+      "name": "misurazione-superfici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Quale superficie si usa, cosa ci rientra e come si calcola",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/misurazione-superfici",
+      "keywords": [
+        "Calcolo",
+        "Urbanistica",
+        "Programma"
+      ],
+      "skills": [
+        "./skills/misurazione-superfici"
+      ]
+    },
+    {
+      "name": "modulo-facciata",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dividi il prospetto in pannelli e gestisci i resti, opzione per opzione",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/modulo-facciata",
+      "keywords": [
+        "Involucro",
+        "Calcolo",
+        "Prospetti"
+      ],
+      "skills": [
+        "./skills/modulo-facciata"
+      ]
+    },
+    {
       "name": "parametri-sismici",
       "author": {
         "name": "architettura-skill",
@@ -484,6 +1223,28 @@
       ],
       "skills": [
         "./skills/parametri-sismici"
+      ]
+    },
+    {
+      "name": "passivhaus-casaclima-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Prestazioni modellate contro i criteri del protocollo scelto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/passivhaus-casaclima-tracker",
+      "keywords": [
+        "Energia",
+        "Certificazioni",
+        "Sostenibilità"
+      ],
+      "skills": [
+        "./skills/passivhaus-casaclima-tracker"
       ]
     },
     {
@@ -531,6 +1292,28 @@
       ]
     },
     {
+      "name": "posa-serramento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Nodo del serramento nell'ordine in cui si posa",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/posa-serramento",
+      "keywords": [
+        "Involucro",
+        "Dettagli",
+        "Cantiere"
+      ],
+      "skills": [
+        "./skills/posa-serramento"
+      ]
+    },
+    {
       "name": "pratica-antincendio",
       "author": {
         "name": "architettura-skill",
@@ -549,6 +1332,28 @@
       ],
       "skills": [
         "./skills/pratica-antincendio"
+      ]
+    },
+    {
+      "name": "predimensionamento-trave",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Altezza indicativa di una trave in acciaio, legno o c.a.",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/predimensionamento-trave",
+      "keywords": [
+        "Strutture",
+        "Calcolo",
+        "Concept"
+      ],
+      "skills": [
+        "./skills/predimensionamento-trave"
       ]
     },
     {
@@ -574,6 +1379,226 @@
       ]
     },
     {
+      "name": "progetto-ampliamento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Come il nuovo incontra l'esistente: giunto, quote, involucro, norme",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-ampliamento",
+      "keywords": [
+        "Esistente",
+        "Progettazione",
+        "Strutture"
+      ],
+      "skills": [
+        "./skills/progetto-ampliamento"
+      ]
+    },
+    {
+      "name": "progetto-arredi-su-misura",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dettaglia gli arredi fissi perché si possano preventivare e appendere",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-arredi-su-misura",
+      "keywords": [
+        "Interni",
+        "Dettagli",
+        "Capitolati"
+      ],
+      "skills": [
+        "./skills/progetto-arredi-su-misura"
+      ]
+    },
+    {
+      "name": "progetto-ascensore",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Spazio per vano, fossa, testata e macchina, prima della scelta del modello",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-ascensore",
+      "keywords": [
+        "Impianti",
+        "Accessibilità",
+        "Esistente"
+      ],
+      "skills": [
+        "./skills/progetto-ascensore"
+      ]
+    },
+    {
+      "name": "progetto-bagno",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Imposta un bagno attorno alla colonna di scarico e alla porta",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-bagno",
+      "keywords": [
+        "Interni",
+        "Residenziale",
+        "Impianti"
+      ],
+      "skills": [
+        "./skills/progetto-bagno"
+      ]
+    },
+    {
+      "name": "progetto-balcone",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Struttura, acqua e isolamento oltre la parete, senza perderne nessuno",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-balcone",
+      "keywords": [
+        "Involucro",
+        "Dettagli",
+        "Ponti termici"
+      ],
+      "skills": [
+        "./skills/progetto-balcone"
+      ]
+    },
+    {
+      "name": "progetto-cabina-elettrica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Locale quadri o cabina MT attorno agli spazi che non si possono occupare",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-cabina-elettrica",
+      "keywords": [
+        "Impianti",
+        "Locali tecnici",
+        "Coordinamento"
+      ],
+      "skills": [
+        "./skills/progetto-cabina-elettrica"
+      ]
+    },
+    {
+      "name": "progetto-centrale-termica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Locale per impianti meccanici: macchine, aria e via d'uscita",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-centrale-termica",
+      "keywords": [
+        "Impianti",
+        "Locali tecnici",
+        "Antincendio"
+      ],
+      "skills": [
+        "./skills/progetto-centrale-termica"
+      ]
+    },
+    {
+      "name": "progetto-controsoffitto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Fissa la quota del controsoffitto da ciò che deve passare sopra",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-controsoffitto",
+      "keywords": [
+        "Impianti",
+        "Coordinamento",
+        "Interni"
+      ],
+      "skills": [
+        "./skills/progetto-controsoffitto"
+      ]
+    },
+    {
+      "name": "progetto-copertura",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Pacchetto di copertura e strati di controllo che non può far asciugare",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-copertura",
+      "keywords": [
+        "Involucro",
+        "Coperture",
+        "Energia"
+      ],
+      "skills": [
+        "./skills/progetto-copertura"
+      ]
+    },
+    {
+      "name": "progetto-cucina",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Imposta una cucina sul lavoro che vi si svolge e sugli impianti",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-cucina",
+      "keywords": [
+        "Interni",
+        "Impianti",
+        "Ristorazione"
+      ],
+      "skills": [
+        "./skills/progetto-cucina"
+      ]
+    },
+    {
       "name": "progetto-esodo",
       "author": {
         "name": "architettura-skill",
@@ -593,6 +1618,160 @@
       ],
       "skills": [
         "./skills/progetto-esodo"
+      ]
+    },
+    {
+      "name": "progetto-giunti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Colloca i giunti e porta gli strati attraverso un'apertura che si muove",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-giunti",
+      "keywords": [
+        "Dettagli",
+        "Strutture",
+        "Involucro"
+      ],
+      "skills": [
+        "./skills/progetto-giunti"
+      ]
+    },
+    {
+      "name": "progetto-ingresso",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "L'ingresso come sequenza dalla strada alla seconda porta",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-ingresso",
+      "keywords": [
+        "Progettazione",
+        "Accessibilità",
+        "Distribuzione"
+      ],
+      "skills": [
+        "./skills/progetto-ingresso"
+      ]
+    },
+    {
+      "name": "progetto-interni",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa devono fare gli interni, ambiente per ambiente, prima dei dettagli",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-interni",
+      "keywords": [
+        "Interni",
+        "Materiali",
+        "Programma"
+      ],
+      "skills": [
+        "./skills/progetto-interni"
+      ]
+    },
+    {
+      "name": "progetto-involucro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Decidi cosa deve essere ogni faccia prima di dettagliarne una",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-involucro",
+      "keywords": [
+        "Involucro",
+        "Concept",
+        "Energia"
+      ],
+      "skills": [
+        "./skills/progetto-involucro"
+      ]
+    },
+    {
+      "name": "progetto-isolamento-acustico",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Separazione acustica dove le trasmissioni laterali decidono il risultato",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-isolamento-acustico",
+      "keywords": [
+        "Acustica",
+        "Dettagli",
+        "Verifica"
+      ],
+      "skills": [
+        "./skills/progetto-isolamento-acustico"
+      ]
+    },
+    {
+      "name": "progetto-nucleo-distributivo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Somma il nucleo con le tue dimensioni e verifica la quota di piano che occupa",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-nucleo-distributivo",
+      "keywords": [
+        "Distribuzione",
+        "Calcolo",
+        "Concept"
+      ],
+      "skills": [
+        "./skills/progetto-nucleo-distributivo"
+      ]
+    },
+    {
+      "name": "progetto-parapetto-copertura",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il bordo della copertura piana, l'angolo che perde di più",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-parapetto-copertura",
+      "keywords": [
+        "Involucro",
+        "Coperture",
+        "Dettagli"
+      ],
+      "skills": [
+        "./skills/progetto-parapetto-copertura"
       ]
     },
     {
@@ -618,6 +1797,28 @@
       ]
     },
     {
+      "name": "progetto-parete-esterna",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Componi una parete esterna e posiziona i suoi quattro strati di controllo",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-parete-esterna",
+      "keywords": [
+        "Involucro",
+        "Energia",
+        "Dettagli"
+      ],
+      "skills": [
+        "./skills/progetto-parete-esterna"
+      ]
+    },
+    {
       "name": "progetto-scala",
       "author": {
         "name": "architettura-skill",
@@ -637,6 +1838,93 @@
       ],
       "skills": [
         "./skills/progetto-scala"
+      ]
+    },
+    {
+      "name": "progetto-strutture-interrate",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Pareti e platee contro terra: prima l'acqua, poi il resto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-strutture-interrate",
+      "keywords": [
+        "Involucro",
+        "Fondazioni",
+        "Dettagli"
+      ],
+      "skills": [
+        "./skills/progetto-strutture-interrate"
+      ]
+    },
+    {
+      "name": "progetto-tramezzi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Stratigrafia di una partizione interna e dove deve arrivare",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-tramezzi",
+      "keywords": [
+        "Interni",
+        "Acustica",
+        "Dettagli"
+      ],
+      "skills": [
+        "./skills/progetto-tramezzi"
+      ]
+    },
+    {
+      "name": "progetto-ventilazione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Portate d'aria esterna per zona dalla tabella che fornisci",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-ventilazione",
+      "keywords": [
+        "Impianti",
+        "Comfort",
+        "Calcolo"
+      ],
+      "skills": [
+        "./skills/progetto-ventilazione"
+      ]
+    },
+    {
+      "name": "programma-spazi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Locali, superfici obiettivo e progettate, e come cambiano",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/programma-spazi",
+      "keywords": [
+        "Programma",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/programma-spazi"
       ]
     },
     {
@@ -662,6 +1950,50 @@
       ]
     },
     {
+      "name": "relazione-illustrativa",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Racconta il progetto a chi non era nella stanza",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/relazione-illustrativa",
+      "keywords": [
+        "Elaborati",
+        "Comunicazione",
+        "Concorsi"
+      ],
+      "skills": [
+        "./skills/relazione-illustrativa"
+      ]
+    },
+    {
+      "name": "relazione-legge-10",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Organizza la relazione energetica: schema, verifiche e dati da fornire",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/relazione-legge-10",
+      "keywords": [
+        "Energia",
+        "Titoli abilitativi",
+        "Coordinamento"
+      ],
+      "skills": [
+        "./skills/relazione-legge-10"
+      ]
+    },
+    {
       "name": "requisiti-igienico-sanitari",
       "author": {
         "name": "architettura-skill",
@@ -684,6 +2016,116 @@
       ]
     },
     {
+      "name": "revisione-attraversamenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trova ogni foro in un elemento con prestazione e dì cosa lo chiude",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-attraversamenti",
+      "keywords": [
+        "Antincendio",
+        "Dettagli",
+        "Involucro"
+      ],
+      "skills": [
+        "./skills/revisione-attraversamenti"
+      ]
+    },
+    {
+      "name": "revisione-brief",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trova lacune, contraddizioni e assunzioni del brief o del DIP",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-brief",
+      "keywords": [
+        "Avvio progetto",
+        "Programma",
+        "Lavori pubblici"
+      ],
+      "skills": [
+        "./skills/revisione-brief"
+      ]
+    },
+    {
+      "name": "revisione-facciata-continua",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa controllare nei costruttivi di una facciata continua",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-facciata-continua",
+      "keywords": [
+        "Involucro",
+        "Campionature",
+        "Dettagli"
+      ],
+      "skills": [
+        "./skills/revisione-facciata-continua"
+      ]
+    },
+    {
+      "name": "revisione-impianti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi il progetto impianti per spazi, percorsi e conflitti",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-impianti",
+      "keywords": [
+        "Impianti",
+        "Coordinamento",
+        "Revisione"
+      ],
+      "skills": [
+        "./skills/revisione-impianti"
+      ]
+    },
+    {
+      "name": "revisione-pianta",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa c'è, cosa manca e cosa implica una pianta",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-pianta",
+      "keywords": [
+        "Revisione",
+        "Distribuzione",
+        "Elaborati"
+      ],
+      "skills": [
+        "./skills/revisione-pianta"
+      ]
+    },
+    {
       "name": "revisione-progetto-urbanizzazioni",
       "author": {
         "name": "architettura-skill",
@@ -703,6 +2145,28 @@
       ],
       "skills": [
         "./skills/revisione-progetto-urbanizzazioni"
+      ]
+    },
+    {
+      "name": "revisione-prospetti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa decide un prospetto e cosa nasconde la proiezione",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-prospetti",
+      "keywords": [
+        "Revisione",
+        "Elaborati",
+        "Paesaggio"
+      ],
+      "skills": [
+        "./skills/revisione-prospetti"
       ]
     },
     {
@@ -750,6 +2214,181 @@
       ]
     },
     {
+      "name": "revisione-security",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi la pianta per come verrà usata male",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-security",
+      "keywords": [
+        "Revisione",
+        "Sicurezza",
+        "Distribuzione"
+      ],
+      "skills": [
+        "./skills/revisione-security"
+      ]
+    },
+    {
+      "name": "revisione-sezione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa risolve una sezione e cosa disegna attorno",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-sezione",
+      "keywords": [
+        "Revisione",
+        "Elaborati",
+        "Impianti"
+      ],
+      "skills": [
+        "./skills/revisione-sezione"
+      ]
+    },
+    {
+      "name": "revisione-stratigrafia",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi una stratigrafia altrui e dì cosa non fa",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-stratigrafia",
+      "keywords": [
+        "Involucro",
+        "Revisione"
+      ],
+      "skills": [
+        "./skills/revisione-stratigrafia"
+      ]
+    },
+    {
+      "name": "revisione-tavole-consulenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi le tavole di un consulente contro l'architettonico",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-tavole-consulenti",
+      "keywords": [
+        "Coordinamento",
+        "Revisione",
+        "Impianti"
+      ],
+      "skills": [
+        "./skills/revisione-tavole-consulenti"
+      ]
+    },
+    {
+      "name": "revisione-tavole-strutturali",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi il progetto strutturale dal lato dell'architetto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-tavole-strutturali",
+      "keywords": [
+        "Strutture",
+        "Coordinamento",
+        "Revisione"
+      ],
+      "skills": [
+        "./skills/revisione-tavole-strutturali"
+      ]
+    },
+    {
+      "name": "ricerca-riferimenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trova riferimenti per un concetto o una condizione, con fonte",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/ricerca-riferimenti",
+      "keywords": [
+        "Riferimenti",
+        "Concept",
+        "Ricerca"
+      ],
+      "skills": [
+        "./skills/ricerca-riferimenti"
+      ]
+    },
+    {
+      "name": "riconciliazione-budget",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Chiudi il divario tra programma e budget e dai un prezzo a ciò che si taglia",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/riconciliazione-budget",
+      "keywords": [
+        "Costi",
+        "Programma",
+        "Fattibilità"
+      ],
+      "skills": [
+        "./skills/riconciliazione-budget"
+      ]
+    },
+    {
+      "name": "rilievo-stato-di-fatto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Registra cosa c'è davvero, e segna ciò che non hai verificato",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/rilievo-stato-di-fatto",
+      "keywords": [
+        "Esistente",
+        "Sopralluogo",
+        "Restauro"
+      ],
+      "skills": [
+        "./skills/rilievo-stato-di-fatto"
+      ]
+    },
+    {
       "name": "risposta-integrazioni-builder",
       "author": {
         "name": "architettura-skill",
@@ -790,6 +2429,49 @@
       ],
       "skills": [
         "./skills/sintesi-urbanistica"
+      ]
+    },
+    {
+      "name": "sito-progetto-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Da PDF o immagini a una pagina web da inviare con un link",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/sito-progetto-builder",
+      "keywords": [
+        "Comunicazione",
+        "Presentazione"
+      ],
+      "skills": [
+        "./skills/sito-progetto-builder"
+      ]
+    },
+    {
+      "name": "smaltimento-acque-copertura",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Togli l'acqua dalla copertura e dì dove va se un bocchettone si ostruisce",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/smaltimento-acque-copertura",
+      "keywords": [
+        "Coperture",
+        "Impianti",
+        "Calcolo"
+      ],
+      "skills": [
+        "./skills/smaltimento-acque-copertura"
       ]
     },
     {
@@ -837,6 +2519,182 @@
       ]
     },
     {
+      "name": "strategia-decarbonizzazione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un percorso pluriennale verso emissioni più basse per edificio o patrimonio",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/strategia-decarbonizzazione",
+      "keywords": [
+        "Energia",
+        "Sostenibilità",
+        "Strategia"
+      ],
+      "skills": [
+        "./skills/strategia-decarbonizzazione"
+      ]
+    },
+    {
+      "name": "studio-allestimento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Inserisci un programma in un involucro costruito da altri",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/studio-allestimento",
+      "keywords": [
+        "Interni",
+        "Fattibilità",
+        "Commerciale"
+      ],
+      "skills": [
+        "./skills/studio-allestimento"
+      ]
+    },
+    {
+      "name": "studio-concept",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trova l'idea che organizza davvero il progetto e mettila alla prova",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/studio-concept",
+      "keywords": [
+        "Concept",
+        "Critica",
+        "Concorsi"
+      ],
+      "skills": [
+        "./skills/studio-concept"
+      ]
+    },
+    {
+      "name": "studio-fasi-esecutive",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Fasi di cantiere attorno a un edificio che resta aperto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/studio-fasi-esecutive",
+      "keywords": [
+        "Cantiere",
+        "Sicurezza",
+        "Esistente"
+      ],
+      "skills": [
+        "./skills/studio-fasi-esecutive"
+      ]
+    },
+    {
+      "name": "studio-illuminazione-naturale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Fin dove arriva la luce naturale e quali locali restano bui",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/studio-illuminazione-naturale",
+      "keywords": [
+        "Comfort",
+        "Verifica",
+        "Concept"
+      ],
+      "skills": [
+        "./skills/studio-illuminazione-naturale"
+      ]
+    },
+    {
+      "name": "studio-ombre",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Angoli solari e ombre portate per massa, data e luogo",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/studio-ombre",
+      "keywords": [
+        "Calcolo",
+        "Contesto",
+        "Concept"
+      ],
+      "skills": [
+        "./skills/studio-ombre"
+      ]
+    },
+    {
+      "name": "studio-percorsi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Segui ogni percorso e trova dove due flussi si incontrano senza dover",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/studio-percorsi",
+      "keywords": [
+        "Distribuzione",
+        "Revisione",
+        "Concept"
+      ],
+      "skills": [
+        "./skills/studio-percorsi"
+      ]
+    },
+    {
+      "name": "tenuta-aria-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un obiettivo di tenuta all'aria dal capitolato al Blower Door Test",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/tenuta-aria-tracker",
+      "keywords": [
+        "Involucro",
+        "Cantiere",
+        "Certificazioni"
+      ],
+      "skills": [
+        "./skills/tenuta-aria-tracker"
+      ]
+    },
+    {
       "name": "titoli-abilitativi-tracker",
       "author": {
         "name": "architettura-skill",
@@ -881,6 +2739,28 @@
       ]
     },
     {
+      "name": "verifica-capacita-lotto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "I conti su quanto si costruisce sul lotto con i tuoi limiti",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/verifica-capacita-lotto",
+      "keywords": [
+        "Fattibilità",
+        "Urbanistica",
+        "Calcolo"
+      ],
+      "skills": [
+        "./skills/verifica-capacita-lotto"
+      ]
+    },
+    {
       "name": "verifica-citazioni",
       "author": {
         "name": "architettura-skill",
@@ -899,6 +2779,28 @@
       ],
       "skills": [
         "./skills/verifica-citazioni"
+      ]
+    },
+    {
+      "name": "verifica-condensa",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Profilo di temperatura e vapore e punto di condensa nella stratigrafia",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/verifica-condensa",
+      "keywords": [
+        "Involucro",
+        "Calcolo",
+        "Verifica"
+      ],
+      "skills": [
+        "./skills/verifica-condensa"
       ]
     },
     {
@@ -921,6 +2823,49 @@
       ],
       "skills": [
         "./skills/verifica-conformita-progetto"
+      ]
+    },
+    {
+      "name": "verifica-pilastro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Verifica indicativa di un pilastro compresso con i valori della norma",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/verifica-pilastro",
+      "keywords": [
+        "Strutture",
+        "Calcolo"
+      ],
+      "skills": [
+        "./skills/verifica-pilastro"
+      ]
+    },
+    {
+      "name": "verifica-plinto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Ingombro indicativo di un plinto con la resistenza della tua relazione",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/verifica-plinto",
+      "keywords": [
+        "Strutture",
+        "Fondazioni",
+        "Calcolo"
+      ],
+      "skills": [
+        "./skills/verifica-plinto"
       ]
     },
     {
