@@ -23,14 +23,34 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Controlla che GitHub Pages sia attivo
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${{ github.repository }}/pages" >/dev/null 2>&1; then
+            echo "attivo=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "attivo=false" >> "$GITHUB_OUTPUT"
+            msg="GitHub Pages non è attivo. Vai su Settings > Pages > Build and deployment > Source e scegli 'GitHub Actions', poi rilancia questo workflow (Actions > Pubblica sito > Run workflow)."
+            echo "::warning::$msg"
+            echo "### Sito non pubblicato" >> "$GITHUB_STEP_SUMMARY"
+            echo "$msg" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/checkout@v4
+        if: steps.pages.outputs.attivo == 'true'
       - uses: actions/setup-python@v5
+        if: steps.pages.outputs.attivo == 'true'
         with:
           python-version: "3.12"
-      - run: pip install pyyaml && python3 tools/build.py
+      - if: steps.pages.outputs.attivo == 'true'
+        run: pip install pyyaml && python3 tools/build.py
       - uses: actions/configure-pages@v5
+        if: steps.pages.outputs.attivo == 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outputs.attivo == 'true'
         with:
           path: sito
       - id: deployment
+        if: steps.pages.outputs.attivo == 'true'
         uses: actions/deploy-pages@v4
