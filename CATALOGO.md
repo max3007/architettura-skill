@@ -171,6 +171,45 @@ Elaborati e capitolati, computi e offerte, campionature, chiarimenti, varianti, 
 
 Plugin: `appalto-cantiere@architettura-skill`
 
+### Skill (34)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`abachi-builder`](skills/abachi-builder) | Abachi builder | Un abaco di porte, serramenti o finiture che resiste al confronto con i disegni |
+| [`analisi-offerte`](skills/analisi-offerte) | Analisi offerte | Confronta le offerte delle imprese su perimetro, esclusioni e condizioni |
+| [`analisi-ritardi`](skills/analisi-ritardi) | Analisi ritardi | Capisci di chi è il ritardo prima che qualcuno scriva una lettera |
+| [`audit-modello-bim`](skills/audit-modello-bim) | Audit modello BIM | Controlla un modello BIM per ciò che lo rende lento, errato o non condivisibile |
+| [`audit-standard-grafici`](skills/audit-standard-grafici) | Audit standard grafici | Controlla le convenzioni che rendono leggibile un set di tavole |
+| [`checklist-elaborati`](skills/checklist-elaborati) | Checklist elaborati | La checklist degli elaborati per la fase in cui sei |
+| [`chiusura-lavori-checklist`](skills/chiusura-lavori-checklist) | Chiusura lavori checklist | Documenti e adempimenti di fine lavori fino all'agibilità e alla consegna |
+| [`computo-metrico-builder`](skills/computo-metrico-builder) | Computo metrico builder | Imposta un computo metrico tracciabile, voce per voce, dagli elaborati |
+| [`confronto-documenti`](skills/confronto-documenti) | Confronto documenti | Confronta due versioni di un documento e trova ciò che non è stato detto |
+| [`confronto-tavole`](skills/confronto-tavole) | Confronto tavole | Cosa è cambiato tra due revisioni di un set di tavole PDF |
+| [`estrazione-abachi`](skills/estrazione-abachi) | Estrazione abachi | Dagli abachi in PDF a CSV puliti di porte, finestre e finiture |
+| [`giornale-lavori`](skills/giornale-lavori) | Giornale dei lavori | Giornale, libretto delle misure, SAL e verbali coerenti tra loro |
+| [`indice-capitolato-builder`](skills/indice-capitolato-builder) | Indice capitolato builder | L'indice del capitolato che serve a questo progetto, dagli elaborati |
+| [`lettura-computo`](skills/lettura-computo) | Lettura computo | Leggi un documento di costo per ciò che esclude e ciò che assume |
+| [`lettura-correzioni-grafiche`](skills/lettura-correzioni-grafiche) | Lettura correzioni grafiche | Da una tavola annotata a una lista di azioni eseguibili |
+| [`lettura-documenti`](skills/lettura-documenti) | Lettura documenti | Leggi un PDF di progetto o di appalto e rispondi citando la pagina |
+| [`lettura-foto-cantiere`](skills/lettura-foto-cantiere) | Lettura foto cantiere | Cosa mostra una foto di cantiere e cosa non può mostrare |
+| [`lettura-set-elaborati`](skills/lettura-set-elaborati) | Lettura set elaborati | Leggi un intero set e dì che tipo di set è e cosa manca |
+| [`lettura-tavola`](skills/lettura-tavola) | Lettura tavola | Leggi e interpreta una tavola architettonica in PDF |
+| [`lista-lavorazioni-residue`](skills/lista-lavorazioni-residue) | Lista lavorazioni residue | Lavorazioni residue e difetti con posizione, impresa, termine e stato |
+| [`ottimizzazione-costi`](skills/ottimizzazione-costi) | Ottimizzazione costi | Smista le proposte di risparmio in accetta, valuta, respingi |
+| [`registro-campionature-builder`](skills/registro-campionature-builder) | Registro campionature builder | Il registro delle campionature da approvare, ricavato dal capitolato |
+| [`registro-coordinamento`](skills/registro-coordinamento) | Registro coordinamento | Segui un conflitto finché tutte le tavole mostrano la stessa soluzione |
+| [`registro-elaborati`](skills/registro-elaborati) | Registro elaborati | Storia di revisione ed emissione di ogni tavola in un registro |
+| [`revisione-campionature`](skills/revisione-campionature) | Revisione campionature | Esamina campionature, schede e costruttivi rispetto al contratto |
+| [`revisione-capitolato`](skills/revisione-capitolato) | Revisione capitolato | Controlla il capitolato per lacune e coerenza con gli elaborati |
+| [`revisione-costruibilita`](skills/revisione-costruibilita) | Revisione costruibilità | Leggi il progetto con gli occhi di chi lo deve costruire |
+| [`revisione-cronoprogramma`](skills/revisione-cronoprogramma) | Revisione cronoprogramma | Leggi il programma lavori per ciò che presuppone su di te |
+| [`revisione-variante`](skills/revisione-variante) | Revisione variante | Perimetro, prezzi e tempi di una variante prima di firmarla |
+| [`richiesta-chiarimento-builder`](skills/richiesta-chiarimento-builder) | Richiesta chiarimento builder | Da una domanda di cantiere a una richiesta di chiarimento formale |
+| [`richieste-chiarimento-tracker`](skills/richieste-chiarimento-tracker) | Richieste di chiarimento tracker | Registro delle richieste di chiarimento e degli schemi che nascondono |
+| [`segnalibri-tavole-pdf`](skills/segnalibri-tavole-pdf) | Segnalibri tavole PDF | Segnalibri e elenco elaborati per un PDF unico di tavole |
+| [`sicurezza-cantiere-psc`](skills/sicurezza-cantiere-psc) | Sicurezza cantiere PSC | Adempimenti del Titolo IV: PSC, notifica, costi della sicurezza, POS |
+| [`varianti-tracker`](skills/varianti-tracker) | Varianti tracker | Ogni modifica dalla prima menzione all'approvazione, anche quelle ferme |
+
 ## Studio professionale e contratti
 
 Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.

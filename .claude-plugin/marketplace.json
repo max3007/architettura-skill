@@ -20,14 +20,19 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Tutto il catalogo per la professione di architetto in Italia: 117 skill, 0 agenti e 0 comandi.",
+      "description": "Tutto il catalogo per la professione di architetto in Italia: 151 skill, 0 agenti e 0 comandi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/",
       "skills": [
+        "./skills/abachi-builder",
         "./skills/accessibilita-lotto",
         "./skills/affollamento",
+        "./skills/analisi-offerte",
+        "./skills/analisi-ritardi",
         "./skills/analisi-sito",
         "./skills/analisi-viste",
+        "./skills/audit-modello-bim",
+        "./skills/audit-standard-grafici",
         "./skills/azioni-neve-vento",
         "./skills/bagno-accessibile",
         "./skills/barriere-architettoniche-tracker",
@@ -35,10 +40,15 @@
         "./skills/bonus-edilizi-tracker",
         "./skills/cam-edilizia-tracker",
         "./skills/carbonio-incorporato-tracker",
+        "./skills/checklist-elaborati",
         "./skills/checklist-involucro",
+        "./skills/chiusura-lavori-checklist",
         "./skills/compartimentazione",
+        "./skills/computo-metrico-builder",
+        "./skills/confronto-documenti",
         "./skills/confronto-involucro",
         "./skills/confronto-opzioni",
+        "./skills/confronto-tavole",
         "./skills/continuita-strati-involucro",
         "./skills/controllo-puntuale-norma",
         "./skills/critica-per-riferimenti",
@@ -47,8 +57,15 @@
         "./skills/diagramma-distribuzione-piani",
         "./skills/dimensionamento-canali",
         "./skills/distanze-legali",
+        "./skills/estrazione-abachi",
+        "./skills/giornale-lavori",
+        "./skills/indice-capitolato-builder",
         "./skills/leed-tracker",
         "./skills/lettura-ape",
+        "./skills/lettura-computo",
+        "./skills/lettura-correzioni-grafiche",
+        "./skills/lettura-documenti",
+        "./skills/lettura-foto-cantiere",
         "./skills/lettura-norma",
         "./skills/lettura-norma-uni",
         "./skills/lettura-prg-comunale",
@@ -58,11 +75,15 @@
         "./skills/lettura-relazione-calcolo",
         "./skills/lettura-scheda-tecnica",
         "./skills/lettura-schizzo",
+        "./skills/lettura-set-elaborati",
         "./skills/lettura-tabelle-consulenti",
+        "./skills/lettura-tavola",
+        "./skills/lista-lavorazioni-residue",
         "./skills/manutenzione-facciate",
         "./skills/matrice-adiacenze",
         "./skills/misurazione-superfici",
         "./skills/modulo-facciata",
+        "./skills/ottimizzazione-costi",
         "./skills/parametri-sismici",
         "./skills/passivhaus-casaclima-tracker",
         "./skills/permesso-in-deroga-builder",
@@ -97,11 +118,18 @@
         "./skills/progetto-ventilazione",
         "./skills/programma-spazi",
         "./skills/quadro-normativo-builder",
+        "./skills/registro-campionature-builder",
+        "./skills/registro-coordinamento",
+        "./skills/registro-elaborati",
         "./skills/relazione-illustrativa",
         "./skills/relazione-legge-10",
         "./skills/requisiti-igienico-sanitari",
         "./skills/revisione-attraversamenti",
         "./skills/revisione-brief",
+        "./skills/revisione-campionature",
+        "./skills/revisione-capitolato",
+        "./skills/revisione-costruibilita",
+        "./skills/revisione-cronoprogramma",
         "./skills/revisione-facciata-continua",
         "./skills/revisione-impianti",
         "./skills/revisione-pianta",
@@ -114,10 +142,15 @@
         "./skills/revisione-stratigrafia",
         "./skills/revisione-tavole-consulenti",
         "./skills/revisione-tavole-strutturali",
+        "./skills/revisione-variante",
         "./skills/ricerca-riferimenti",
+        "./skills/richiesta-chiarimento-builder",
+        "./skills/richieste-chiarimento-tracker",
         "./skills/riconciliazione-budget",
         "./skills/rilievo-stato-di-fatto",
         "./skills/risposta-integrazioni-builder",
+        "./skills/segnalibri-tavole-pdf",
+        "./skills/sicurezza-cantiere-psc",
         "./skills/sintesi-urbanistica",
         "./skills/sito-progetto-builder",
         "./skills/smaltimento-acque-copertura",
@@ -132,6 +165,7 @@
         "./skills/studio-percorsi",
         "./skills/tenuta-aria-tracker",
         "./skills/titoli-abilitativi-tracker",
+        "./skills/varianti-tracker",
         "./skills/verifica-applicabilita",
         "./skills/verifica-capacita-lotto",
         "./skills/verifica-citazioni",
@@ -334,9 +368,45 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Elaborati, appalto e direzione lavori: 0 skill, 0 agenti e 0 comandi. Elaborati e capitolati, computi e offerte, campionature, chiarimenti, varianti, SAL, sicurezza in cantiere, chiusura lavori e collaudo.",
+      "description": "Elaborati, appalto e direzione lavori: 34 skill, 0 agenti e 0 comandi. Elaborati e capitolati, computi e offerte, campionature, chiarimenti, varianti, SAL, sicurezza in cantiere, chiusura lavori e collaudo.",
       "category": "bundle",
-      "homepage": "https://max3007.github.io/architettura-skill/#/area/cantiere"
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/cantiere",
+      "skills": [
+        "./skills/abachi-builder",
+        "./skills/analisi-offerte",
+        "./skills/analisi-ritardi",
+        "./skills/audit-modello-bim",
+        "./skills/audit-standard-grafici",
+        "./skills/checklist-elaborati",
+        "./skills/chiusura-lavori-checklist",
+        "./skills/computo-metrico-builder",
+        "./skills/confronto-documenti",
+        "./skills/confronto-tavole",
+        "./skills/estrazione-abachi",
+        "./skills/giornale-lavori",
+        "./skills/indice-capitolato-builder",
+        "./skills/lettura-computo",
+        "./skills/lettura-correzioni-grafiche",
+        "./skills/lettura-documenti",
+        "./skills/lettura-foto-cantiere",
+        "./skills/lettura-set-elaborati",
+        "./skills/lettura-tavola",
+        "./skills/lista-lavorazioni-residue",
+        "./skills/ottimizzazione-costi",
+        "./skills/registro-campionature-builder",
+        "./skills/registro-coordinamento",
+        "./skills/registro-elaborati",
+        "./skills/revisione-campionature",
+        "./skills/revisione-capitolato",
+        "./skills/revisione-costruibilita",
+        "./skills/revisione-cronoprogramma",
+        "./skills/revisione-variante",
+        "./skills/richiesta-chiarimento-builder",
+        "./skills/richieste-chiarimento-tracker",
+        "./skills/segnalibri-tavole-pdf",
+        "./skills/sicurezza-cantiere-psc",
+        "./skills/varianti-tracker"
+      ]
     },
     {
       "name": "studio-professionale",
@@ -351,6 +421,28 @@
       "description": "Studio professionale e contratti: 0 skill, 0 agenti e 0 comandi. Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/studio"
+    },
+    {
+      "name": "abachi-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un abaco di porte, serramenti o finiture che resiste al confronto con i disegni",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/abachi-builder",
+      "keywords": [
+        "Elaborati",
+        "Capitolati",
+        "Computo"
+      ],
+      "skills": [
+        "./skills/abachi-builder"
+      ]
     },
     {
       "name": "accessibilita-lotto",
@@ -396,6 +488,50 @@
       ]
     },
     {
+      "name": "analisi-offerte",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Confronta le offerte delle imprese su perimetro, esclusioni e condizioni",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/analisi-offerte",
+      "keywords": [
+        "Costi",
+        "Appalto",
+        "Gare"
+      ],
+      "skills": [
+        "./skills/analisi-offerte"
+      ]
+    },
+    {
+      "name": "analisi-ritardi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Capisci di chi è il ritardo prima che qualcuno scriva una lettera",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/analisi-ritardi",
+      "keywords": [
+        "Direzione lavori",
+        "Contenzioso",
+        "Cronoprogramma"
+      ],
+      "skills": [
+        "./skills/analisi-ritardi"
+      ]
+    },
+    {
       "name": "analisi-sito",
       "author": {
         "name": "architettura-skill",
@@ -437,6 +573,50 @@
       ],
       "skills": [
         "./skills/analisi-viste"
+      ]
+    },
+    {
+      "name": "audit-modello-bim",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Controlla un modello BIM per ciò che lo rende lento, errato o non condivisibile",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/audit-modello-bim",
+      "keywords": [
+        "BIM",
+        "Qualità",
+        "Lavori pubblici"
+      ],
+      "skills": [
+        "./skills/audit-modello-bim"
+      ]
+    },
+    {
+      "name": "audit-standard-grafici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Controlla le convenzioni che rendono leggibile un set di tavole",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/audit-standard-grafici",
+      "keywords": [
+        "Elaborati",
+        "Revisione",
+        "Qualità"
+      ],
+      "skills": [
+        "./skills/audit-standard-grafici"
       ]
     },
     {
@@ -593,6 +773,28 @@
       ]
     },
     {
+      "name": "checklist-elaborati",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "La checklist degli elaborati per la fase in cui sei",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/checklist-elaborati",
+      "keywords": [
+        "Elaborati",
+        "Lavori pubblici",
+        "Titoli abilitativi"
+      ],
+      "skills": [
+        "./skills/checklist-elaborati"
+      ]
+    },
+    {
       "name": "checklist-involucro",
       "author": {
         "name": "architettura-skill",
@@ -615,6 +817,28 @@
       ]
     },
     {
+      "name": "chiusura-lavori-checklist",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Documenti e adempimenti di fine lavori fino all'agibilità e alla consegna",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/chiusura-lavori-checklist",
+      "keywords": [
+        "Direzione lavori",
+        "Agibilità",
+        "Scadenze"
+      ],
+      "skills": [
+        "./skills/chiusura-lavori-checklist"
+      ]
+    },
+    {
       "name": "compartimentazione",
       "author": {
         "name": "architettura-skill",
@@ -634,6 +858,50 @@
       ],
       "skills": [
         "./skills/compartimentazione"
+      ]
+    },
+    {
+      "name": "computo-metrico-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Imposta un computo metrico tracciabile, voce per voce, dagli elaborati",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/computo-metrico-builder",
+      "keywords": [
+        "Costi",
+        "Computo",
+        "Prezzari"
+      ],
+      "skills": [
+        "./skills/computo-metrico-builder"
+      ]
+    },
+    {
+      "name": "confronto-documenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Confronta due versioni di un documento e trova ciò che non è stato detto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/confronto-documenti",
+      "keywords": [
+        "Lettura documenti",
+        "Contratti",
+        "Revisione"
+      ],
+      "skills": [
+        "./skills/confronto-documenti"
       ]
     },
     {
@@ -678,6 +946,28 @@
       ],
       "skills": [
         "./skills/confronto-opzioni"
+      ]
+    },
+    {
+      "name": "confronto-tavole",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa è cambiato tra due revisioni di un set di tavole PDF",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/confronto-tavole",
+      "keywords": [
+        "Elaborati",
+        "Revisione",
+        "Varianti"
+      ],
+      "skills": [
+        "./skills/confronto-tavole"
       ]
     },
     {
@@ -856,6 +1146,72 @@
       ]
     },
     {
+      "name": "estrazione-abachi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dagli abachi in PDF a CSV puliti di porte, finestre e finiture",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/estrazione-abachi",
+      "keywords": [
+        "Elaborati",
+        "Computo",
+        "Dati"
+      ],
+      "skills": [
+        "./skills/estrazione-abachi"
+      ]
+    },
+    {
+      "name": "giornale-lavori",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Giornale, libretto delle misure, SAL e verbali coerenti tra loro",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/giornale-lavori",
+      "keywords": [
+        "Direzione lavori",
+        "Contabilità",
+        "Lavori pubblici"
+      ],
+      "skills": [
+        "./skills/giornale-lavori"
+      ]
+    },
+    {
+      "name": "indice-capitolato-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "L'indice del capitolato che serve a questo progetto, dagli elaborati",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/indice-capitolato-builder",
+      "keywords": [
+        "Capitolati",
+        "Gare",
+        "Elaborati"
+      ],
+      "skills": [
+        "./skills/indice-capitolato-builder"
+      ]
+    },
+    {
       "name": "leed-tracker",
       "author": {
         "name": "architettura-skill",
@@ -897,6 +1253,91 @@
       ],
       "skills": [
         "./skills/lettura-ape"
+      ]
+    },
+    {
+      "name": "lettura-computo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi un documento di costo per ciò che esclude e ciò che assume",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-computo",
+      "keywords": [
+        "Costi",
+        "Lettura documenti"
+      ],
+      "skills": [
+        "./skills/lettura-computo"
+      ]
+    },
+    {
+      "name": "lettura-correzioni-grafiche",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Da una tavola annotata a una lista di azioni eseguibili",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-correzioni-grafiche",
+      "keywords": [
+        "Elaborati",
+        "Revisione",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/lettura-correzioni-grafiche"
+      ]
+    },
+    {
+      "name": "lettura-documenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi un PDF di progetto o di appalto e rispondi citando la pagina",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-documenti",
+      "keywords": [
+        "Lettura documenti"
+      ],
+      "skills": [
+        "./skills/lettura-documenti"
+      ]
+    },
+    {
+      "name": "lettura-foto-cantiere",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa mostra una foto di cantiere e cosa non può mostrare",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-foto-cantiere",
+      "keywords": [
+        "Cantiere",
+        "Direzione lavori",
+        "Sopralluogo"
+      ],
+      "skills": [
+        "./skills/lettura-foto-cantiere"
       ]
     },
     {
@@ -1094,6 +1535,27 @@
       ]
     },
     {
+      "name": "lettura-set-elaborati",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi un intero set e dì che tipo di set è e cosa manca",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-set-elaborati",
+      "keywords": [
+        "Lettura documenti",
+        "Elaborati"
+      ],
+      "skills": [
+        "./skills/lettura-set-elaborati"
+      ]
+    },
+    {
       "name": "lettura-tabelle-consulenti",
       "author": {
         "name": "architettura-skill",
@@ -1113,6 +1575,48 @@
       ],
       "skills": [
         "./skills/lettura-tabelle-consulenti"
+      ]
+    },
+    {
+      "name": "lettura-tavola",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi e interpreta una tavola architettonica in PDF",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-tavola",
+      "keywords": [
+        "Lettura documenti",
+        "Elaborati"
+      ],
+      "skills": [
+        "./skills/lettura-tavola"
+      ]
+    },
+    {
+      "name": "lista-lavorazioni-residue",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Lavorazioni residue e difetti con posizione, impresa, termine e stato",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lista-lavorazioni-residue",
+      "keywords": [
+        "Direzione lavori",
+        "Chiusura lavori"
+      ],
+      "skills": [
+        "./skills/lista-lavorazioni-residue"
       ]
     },
     {
@@ -1201,6 +1705,28 @@
       ],
       "skills": [
         "./skills/modulo-facciata"
+      ]
+    },
+    {
+      "name": "ottimizzazione-costi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Smista le proposte di risparmio in accetta, valuta, respingi",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/ottimizzazione-costi",
+      "keywords": [
+        "Costi",
+        "Varianti",
+        "Decisioni"
+      ],
+      "skills": [
+        "./skills/ottimizzazione-costi"
       ]
     },
     {
@@ -1950,6 +2476,71 @@
       ]
     },
     {
+      "name": "registro-campionature-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il registro delle campionature da approvare, ricavato dal capitolato",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/registro-campionature-builder",
+      "keywords": [
+        "Campionature",
+        "Direzione lavori",
+        "Cronoprogramma"
+      ],
+      "skills": [
+        "./skills/registro-campionature-builder"
+      ]
+    },
+    {
+      "name": "registro-coordinamento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Segui un conflitto finché tutte le tavole mostrano la stessa soluzione",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/registro-coordinamento",
+      "keywords": [
+        "Coordinamento",
+        "BIM",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/registro-coordinamento"
+      ]
+    },
+    {
+      "name": "registro-elaborati",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Storia di revisione ed emissione di ogni tavola in un registro",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/registro-elaborati",
+      "keywords": [
+        "Elaborati",
+        "Gestione documenti"
+      ],
+      "skills": [
+        "./skills/registro-elaborati"
+      ]
+    },
+    {
       "name": "relazione-illustrativa",
       "author": {
         "name": "architettura-skill",
@@ -2057,6 +2648,93 @@
       ],
       "skills": [
         "./skills/revisione-brief"
+      ]
+    },
+    {
+      "name": "revisione-campionature",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Esamina campionature, schede e costruttivi rispetto al contratto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-campionature",
+      "keywords": [
+        "Campionature",
+        "Direzione lavori",
+        "Revisione"
+      ],
+      "skills": [
+        "./skills/revisione-campionature"
+      ]
+    },
+    {
+      "name": "revisione-capitolato",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Controlla il capitolato per lacune e coerenza con gli elaborati",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-capitolato",
+      "keywords": [
+        "Capitolati",
+        "Revisione",
+        "Gare"
+      ],
+      "skills": [
+        "./skills/revisione-capitolato"
+      ]
+    },
+    {
+      "name": "revisione-costruibilita",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi il progetto con gli occhi di chi lo deve costruire",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-costruibilita",
+      "keywords": [
+        "Revisione",
+        "Gare",
+        "Dettagli"
+      ],
+      "skills": [
+        "./skills/revisione-costruibilita"
+      ]
+    },
+    {
+      "name": "revisione-cronoprogramma",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi il programma lavori per ciò che presuppone su di te",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-cronoprogramma",
+      "keywords": [
+        "Cronoprogramma",
+        "Direzione lavori"
+      ],
+      "skills": [
+        "./skills/revisione-cronoprogramma"
       ]
     },
     {
@@ -2323,6 +3001,28 @@
       ]
     },
     {
+      "name": "revisione-variante",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Perimetro, prezzi e tempi di una variante prima di firmarla",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-variante",
+      "keywords": [
+        "Varianti",
+        "Direzione lavori",
+        "Costi"
+      ],
+      "skills": [
+        "./skills/revisione-variante"
+      ]
+    },
+    {
       "name": "ricerca-riferimenti",
       "author": {
         "name": "architettura-skill",
@@ -2342,6 +3042,48 @@
       ],
       "skills": [
         "./skills/ricerca-riferimenti"
+      ]
+    },
+    {
+      "name": "richiesta-chiarimento-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Da una domanda di cantiere a una richiesta di chiarimento formale",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/richiesta-chiarimento-builder",
+      "keywords": [
+        "Direzione lavori",
+        "Corrispondenza"
+      ],
+      "skills": [
+        "./skills/richiesta-chiarimento-builder"
+      ]
+    },
+    {
+      "name": "richieste-chiarimento-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Registro delle richieste di chiarimento e degli schemi che nascondono",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/richieste-chiarimento-tracker",
+      "keywords": [
+        "Direzione lavori",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/richieste-chiarimento-tracker"
       ]
     },
     {
@@ -2407,6 +3149,50 @@
       ],
       "skills": [
         "./skills/risposta-integrazioni-builder"
+      ]
+    },
+    {
+      "name": "segnalibri-tavole-pdf",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Segnalibri e elenco elaborati per un PDF unico di tavole",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/segnalibri-tavole-pdf",
+      "keywords": [
+        "Elaborati",
+        "PDF",
+        "Gestione documenti"
+      ],
+      "skills": [
+        "./skills/segnalibri-tavole-pdf"
+      ]
+    },
+    {
+      "name": "sicurezza-cantiere-psc",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Adempimenti del Titolo IV: PSC, notifica, costi della sicurezza, POS",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/sicurezza-cantiere-psc",
+      "keywords": [
+        "Sicurezza",
+        "Cantiere",
+        "Normativa"
+      ],
+      "skills": [
+        "./skills/sicurezza-cantiere-psc"
       ]
     },
     {
@@ -2714,6 +3500,28 @@
       ],
       "skills": [
         "./skills/titoli-abilitativi-tracker"
+      ]
+    },
+    {
+      "name": "varianti-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Ogni modifica dalla prima menzione all'approvazione, anche quelle ferme",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/varianti-tracker",
+      "keywords": [
+        "Varianti",
+        "Direzione lavori",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/varianti-tracker"
       ]
     },
     {
