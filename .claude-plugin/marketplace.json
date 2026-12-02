@@ -20,7 +20,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Tutto il catalogo per la professione di architetto in Italia: 176 skill, 0 agenti e 0 comandi.",
+      "description": "Tutto il catalogo per la professione di architetto in Italia: 176 skill, 51 agenti e 0 comandi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/",
       "skills": [
@@ -200,6 +200,59 @@
         "./skills/verifica-plinto",
         "./skills/vincoli-paesaggistici",
         "./skills/zona-climatica"
+      ],
+      "agents": [
+        "./agents/architetto-biblioteche.md",
+        "./agents/architetto-commerciale.md",
+        "./agents/architetto-edifici-pubblici.md",
+        "./agents/architetto-impianti-sportivi.md",
+        "./agents/architetto-industriale.md",
+        "./agents/architetto-interni.md",
+        "./agents/architetto-laboratori.md",
+        "./agents/architetto-residenziale-collettivo.md",
+        "./agents/architetto-residenziale-unifamiliare.md",
+        "./agents/architetto-restauro.md",
+        "./agents/architetto-ricettivo.md",
+        "./agents/architetto-ristorazione.md",
+        "./agents/architetto-riuso.md",
+        "./agents/architetto-rsa.md",
+        "./agents/architetto-sanita.md",
+        "./agents/architetto-scuole.md",
+        "./agents/architetto-senior.md",
+        "./agents/architetto-uffici.md",
+        "./agents/architetto-universita.md",
+        "./agents/avvocato-edilizia.md",
+        "./agents/bim-manager.md",
+        "./agents/collaudatore-impianti.md",
+        "./agents/computista-senior.md",
+        "./agents/consulente-ascensori.md",
+        "./agents/consulente-impermeabilizzazioni.md",
+        "./agents/consulente-involucro.md",
+        "./agents/consulente-pratiche-edilizie.md",
+        "./agents/coordinatore-sicurezza.md",
+        "./agents/direttore-lavori.md",
+        "./agents/esperto-accessibilita.md",
+        "./agents/funzionario-soprintendenza.md",
+        "./agents/geologo-geotecnico.md",
+        "./agents/impresa-senior.md",
+        "./agents/ingegnere-antincendio-impianti.md",
+        "./agents/ingegnere-idraulico-infrastrutture.md",
+        "./agents/ingegnere-impianti.md",
+        "./agents/ingegnere-strutturista.md",
+        "./agents/ingegnere-trasporti.md",
+        "./agents/istruttore-tecnico-comunale.md",
+        "./agents/lighting-designer.md",
+        "./agents/paesaggista.md",
+        "./agents/pianificatore-lavori.md",
+        "./agents/professionista-antincendio.md",
+        "./agents/progettista-firmatario.md",
+        "./agents/redattore-capitolati.md",
+        "./agents/ricerca-documenti.md",
+        "./agents/rup-committente.md",
+        "./agents/tecnico-acustico.md",
+        "./agents/tecnico-catastale.md",
+        "./agents/termotecnico.md",
+        "./agents/urbanista.md"
       ]
     },
     {
@@ -212,7 +265,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Progettazione e tipologie: 36 skill, 0 agenti e 0 comandi. Dal brief al concept: programma, distribuzione, pianta, sezione, prospetti, interni e lettura critica del progetto, con i consulenti per tipologia edilizia.",
+      "description": "Progettazione e tipologie: 36 skill, 19 agenti e 0 comandi. Dal brief al concept: programma, distribuzione, pianta, sezione, prospetti, interni e lettura critica del progetto, con i consulenti per tipologia edilizia.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/progettazione",
       "skills": [
@@ -252,6 +305,27 @@
         "./skills/studio-ombre",
         "./skills/studio-percorsi",
         "./skills/verifica-capacita-lotto"
+      ],
+      "agents": [
+        "./agents/architetto-biblioteche.md",
+        "./agents/architetto-commerciale.md",
+        "./agents/architetto-edifici-pubblici.md",
+        "./agents/architetto-impianti-sportivi.md",
+        "./agents/architetto-industriale.md",
+        "./agents/architetto-interni.md",
+        "./agents/architetto-laboratori.md",
+        "./agents/architetto-residenziale-collettivo.md",
+        "./agents/architetto-residenziale-unifamiliare.md",
+        "./agents/architetto-restauro.md",
+        "./agents/architetto-ricettivo.md",
+        "./agents/architetto-ristorazione.md",
+        "./agents/architetto-riuso.md",
+        "./agents/architetto-rsa.md",
+        "./agents/architetto-sanita.md",
+        "./agents/architetto-scuole.md",
+        "./agents/architetto-senior.md",
+        "./agents/architetto-uffici.md",
+        "./agents/architetto-universita.md"
       ]
     },
     {
@@ -264,7 +338,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Normativa, urbanistica e sicurezza: 37 skill, 0 agenti e 0 comandi. Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.",
+      "description": "Normativa, urbanistica e sicurezza: 37 skill, 11 agenti e 0 comandi. Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/normativa",
       "skills": [
@@ -305,6 +379,19 @@
         "./skills/verifica-conformita-progetto",
         "./skills/vincoli-paesaggistici",
         "./skills/zona-climatica"
+      ],
+      "agents": [
+        "./agents/consulente-pratiche-edilizie.md",
+        "./agents/esperto-accessibilita.md",
+        "./agents/funzionario-soprintendenza.md",
+        "./agents/geologo-geotecnico.md",
+        "./agents/ingegnere-idraulico-infrastrutture.md",
+        "./agents/ingegnere-trasporti.md",
+        "./agents/istruttore-tecnico-comunale.md",
+        "./agents/paesaggista.md",
+        "./agents/professionista-antincendio.md",
+        "./agents/tecnico-catastale.md",
+        "./agents/urbanista.md"
       ]
     },
     {
@@ -317,7 +404,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Strutture e impianti: 18 skill, 0 agenti e 0 comandi. Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predimensionamenti, cavedi, locali tecnici, acustica e attraversamenti.",
+      "description": "Strutture e impianti: 18 skill, 7 agenti e 0 comandi. Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predimensionamenti, cavedi, locali tecnici, acustica e attraversamenti.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/strutture-impianti",
       "skills": [
@@ -339,6 +426,15 @@
         "./skills/revisione-tavole-strutturali",
         "./skills/verifica-pilastro",
         "./skills/verifica-plinto"
+      ],
+      "agents": [
+        "./agents/collaudatore-impianti.md",
+        "./agents/consulente-ascensori.md",
+        "./agents/ingegnere-antincendio-impianti.md",
+        "./agents/ingegnere-impianti.md",
+        "./agents/ingegnere-strutturista.md",
+        "./agents/lighting-designer.md",
+        "./agents/tecnico-acustico.md"
       ]
     },
     {
@@ -351,7 +447,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Involucro, energia e sostenibilità: 27 skill, 0 agenti e 0 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
+      "description": "Involucro, energia e sostenibilità: 27 skill, 3 agenti e 0 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/involucro-energia",
       "skills": [
@@ -382,6 +478,11 @@
         "./skills/strategia-decarbonizzazione",
         "./skills/tenuta-aria-tracker",
         "./skills/verifica-condensa"
+      ],
+      "agents": [
+        "./agents/consulente-impermeabilizzazioni.md",
+        "./agents/consulente-involucro.md",
+        "./agents/termotecnico.md"
       ]
     },
     {
@@ -394,7 +495,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Elaborati, appalto e direzione lavori: 34 skill, 0 agenti e 0 comandi. Elaborati e capitolati, computi e offerte, campionature, chiarimenti, varianti, SAL, sicurezza in cantiere, chiusura lavori e collaudo.",
+      "description": "Elaborati, appalto e direzione lavori: 34 skill, 9 agenti e 0 comandi. Elaborati e capitolati, computi e offerte, campionature, chiarimenti, varianti, SAL, sicurezza in cantiere, chiusura lavori e collaudo.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/cantiere",
       "skills": [
@@ -432,6 +533,17 @@
         "./skills/segnalibri-tavole-pdf",
         "./skills/sicurezza-cantiere-psc",
         "./skills/varianti-tracker"
+      ],
+      "agents": [
+        "./agents/bim-manager.md",
+        "./agents/computista-senior.md",
+        "./agents/coordinatore-sicurezza.md",
+        "./agents/direttore-lavori.md",
+        "./agents/impresa-senior.md",
+        "./agents/pianificatore-lavori.md",
+        "./agents/redattore-capitolati.md",
+        "./agents/ricerca-documenti.md",
+        "./agents/rup-committente.md"
       ]
     },
     {
@@ -444,7 +556,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Studio professionale e contratti: 24 skill, 0 agenti e 0 comandi. Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.",
+      "description": "Studio professionale e contratti: 24 skill, 2 agenti e 0 comandi. Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/studio",
       "skills": [
@@ -472,6 +584,1109 @@
         "./skills/traduttore-per-committente",
         "./skills/valutazione-partecipazione-gara",
         "./skills/valutazione-post-occupazione"
+      ],
+      "agents": [
+        "./agents/avvocato-edilizia.md",
+        "./agents/progettista-firmatario.md"
+      ]
+    },
+    {
+      "name": "architetto-biblioteche",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un tipo edilizio cambiato sotto i piedi di tutti",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-biblioteche",
+      "keywords": [
+        "Cultura",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-biblioteche.md"
+      ]
+    },
+    {
+      "name": "architetto-commerciale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Vetrina, flussi e regole del centro commerciale",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-commerciale",
+      "keywords": [
+        "Commerciale",
+        "Tipologie",
+        "Interni"
+      ],
+      "agents": [
+        "./agents/architetto-commerciale.md"
+      ]
+    },
+    {
+      "name": "architetto-edifici-pubblici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura di municipi, uffici pubblici e sedi istituzionali",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-edifici-pubblici",
+      "keywords": [
+        "Lavori pubblici",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-edifici-pubblici.md"
+      ]
+    },
+    {
+      "name": "architetto-impianti-sportivi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Lato umido, lato asciutto e rumore",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-impianti-sportivi",
+      "keywords": [
+        "Sport",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-impianti-sportivi.md"
+      ]
+    },
+    {
+      "name": "architetto-industriale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Luci libere, baie di carico e piazzale",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-industriale",
+      "keywords": [
+        "Industriale",
+        "Logistica",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-industriale.md"
+      ]
+    },
+    {
+      "name": "architetto-interni",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Finiture, partizioni e arredi letti da un architetto d'interni",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-interni",
+      "keywords": [
+        "Interni",
+        "Materiali"
+      ],
+      "agents": [
+        "./agents/architetto-interni.md"
+      ]
+    },
+    {
+      "name": "architetto-laboratori",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Modulo, impianti e ciò che la ricerca richiede",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-laboratori",
+      "keywords": [
+        "Laboratori",
+        "Impianti",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-laboratori.md"
+      ]
+    },
+    {
+      "name": "architetto-residenziale-collettivo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Mix di alloggi, piano tipo e nucleo",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-residenziale-collettivo",
+      "keywords": [
+        "Residenziale",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-residenziale-collettivo.md"
+      ]
+    },
+    {
+      "name": "architetto-residenziale-unifamiliare",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Sito, pianta e il budget che nessuno ha ancora detto",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-residenziale-unifamiliare",
+      "keywords": [
+        "Residenziale",
+        "Committente"
+      ],
+      "agents": [
+        "./agents/architetto-residenziale-unifamiliare.md"
+      ]
+    },
+    {
+      "name": "architetto-restauro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura esperta di interventi su edifici storici e vincolati",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-restauro",
+      "keywords": [
+        "Restauro",
+        "Beni culturali",
+        "Esistente"
+      ],
+      "agents": [
+        "./agents/architetto-restauro.md"
+      ]
+    },
+    {
+      "name": "architetto-ricettivo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Sequenza dell'ospite, numero di camere e retro",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-ricettivo",
+      "keywords": [
+        "Ricettivo",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-ricettivo.md"
+      ]
+    },
+    {
+      "name": "architetto-ristorazione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cucina, coperti e attese",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-ristorazione",
+      "keywords": [
+        "Ristorazione",
+        "Tipologie",
+        "Interni"
+      ],
+      "agents": [
+        "./agents/architetto-ristorazione.md"
+      ]
+    },
+    {
+      "name": "architetto-riuso",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa permette l'edificio esistente, e quanto costa scoprirlo",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-riuso",
+      "keywords": [
+        "Esistente",
+        "Fattibilità",
+        "Strategia"
+      ],
+      "agents": [
+        "./agents/architetto-riuso.md"
+      ]
+    },
+    {
+      "name": "architetto-rsa",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura di RSA, residenze assistite e senior housing",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-rsa",
+      "keywords": [
+        "Sanità",
+        "Residenziale",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-rsa.md"
+      ]
+    },
+    {
+      "name": "architetto-sanita",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura esperta di ospedali, ambulatori e case di comunità",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-sanita",
+      "keywords": [
+        "Sanità",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-sanita.md"
+      ]
+    },
+    {
+      "name": "architetto-scuole",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura esperta di scuole e poli dell'infanzia",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-scuole",
+      "keywords": [
+        "Istruzione",
+        "Tipologie",
+        "Lavori pubblici"
+      ],
+      "agents": [
+        "./agents/architetto-scuole.md"
+      ]
+    },
+    {
+      "name": "architetto-senior",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un architetto con 25 anni di cantieri dice cosa farà saltare il progetto",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-senior",
+      "keywords": [
+        "Revisione",
+        "Rischi",
+        "Strategia"
+      ],
+      "agents": [
+        "./agents/architetto-senior.md"
+      ]
+    },
+    {
+      "name": "architetto-uffici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Densità, nucleo e come lavorano davvero le persone",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-uffici",
+      "keywords": [
+        "Uffici",
+        "Interni",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-uffici.md"
+      ]
+    },
+    {
+      "name": "architetto-universita",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura di aule, laboratori didattici e campus",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/architetto-universita",
+      "keywords": [
+        "Istruzione",
+        "Tipologie"
+      ],
+      "agents": [
+        "./agents/architetto-universita.md"
+      ]
+    },
+    {
+      "name": "avvocato-edilizia",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un contratto o una controversia letti da un legale del settore",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/avvocato-edilizia",
+      "keywords": [
+        "Contratti",
+        "Contenzioso",
+        "Rischi"
+      ],
+      "agents": [
+        "./agents/avvocato-edilizia.md"
+      ]
+    },
+    {
+      "name": "bim-manager",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura esperta di modelli, capitolati informativi e processi",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/bim-manager",
+      "keywords": [
+        "BIM",
+        "Lavori pubblici",
+        "Qualità"
+      ],
+      "agents": [
+        "./agents/bim-manager.md"
+      ]
+    },
+    {
+      "name": "collaudatore-impianti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "L'edificio farà ciò che i disegni promettono?",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/collaudatore-impianti",
+      "keywords": [
+        "Impianti",
+        "Collaudo",
+        "Qualità"
+      ],
+      "agents": [
+        "./agents/collaudatore-impianti.md"
+      ]
+    },
+    {
+      "name": "computista-senior",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa contiene davvero un numero, e cosa no",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/computista-senior",
+      "keywords": [
+        "Costi",
+        "Computo"
+      ],
+      "agents": [
+        "./agents/computista-senior.md"
+      ]
+    },
+    {
+      "name": "consulente-ascensori",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Se gli ascensori e i vani funzionano davvero",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/consulente-ascensori",
+      "keywords": [
+        "Impianti",
+        "Accessibilità"
+      ],
+      "agents": [
+        "./agents/consulente-ascensori.md"
+      ]
+    },
+    {
+      "name": "consulente-impermeabilizzazioni",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Tutto ciò che deve restare asciutto, interrato o esposto",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/consulente-impermeabilizzazioni",
+      "keywords": [
+        "Involucro",
+        "Interrati",
+        "Coperture"
+      ],
+      "agents": [
+        "./agents/consulente-impermeabilizzazioni.md"
+      ]
+    },
+    {
+      "name": "consulente-involucro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un controllo esperto su pareti, coperture e serramenti",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/consulente-involucro",
+      "keywords": [
+        "Involucro",
+        "Dettagli",
+        "Revisione"
+      ],
+      "agents": [
+        "./agents/consulente-involucro.md"
+      ]
+    },
+    {
+      "name": "consulente-pratiche-edilizie",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il percorso negli uffici, e come sbloccare una pratica ferma",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/consulente-pratiche-edilizie",
+      "keywords": [
+        "Titoli abilitativi",
+        "Strategia"
+      ],
+      "agents": [
+        "./agents/consulente-pratiche-edilizie.md"
+      ]
+    },
+    {
+      "name": "coordinatore-sicurezza",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il progetto e il cantiere letti da CSP e CSE",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/coordinatore-sicurezza",
+      "keywords": [
+        "Sicurezza",
+        "Cantiere"
+      ],
+      "agents": [
+        "./agents/coordinatore-sicurezza.md"
+      ]
+    },
+    {
+      "name": "direttore-lavori",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il progetto e il cantiere letti da chi ne risponde in cantiere",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/direttore-lavori",
+      "keywords": [
+        "Direzione lavori",
+        "Cantiere",
+        "Qualità"
+      ],
+      "agents": [
+        "./agents/direttore-lavori.md"
+      ]
+    },
+    {
+      "name": "esperto-accessibilita",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura del percorso reale, non della lista di elementi conformi",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/esperto-accessibilita",
+      "keywords": [
+        "Accessibilità",
+        "Revisione"
+      ],
+      "agents": [
+        "./agents/esperto-accessibilita.md"
+      ]
+    },
+    {
+      "name": "funzionario-soprintendenza",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il progetto letto da chi deve autorizzarlo per la tutela",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/funzionario-soprintendenza",
+      "keywords": [
+        "Beni culturali",
+        "Paesaggio",
+        "Restauro"
+      ],
+      "agents": [
+        "./agents/funzionario-soprintendenza.md"
+      ]
+    },
+    {
+      "name": "geologo-geotecnico",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura esperta di terreno, indagini e fondazioni",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/geologo-geotecnico",
+      "keywords": [
+        "Fondazioni",
+        "Strutture",
+        "Rischi"
+      ],
+      "agents": [
+        "./agents/geologo-geotecnico.md"
+      ]
+    },
+    {
+      "name": "impresa-senior",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il controllo di un costruttore esperto prima che il progetto vada in gara",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/impresa-senior",
+      "keywords": [
+        "Cantiere",
+        "Costruibilità",
+        "Gare"
+      ],
+      "agents": [
+        "./agents/impresa-senior.md"
+      ]
+    },
+    {
+      "name": "ingegnere-antincendio-impianti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Sprinkler, idranti, rivelazione e controllo fumi",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/ingegnere-antincendio-impianti",
+      "keywords": [
+        "Antincendio",
+        "Impianti"
+      ],
+      "agents": [
+        "./agents/ingegnere-antincendio-impianti.md"
+      ]
+    },
+    {
+      "name": "ingegnere-idraulico-infrastrutture",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Acqua, reti e sito con gli occhi di un ingegnere civile",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/ingegnere-idraulico-infrastrutture",
+      "keywords": [
+        "Esterni",
+        "Idraulica",
+        "Urbanizzazioni"
+      ],
+      "agents": [
+        "./agents/ingegnere-idraulico-infrastrutture.md"
+      ]
+    },
+    {
+      "name": "ingegnere-impianti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un controllo esperto su impianti meccanici ed elettrici e spazi",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/ingegnere-impianti",
+      "keywords": [
+        "Impianti",
+        "Coordinamento",
+        "Revisione"
+      ],
+      "agents": [
+        "./agents/ingegnere-impianti.md"
+      ]
+    },
+    {
+      "name": "ingegnere-strutturista",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un controllo esperto su percorso dei carichi e sistema sismico",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/ingegnere-strutturista",
+      "keywords": [
+        "Strutture",
+        "Sismica",
+        "Revisione"
+      ],
+      "agents": [
+        "./agents/ingegnere-strutturista.md"
+      ]
+    },
+    {
+      "name": "ingegnere-trasporti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Accessi, traffico indotto e cosa concluderà lo studio",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/ingegnere-trasporti",
+      "keywords": [
+        "Esterni",
+        "Mobilità",
+        "Urbanistica"
+      ],
+      "agents": [
+        "./agents/ingegnere-trasporti.md"
+      ]
+    },
+    {
+      "name": "istruttore-tecnico-comunale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Legge la pratica come chi può chiederti le integrazioni",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/istruttore-tecnico-comunale",
+      "keywords": [
+        "Titoli abilitativi",
+        "Revisione"
+      ],
+      "agents": [
+        "./agents/istruttore-tecnico-comunale.md"
+      ]
+    },
+    {
+      "name": "lighting-designer",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Come apparirà lo spazio, non solo quanti lux misura",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/lighting-designer",
+      "keywords": [
+        "Illuminazione",
+        "Interni",
+        "Comfort"
+      ],
+      "agents": [
+        "./agents/lighting-designer.md"
+      ]
+    },
+    {
+      "name": "paesaggista",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Sito, suolo, acqua e piante con gli occhi di un paesaggista",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/paesaggista",
+      "keywords": [
+        "Esterni",
+        "Paesaggio",
+        "Sostenibilità"
+      ],
+      "agents": [
+        "./agents/paesaggista.md"
+      ]
+    },
+    {
+      "name": "pianificatore-lavori",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa controlla davvero la data di fine, e chi la controlla",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/pianificatore-lavori",
+      "keywords": [
+        "Cronoprogramma",
+        "Cantiere"
+      ],
+      "agents": [
+        "./agents/pianificatore-lavori.md"
+      ]
+    },
+    {
+      "name": "professionista-antincendio",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Quale strada di prevenzione incendi conviene a questo edificio",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/professionista-antincendio",
+      "keywords": [
+        "Antincendio",
+        "Strategia"
+      ],
+      "agents": [
+        "./agents/professionista-antincendio.md"
+      ]
+    },
+    {
+      "name": "progettista-firmatario",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa stai per firmare o asseverare, letto da chi ne risponde",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/progettista-firmatario",
+      "keywords": [
+        "Responsabilità",
+        "Titoli abilitativi",
+        "Qualità"
+      ],
+      "agents": [
+        "./agents/progettista-firmatario.md"
+      ]
+    },
+    {
+      "name": "redattore-capitolati",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Come leggerà le parole chi cerca margini",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/redattore-capitolati",
+      "keywords": [
+        "Capitolati",
+        "Contratti"
+      ],
+      "agents": [
+        "./agents/redattore-capitolati.md"
+      ]
+    },
+    {
+      "name": "ricerca-documenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trova una risposta nei tuoi file, con la citazione",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/ricerca-documenti",
+      "keywords": [
+        "Lettura documenti",
+        "Gestione documenti"
+      ],
+      "agents": [
+        "./agents/ricerca-documenti.md"
+      ]
+    },
+    {
+      "name": "rup-committente",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "La tua proposta letta da chi la paga e ne risponde",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/rup-committente",
+      "keywords": [
+        "Committente",
+        "Lavori pubblici",
+        "Decisioni"
+      ],
+      "agents": [
+        "./agents/rup-committente.md"
+      ]
+    },
+    {
+      "name": "tecnico-acustico",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un controllo esperto su isolamento, rumore e acustica degli ambienti",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/tecnico-acustico",
+      "keywords": [
+        "Acustica",
+        "Revisione"
+      ],
+      "agents": [
+        "./agents/tecnico-acustico.md"
+      ]
+    },
+    {
+      "name": "tecnico-catastale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Catasto, planimetrie e mappe letti da chi fa le pratiche",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/tecnico-catastale",
+      "keywords": [
+        "Catasto",
+        "Due diligence"
+      ],
+      "agents": [
+        "./agents/tecnico-catastale.md"
+      ]
+    },
+    {
+      "name": "termotecnico",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura esperta di modelli e relazioni energetiche",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/termotecnico",
+      "keywords": [
+        "Energia",
+        "Revisione"
+      ],
+      "agents": [
+        "./agents/termotecnico.md"
+      ]
+    },
+    {
+      "name": "urbanista",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettura urbanistica di masterplan, piani attuativi e spazio pubblico",
+      "category": "agente",
+      "homepage": "https://max3007.github.io/architettura-skill/#/agente/urbanista",
+      "keywords": [
+        "Urbanistica",
+        "Spazio pubblico",
+        "Strategia"
+      ],
+      "agents": [
+        "./agents/urbanista.md"
       ]
     },
     {

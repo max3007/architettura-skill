@@ -51,6 +51,30 @@ Plugin: `progettazione-tipologie@architettura-skill`
 | [`studio-percorsi`](skills/studio-percorsi) | Studio percorsi | Segui ogni percorso e trova dove due flussi si incontrano senza dover |
 | [`verifica-capacita-lotto`](skills/verifica-capacita-lotto) | Verifica capacità lotto | I conti su quanto si costruisce sul lotto con i tuoi limiti |
 
+### Agenti (19)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`architetto-interni`](agents/architetto-interni.md) | Architetto d'interni | Finiture, partizioni e arredi letti da un architetto d'interni |
+| [`architetto-impianti-sportivi`](agents/architetto-impianti-sportivi.md) | Architetto degli impianti sportivi | Lato umido, lato asciutto e rumore |
+| [`architetto-uffici`](agents/architetto-uffici.md) | Architetto degli spazi di lavoro | Densità, nucleo e come lavorano davvero le persone |
+| [`architetto-laboratori`](agents/architetto-laboratori.md) | Architetto dei laboratori | Modulo, impianti e ciò che la ricerca richiede |
+| [`architetto-commerciale`](agents/architetto-commerciale.md) | Architetto del commercio | Vetrina, flussi e regole del centro commerciale |
+| [`architetto-restauro`](agents/architetto-restauro.md) | Architetto del restauro | Una lettura esperta di interventi su edifici storici e vincolati |
+| [`architetto-riuso`](agents/architetto-riuso.md) | Architetto del riuso | Cosa permette l'edificio esistente, e quanto costa scoprirlo |
+| [`architetto-scuole`](agents/architetto-scuole.md) | Architetto dell'edilizia scolastica | Una lettura esperta di scuole e poli dell'infanzia |
+| [`architetto-ricettivo`](agents/architetto-ricettivo.md) | Architetto dell'ospitalità | Sequenza dell'ospite, numero di camere e retro |
+| [`architetto-residenziale-unifamiliare`](agents/architetto-residenziale-unifamiliare.md) | Architetto della casa unifamiliare | Sito, pianta e il budget che nessuno ha ancora detto |
+| [`architetto-residenziale-collettivo`](agents/architetto-residenziale-collettivo.md) | Architetto della residenza collettiva | Mix di alloggi, piano tipo e nucleo |
+| [`architetto-ristorazione`](agents/architetto-ristorazione.md) | Architetto della ristorazione | Cucina, coperti e attese |
+| [`architetto-sanita`](agents/architetto-sanita.md) | Architetto della sanità | Una lettura esperta di ospedali, ambulatori e case di comunità |
+| [`architetto-biblioteche`](agents/architetto-biblioteche.md) | Architetto delle biblioteche | Un tipo edilizio cambiato sotto i piedi di tutti |
+| [`architetto-rsa`](agents/architetto-rsa.md) | Architetto delle strutture per anziani | Una lettura di RSA, residenze assistite e senior housing |
+| [`architetto-edifici-pubblici`](agents/architetto-edifici-pubblici.md) | Architetto di edifici pubblici | Una lettura di municipi, uffici pubblici e sedi istituzionali |
+| [`architetto-universita`](agents/architetto-universita.md) | Architetto di edifici universitari | Una lettura di aule, laboratori didattici e campus |
+| [`architetto-industriale`](agents/architetto-industriale.md) | Architetto industriale e della logistica | Luci libere, baie di carico e piazzale |
+| [`architetto-senior`](agents/architetto-senior.md) | Architetto senior | Un architetto con 25 anni di cantieri dice cosa farà saltare il progetto |
+
 ## Normativa, urbanistica e sicurezza
 
 Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.
@@ -99,6 +123,22 @@ Plugin: `normativa-urbanistica@architettura-skill`
 | [`vincoli-paesaggistici`](skills/vincoli-paesaggistici) | Vincoli paesaggistici e culturali | Capisci se e quale autorizzazione paesaggistica o culturale serve |
 | [`zona-climatica`](skills/zona-climatica) | Zona climatica | Zona climatica del Comune e requisiti energetici che ne dipendono |
 
+### Agenti (11)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`consulente-pratiche-edilizie`](agents/consulente-pratiche-edilizie.md) | Consulente pratiche edilizie | Il percorso negli uffici, e come sbloccare una pratica ferma |
+| [`esperto-accessibilita`](agents/esperto-accessibilita.md) | Esperto di accessibilità | Una lettura del percorso reale, non della lista di elementi conformi |
+| [`funzionario-soprintendenza`](agents/funzionario-soprintendenza.md) | Funzionario della Soprintendenza | Il progetto letto da chi deve autorizzarlo per la tutela |
+| [`geologo-geotecnico`](agents/geologo-geotecnico.md) | Geologo e geotecnico | Una lettura esperta di terreno, indagini e fondazioni |
+| [`ingegnere-trasporti`](agents/ingegnere-trasporti.md) | Ingegnere dei trasporti | Accessi, traffico indotto e cosa concluderà lo studio |
+| [`ingegnere-idraulico-infrastrutture`](agents/ingegnere-idraulico-infrastrutture.md) | Ingegnere idraulico e infrastrutture | Acqua, reti e sito con gli occhi di un ingegnere civile |
+| [`istruttore-tecnico-comunale`](agents/istruttore-tecnico-comunale.md) | Istruttore tecnico comunale | Legge la pratica come chi può chiederti le integrazioni |
+| [`paesaggista`](agents/paesaggista.md) | Paesaggista | Sito, suolo, acqua e piante con gli occhi di un paesaggista |
+| [`professionista-antincendio`](agents/professionista-antincendio.md) | Professionista antincendio | Quale strada di prevenzione incendi conviene a questo edificio |
+| [`tecnico-catastale`](agents/tecnico-catastale.md) | Tecnico catastale | Catasto, planimetrie e mappe letti da chi fa le pratiche |
+| [`urbanista`](agents/urbanista.md) | Urbanista | Una lettura urbanistica di masterplan, piani attuativi e spazio pubblico |
+
 ## Strutture e impianti
 
 Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predimensionamenti, cavedi, locali tecnici, acustica e attraversamenti.
@@ -127,6 +167,18 @@ Plugin: `strutture-impianti@architettura-skill`
 | [`revisione-tavole-strutturali`](skills/revisione-tavole-strutturali) | Revisione tavole strutturali | Leggi il progetto strutturale dal lato dell'architetto |
 | [`verifica-pilastro`](skills/verifica-pilastro) | Verifica pilastro | Verifica indicativa di un pilastro compresso con i valori della norma |
 | [`verifica-plinto`](skills/verifica-plinto) | Verifica plinto | Ingombro indicativo di un plinto con la resistenza della tua relazione |
+
+### Agenti (7)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`collaudatore-impianti`](agents/collaudatore-impianti.md) | Commissioning e collaudo impianti | L'edificio farà ciò che i disegni promettono? |
+| [`consulente-ascensori`](agents/consulente-ascensori.md) | Consulente impianti di sollevamento | Se gli ascensori e i vani funzionano davvero |
+| [`ingegnere-antincendio-impianti`](agents/ingegnere-antincendio-impianti.md) | Ingegnere degli impianti antincendio | Sprinkler, idranti, rivelazione e controllo fumi |
+| [`ingegnere-impianti`](agents/ingegnere-impianti.md) | Ingegnere impiantista | Un controllo esperto su impianti meccanici ed elettrici e spazi |
+| [`ingegnere-strutturista`](agents/ingegnere-strutturista.md) | Ingegnere strutturista | Un controllo esperto su percorso dei carichi e sistema sismico |
+| [`lighting-designer`](agents/lighting-designer.md) | Lighting designer | Come apparirà lo spazio, non solo quanti lux misura |
+| [`tecnico-acustico`](agents/tecnico-acustico.md) | Tecnico competente in acustica | Un controllo esperto su isolamento, rumore e acustica degli ambienti |
 
 ## Involucro, energia e sostenibilità
 
@@ -165,6 +217,14 @@ Plugin: `involucro-energia@architettura-skill`
 | [`strategia-decarbonizzazione`](skills/strategia-decarbonizzazione) | Strategia di decarbonizzazione | Un percorso pluriennale verso emissioni più basse per edificio o patrimonio |
 | [`tenuta-aria-tracker`](skills/tenuta-aria-tracker) | Tenuta all'aria tracker | Un obiettivo di tenuta all'aria dal capitolato al Blower Door Test |
 | [`verifica-condensa`](skills/verifica-condensa) | Verifica condensa | Profilo di temperatura e vapore e punto di condensa nella stratigrafia |
+
+### Agenti (3)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`consulente-involucro`](agents/consulente-involucro.md) | Consulente di involucro | Un controllo esperto su pareti, coperture e serramenti |
+| [`consulente-impermeabilizzazioni`](agents/consulente-impermeabilizzazioni.md) | Consulente impermeabilizzazioni | Tutto ciò che deve restare asciutto, interrato o esposto |
+| [`termotecnico`](agents/termotecnico.md) | Termotecnico | Una lettura esperta di modelli e relazioni energetiche |
 
 ## Elaborati, appalto e direzione lavori
 
@@ -211,6 +271,20 @@ Plugin: `appalto-cantiere@architettura-skill`
 | [`sicurezza-cantiere-psc`](skills/sicurezza-cantiere-psc) | Sicurezza cantiere PSC | Adempimenti del Titolo IV: PSC, notifica, costi della sicurezza, POS |
 | [`varianti-tracker`](skills/varianti-tracker) | Varianti tracker | Ogni modifica dalla prima menzione all'approvazione, anche quelle ferme |
 
+### Agenti (9)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`bim-manager`](agents/bim-manager.md) | BIM manager | Una lettura esperta di modelli, capitolati informativi e processi |
+| [`computista-senior`](agents/computista-senior.md) | Computista senior | Cosa contiene davvero un numero, e cosa no |
+| [`coordinatore-sicurezza`](agents/coordinatore-sicurezza.md) | Coordinatore per la sicurezza | Il progetto e il cantiere letti da CSP e CSE |
+| [`direttore-lavori`](agents/direttore-lavori.md) | Direttore dei lavori | Il progetto e il cantiere letti da chi ne risponde in cantiere |
+| [`impresa-senior`](agents/impresa-senior.md) | Direttore tecnico d'impresa | Il controllo di un costruttore esperto prima che il progetto vada in gara |
+| [`pianificatore-lavori`](agents/pianificatore-lavori.md) | Pianificatore dei lavori | Cosa controlla davvero la data di fine, e chi la controlla |
+| [`redattore-capitolati`](agents/redattore-capitolati.md) | Redattore di capitolati | Come leggerà le parole chi cerca margini |
+| [`ricerca-documenti`](agents/ricerca-documenti.md) | Ricerca documenti | Trova una risposta nei tuoi file, con la citazione |
+| [`rup-committente`](agents/rup-committente.md) | RUP e rappresentante del committente | La tua proposta letta da chi la paga e ne risponde |
+
 ## Studio professionale e contratti
 
 Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.
@@ -245,3 +319,10 @@ Plugin: `studio-professionale@architettura-skill`
 | [`traduttore-per-committente`](skills/traduttore-per-committente) | Traduttore per il committente | Dal linguaggio tecnico a quello del committente, e ritorno |
 | [`valutazione-partecipazione-gara`](skills/valutazione-partecipazione-gara) | Valutazione partecipazione gara | Decidi se partecipare a una gara prima che ti costi |
 | [`valutazione-post-occupazione`](skills/valutazione-post-occupazione) | Valutazione post-occupazione | Scopri come l'edificio è usato davvero, e dillo a qualcuno |
+
+### Agenti (2)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`avvocato-edilizia`](agents/avvocato-edilizia.md) | Avvocato esperto di edilizia e appalti | Un contratto o una controversia letti da un legale del settore |
+| [`progettista-firmatario`](agents/progettista-firmatario.md) | Progettista firmatario | Cosa stai per firmare o asseverare, letto da chi ne risponde |
