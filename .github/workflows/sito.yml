@@ -2,7 +2,6 @@ name: Pubblica sito
 
 on:
   push:
-    branches: [main]
     paths: ["sito/**", "skill/**", "agenti/**", "comandi/**", "tools/build.py", ".github/workflows/sito.yml"]
   workflow_dispatch:
 
@@ -17,6 +16,8 @@ concurrency:
 
 jobs:
   pubblica:
+    # pubblica solo dal ramo di default del repository
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -44,4 +44,4 @@ python3 tools/test_script.py    # test degli script
 ```
 
 La CI esegue `tools/build.py --check` e i test; la pubblicazione del sito parte
-dal ramo `main`.
+dal ramo di default del repository.
