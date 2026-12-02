@@ -1,6 +1,6 @@
 """Sorgente degli agenti specialisti (strutture-impianti, involucro-energia, cantiere, studio).
 
-Eseguito una tantum per generare agents/*.md; i file generati sono la fonte unica.
+Eseguito una tantum per generare agenti/*.md; i file generati sono la fonte unica.
 """
 from pathlib import Path
 import importlib.util, sys
@@ -256,7 +256,7 @@ def render(a):
 
 
 if __name__ == "__main__":
-    out = Path(__file__).resolve().parents[2] / "agents"
+    out = Path(__file__).resolve().parents[2] / "agenti"
     for a in A:
         (out / f"{a['name']}.md").write_text(render(a), encoding="utf-8")
     print(len(A), "agenti scritti")

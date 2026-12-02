@@ -20,239 +20,295 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Tutto il catalogo per la professione di architetto in Italia: 176 skill, 51 agenti e 0 comandi.",
+      "description": "Tutto il catalogo per la professione di architetto in Italia: 176 skill, 51 agenti e 54 comandi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/",
       "skills": [
-        "./skills/abachi-builder",
-        "./skills/accessibilita-lotto",
-        "./skills/affollamento",
-        "./skills/analisi-offerte",
-        "./skills/analisi-ritardi",
-        "./skills/analisi-sito",
-        "./skills/analisi-viste",
-        "./skills/audit-modello-bim",
-        "./skills/audit-standard-grafici",
-        "./skills/avvio-progetto",
-        "./skills/azioni-neve-vento",
-        "./skills/bagno-accessibile",
-        "./skills/barriere-architettoniche-tracker",
-        "./skills/bilancio-potenze-quadro",
-        "./skills/bonus-edilizi-tracker",
-        "./skills/calcolo-compenso",
-        "./skills/cam-edilizia-tracker",
-        "./skills/carbonio-incorporato-tracker",
-        "./skills/checklist-elaborati",
-        "./skills/checklist-involucro",
-        "./skills/chiusura-lavori-checklist",
-        "./skills/compartimentazione",
-        "./skills/compensi-tracker",
-        "./skills/computo-metrico-builder",
-        "./skills/confronto-documenti",
-        "./skills/confronto-involucro",
-        "./skills/confronto-opzioni",
-        "./skills/confronto-tavole",
-        "./skills/continuita-strati-involucro",
-        "./skills/controllo-puntuale-norma",
-        "./skills/critica-per-riferimenti",
-        "./skills/critica-progetto",
-        "./skills/diagnosi-infiltrazioni",
-        "./skills/diagramma-distribuzione-piani",
-        "./skills/dimensionamento-canali",
-        "./skills/disciplinare-incarico-builder",
-        "./skills/distanze-legali",
-        "./skills/estrazione-abachi",
-        "./skills/genera-documenti",
-        "./skills/gestione-contenzioso",
-        "./skills/giornale-lavori",
-        "./skills/indice-capitolato-builder",
-        "./skills/leed-tracker",
-        "./skills/lettura-ape",
-        "./skills/lettura-computo",
-        "./skills/lettura-correzioni-grafiche",
-        "./skills/lettura-documenti",
-        "./skills/lettura-foto-cantiere",
-        "./skills/lettura-norma",
-        "./skills/lettura-norma-uni",
-        "./skills/lettura-prg-comunale",
-        "./skills/lettura-programma-funzionale",
-        "./skills/lettura-provvedimento-ente",
-        "./skills/lettura-relazione-asseverata",
-        "./skills/lettura-relazione-calcolo",
-        "./skills/lettura-scheda-tecnica",
-        "./skills/lettura-schizzo",
-        "./skills/lettura-set-elaborati",
-        "./skills/lettura-tabelle-consulenti",
-        "./skills/lettura-tavola",
-        "./skills/lettura-thread",
-        "./skills/lettura-verbali",
-        "./skills/lezioni-apprese",
-        "./skills/lista-lavorazioni-residue",
-        "./skills/manutenzione-facciate",
-        "./skills/mappa-stakeholder",
-        "./skills/matrice-adiacenze",
-        "./skills/misurazione-superfici",
-        "./skills/modulo-facciata",
-        "./skills/offerta-tecnica-builder",
-        "./skills/opportunita-tracker",
-        "./skills/ordine-del-giorno-builder",
-        "./skills/ore-commessa-tracker",
-        "./skills/organizza-cartelle",
-        "./skills/ottimizzazione-costi",
-        "./skills/parametri-sismici",
-        "./skills/passivhaus-casaclima-tracker",
-        "./skills/permesso-in-deroga-builder",
-        "./skills/piano-attuativo-tracker",
-        "./skills/polizze-assicurative",
-        "./skills/posa-serramento",
-        "./skills/pratica-antincendio",
-        "./skills/pratiche-catastali",
-        "./skills/predimensionamento-trave",
-        "./skills/profilo-normativo",
-        "./skills/progetto-ampliamento",
-        "./skills/progetto-arredi-su-misura",
-        "./skills/progetto-ascensore",
-        "./skills/progetto-bagno",
-        "./skills/progetto-balcone",
-        "./skills/progetto-cabina-elettrica",
-        "./skills/progetto-centrale-termica",
-        "./skills/progetto-controsoffitto",
-        "./skills/progetto-copertura",
-        "./skills/progetto-cucina",
-        "./skills/progetto-esodo",
-        "./skills/progetto-giunti",
-        "./skills/progetto-ingresso",
-        "./skills/progetto-interni",
-        "./skills/progetto-involucro",
-        "./skills/progetto-isolamento-acustico",
-        "./skills/progetto-nucleo-distributivo",
-        "./skills/progetto-parapetto-copertura",
-        "./skills/progetto-parcheggi",
-        "./skills/progetto-parete-esterna",
-        "./skills/progetto-scala",
-        "./skills/progetto-strutture-interrate",
-        "./skills/progetto-tramezzi",
-        "./skills/progetto-ventilazione",
-        "./skills/programma-spazi",
-        "./skills/pulizia-appunti-riunione",
-        "./skills/quadro-normativo-builder",
-        "./skills/registro-campionature-builder",
-        "./skills/registro-coordinamento",
-        "./skills/registro-elaborati",
-        "./skills/registro-progetto",
-        "./skills/relazione-illustrativa",
-        "./skills/relazione-legge-10",
-        "./skills/requisiti-gara-builder",
-        "./skills/requisiti-igienico-sanitari",
-        "./skills/revisione-attraversamenti",
-        "./skills/revisione-brief",
-        "./skills/revisione-campionature",
-        "./skills/revisione-capitolato",
-        "./skills/revisione-contratti-consulenti",
-        "./skills/revisione-contratto-incarico",
-        "./skills/revisione-costruibilita",
-        "./skills/revisione-cronoprogramma",
-        "./skills/revisione-facciata-continua",
-        "./skills/revisione-impianti",
-        "./skills/revisione-pianta",
-        "./skills/revisione-progetto-urbanizzazioni",
-        "./skills/revisione-prospetti",
-        "./skills/revisione-relazione-geologica",
-        "./skills/revisione-rilievo",
-        "./skills/revisione-security",
-        "./skills/revisione-sezione",
-        "./skills/revisione-stratigrafia",
-        "./skills/revisione-tavole-consulenti",
-        "./skills/revisione-tavole-strutturali",
-        "./skills/revisione-variante",
-        "./skills/ricerca-riferimenti",
-        "./skills/richiesta-chiarimento-builder",
-        "./skills/richieste-chiarimento-tracker",
-        "./skills/riconciliazione-budget",
-        "./skills/rilievo-stato-di-fatto",
-        "./skills/risposta-integrazioni-builder",
-        "./skills/segnalibri-tavole-pdf",
-        "./skills/sicurezza-cantiere-psc",
-        "./skills/sintesi-urbanistica",
-        "./skills/sito-progetto-builder",
-        "./skills/smaltimento-acque-copertura",
-        "./skills/soluzione-alternativa-builder",
-        "./skills/stato-legittimo",
-        "./skills/strategia-decarbonizzazione",
-        "./skills/studio-allestimento",
-        "./skills/studio-concept",
-        "./skills/studio-fasi-esecutive",
-        "./skills/studio-illuminazione-naturale",
-        "./skills/studio-ombre",
-        "./skills/studio-percorsi",
-        "./skills/tenuta-aria-tracker",
-        "./skills/titoli-abilitativi-tracker",
-        "./skills/traduttore-per-committente",
-        "./skills/valutazione-partecipazione-gara",
-        "./skills/valutazione-post-occupazione",
-        "./skills/varianti-tracker",
-        "./skills/verifica-applicabilita",
-        "./skills/verifica-capacita-lotto",
-        "./skills/verifica-citazioni",
-        "./skills/verifica-condensa",
-        "./skills/verifica-conformita-progetto",
-        "./skills/verifica-pilastro",
-        "./skills/verifica-plinto",
-        "./skills/vincoli-paesaggistici",
-        "./skills/zona-climatica"
+        "./skill/abachi-builder",
+        "./skill/accessibilita-lotto",
+        "./skill/affollamento",
+        "./skill/analisi-offerte",
+        "./skill/analisi-ritardi",
+        "./skill/analisi-sito",
+        "./skill/analisi-viste",
+        "./skill/audit-modello-bim",
+        "./skill/audit-standard-grafici",
+        "./skill/avvio-progetto",
+        "./skill/azioni-neve-vento",
+        "./skill/bagno-accessibile",
+        "./skill/barriere-architettoniche-tracker",
+        "./skill/bilancio-potenze-quadro",
+        "./skill/bonus-edilizi-tracker",
+        "./skill/calcolo-compenso",
+        "./skill/cam-edilizia-tracker",
+        "./skill/carbonio-incorporato-tracker",
+        "./skill/checklist-elaborati",
+        "./skill/checklist-involucro",
+        "./skill/chiusura-lavori-checklist",
+        "./skill/compartimentazione",
+        "./skill/compensi-tracker",
+        "./skill/computo-metrico-builder",
+        "./skill/confronto-documenti",
+        "./skill/confronto-involucro",
+        "./skill/confronto-opzioni",
+        "./skill/confronto-tavole",
+        "./skill/continuita-strati-involucro",
+        "./skill/controllo-puntuale-norma",
+        "./skill/critica-per-riferimenti",
+        "./skill/critica-progetto",
+        "./skill/diagnosi-infiltrazioni",
+        "./skill/diagramma-distribuzione-piani",
+        "./skill/dimensionamento-canali",
+        "./skill/disciplinare-incarico-builder",
+        "./skill/distanze-legali",
+        "./skill/estrazione-abachi",
+        "./skill/genera-documenti",
+        "./skill/gestione-contenzioso",
+        "./skill/giornale-lavori",
+        "./skill/indice-capitolato-builder",
+        "./skill/leed-tracker",
+        "./skill/lettura-ape",
+        "./skill/lettura-computo",
+        "./skill/lettura-correzioni-grafiche",
+        "./skill/lettura-documenti",
+        "./skill/lettura-foto-cantiere",
+        "./skill/lettura-norma",
+        "./skill/lettura-norma-uni",
+        "./skill/lettura-prg-comunale",
+        "./skill/lettura-programma-funzionale",
+        "./skill/lettura-provvedimento-ente",
+        "./skill/lettura-relazione-asseverata",
+        "./skill/lettura-relazione-calcolo",
+        "./skill/lettura-scheda-tecnica",
+        "./skill/lettura-schizzo",
+        "./skill/lettura-set-elaborati",
+        "./skill/lettura-tabelle-consulenti",
+        "./skill/lettura-tavola",
+        "./skill/lettura-thread",
+        "./skill/lettura-verbali",
+        "./skill/lezioni-apprese",
+        "./skill/lista-lavorazioni-residue",
+        "./skill/manutenzione-facciate",
+        "./skill/mappa-stakeholder",
+        "./skill/matrice-adiacenze",
+        "./skill/misurazione-superfici",
+        "./skill/modulo-facciata",
+        "./skill/offerta-tecnica-builder",
+        "./skill/opportunita-tracker",
+        "./skill/ordine-del-giorno-builder",
+        "./skill/ore-commessa-tracker",
+        "./skill/organizza-cartelle",
+        "./skill/ottimizzazione-costi",
+        "./skill/parametri-sismici",
+        "./skill/passivhaus-casaclima-tracker",
+        "./skill/permesso-in-deroga-builder",
+        "./skill/piano-attuativo-tracker",
+        "./skill/polizze-assicurative",
+        "./skill/posa-serramento",
+        "./skill/pratica-antincendio",
+        "./skill/pratiche-catastali",
+        "./skill/predimensionamento-trave",
+        "./skill/profilo-normativo",
+        "./skill/progetto-ampliamento",
+        "./skill/progetto-arredi-su-misura",
+        "./skill/progetto-ascensore",
+        "./skill/progetto-bagno",
+        "./skill/progetto-balcone",
+        "./skill/progetto-cabina-elettrica",
+        "./skill/progetto-centrale-termica",
+        "./skill/progetto-controsoffitto",
+        "./skill/progetto-copertura",
+        "./skill/progetto-cucina",
+        "./skill/progetto-esodo",
+        "./skill/progetto-giunti",
+        "./skill/progetto-ingresso",
+        "./skill/progetto-interni",
+        "./skill/progetto-involucro",
+        "./skill/progetto-isolamento-acustico",
+        "./skill/progetto-nucleo-distributivo",
+        "./skill/progetto-parapetto-copertura",
+        "./skill/progetto-parcheggi",
+        "./skill/progetto-parete-esterna",
+        "./skill/progetto-scala",
+        "./skill/progetto-strutture-interrate",
+        "./skill/progetto-tramezzi",
+        "./skill/progetto-ventilazione",
+        "./skill/programma-spazi",
+        "./skill/pulizia-appunti-riunione",
+        "./skill/quadro-normativo-builder",
+        "./skill/registro-campionature-builder",
+        "./skill/registro-coordinamento",
+        "./skill/registro-elaborati",
+        "./skill/registro-progetto",
+        "./skill/relazione-illustrativa",
+        "./skill/relazione-legge-10",
+        "./skill/requisiti-gara-builder",
+        "./skill/requisiti-igienico-sanitari",
+        "./skill/revisione-attraversamenti",
+        "./skill/revisione-brief",
+        "./skill/revisione-campionature",
+        "./skill/revisione-capitolato",
+        "./skill/revisione-contratti-consulenti",
+        "./skill/revisione-contratto-incarico",
+        "./skill/revisione-costruibilita",
+        "./skill/revisione-cronoprogramma",
+        "./skill/revisione-facciata-continua",
+        "./skill/revisione-impianti",
+        "./skill/revisione-pianta",
+        "./skill/revisione-progetto-urbanizzazioni",
+        "./skill/revisione-prospetti",
+        "./skill/revisione-relazione-geologica",
+        "./skill/revisione-rilievo",
+        "./skill/revisione-security",
+        "./skill/revisione-sezione",
+        "./skill/revisione-stratigrafia",
+        "./skill/revisione-tavole-consulenti",
+        "./skill/revisione-tavole-strutturali",
+        "./skill/revisione-variante",
+        "./skill/ricerca-riferimenti",
+        "./skill/richiesta-chiarimento-builder",
+        "./skill/richieste-chiarimento-tracker",
+        "./skill/riconciliazione-budget",
+        "./skill/rilievo-stato-di-fatto",
+        "./skill/risposta-integrazioni-builder",
+        "./skill/segnalibri-tavole-pdf",
+        "./skill/sicurezza-cantiere-psc",
+        "./skill/sintesi-urbanistica",
+        "./skill/sito-progetto-builder",
+        "./skill/smaltimento-acque-copertura",
+        "./skill/soluzione-alternativa-builder",
+        "./skill/stato-legittimo",
+        "./skill/strategia-decarbonizzazione",
+        "./skill/studio-allestimento",
+        "./skill/studio-concept",
+        "./skill/studio-fasi-esecutive",
+        "./skill/studio-illuminazione-naturale",
+        "./skill/studio-ombre",
+        "./skill/studio-percorsi",
+        "./skill/tenuta-aria-tracker",
+        "./skill/titoli-abilitativi-tracker",
+        "./skill/traduttore-per-committente",
+        "./skill/valutazione-partecipazione-gara",
+        "./skill/valutazione-post-occupazione",
+        "./skill/varianti-tracker",
+        "./skill/verifica-applicabilita",
+        "./skill/verifica-capacita-lotto",
+        "./skill/verifica-citazioni",
+        "./skill/verifica-condensa",
+        "./skill/verifica-conformita-progetto",
+        "./skill/verifica-pilastro",
+        "./skill/verifica-plinto",
+        "./skill/vincoli-paesaggistici",
+        "./skill/zona-climatica"
       ],
       "agents": [
-        "./agents/architetto-biblioteche.md",
-        "./agents/architetto-commerciale.md",
-        "./agents/architetto-edifici-pubblici.md",
-        "./agents/architetto-impianti-sportivi.md",
-        "./agents/architetto-industriale.md",
-        "./agents/architetto-interni.md",
-        "./agents/architetto-laboratori.md",
-        "./agents/architetto-residenziale-collettivo.md",
-        "./agents/architetto-residenziale-unifamiliare.md",
-        "./agents/architetto-restauro.md",
-        "./agents/architetto-ricettivo.md",
-        "./agents/architetto-ristorazione.md",
-        "./agents/architetto-riuso.md",
-        "./agents/architetto-rsa.md",
-        "./agents/architetto-sanita.md",
-        "./agents/architetto-scuole.md",
-        "./agents/architetto-senior.md",
-        "./agents/architetto-uffici.md",
-        "./agents/architetto-universita.md",
-        "./agents/avvocato-edilizia.md",
-        "./agents/bim-manager.md",
-        "./agents/collaudatore-impianti.md",
-        "./agents/computista-senior.md",
-        "./agents/consulente-ascensori.md",
-        "./agents/consulente-impermeabilizzazioni.md",
-        "./agents/consulente-involucro.md",
-        "./agents/consulente-pratiche-edilizie.md",
-        "./agents/coordinatore-sicurezza.md",
-        "./agents/direttore-lavori.md",
-        "./agents/esperto-accessibilita.md",
-        "./agents/funzionario-soprintendenza.md",
-        "./agents/geologo-geotecnico.md",
-        "./agents/impresa-senior.md",
-        "./agents/ingegnere-antincendio-impianti.md",
-        "./agents/ingegnere-idraulico-infrastrutture.md",
-        "./agents/ingegnere-impianti.md",
-        "./agents/ingegnere-strutturista.md",
-        "./agents/ingegnere-trasporti.md",
-        "./agents/istruttore-tecnico-comunale.md",
-        "./agents/lighting-designer.md",
-        "./agents/paesaggista.md",
-        "./agents/pianificatore-lavori.md",
-        "./agents/professionista-antincendio.md",
-        "./agents/progettista-firmatario.md",
-        "./agents/redattore-capitolati.md",
-        "./agents/ricerca-documenti.md",
-        "./agents/rup-committente.md",
-        "./agents/tecnico-acustico.md",
-        "./agents/tecnico-catastale.md",
-        "./agents/termotecnico.md",
-        "./agents/urbanista.md"
+        "./agenti/architetto-biblioteche.md",
+        "./agenti/architetto-commerciale.md",
+        "./agenti/architetto-edifici-pubblici.md",
+        "./agenti/architetto-impianti-sportivi.md",
+        "./agenti/architetto-industriale.md",
+        "./agenti/architetto-interni.md",
+        "./agenti/architetto-laboratori.md",
+        "./agenti/architetto-residenziale-collettivo.md",
+        "./agenti/architetto-residenziale-unifamiliare.md",
+        "./agenti/architetto-restauro.md",
+        "./agenti/architetto-ricettivo.md",
+        "./agenti/architetto-ristorazione.md",
+        "./agenti/architetto-riuso.md",
+        "./agenti/architetto-rsa.md",
+        "./agenti/architetto-sanita.md",
+        "./agenti/architetto-scuole.md",
+        "./agenti/architetto-senior.md",
+        "./agenti/architetto-uffici.md",
+        "./agenti/architetto-universita.md",
+        "./agenti/avvocato-edilizia.md",
+        "./agenti/bim-manager.md",
+        "./agenti/collaudatore-impianti.md",
+        "./agenti/computista-senior.md",
+        "./agenti/consulente-ascensori.md",
+        "./agenti/consulente-impermeabilizzazioni.md",
+        "./agenti/consulente-involucro.md",
+        "./agenti/consulente-pratiche-edilizie.md",
+        "./agenti/coordinatore-sicurezza.md",
+        "./agenti/direttore-lavori.md",
+        "./agenti/esperto-accessibilita.md",
+        "./agenti/funzionario-soprintendenza.md",
+        "./agenti/geologo-geotecnico.md",
+        "./agenti/impresa-senior.md",
+        "./agenti/ingegnere-antincendio-impianti.md",
+        "./agenti/ingegnere-idraulico-infrastrutture.md",
+        "./agenti/ingegnere-impianti.md",
+        "./agenti/ingegnere-strutturista.md",
+        "./agenti/ingegnere-trasporti.md",
+        "./agenti/istruttore-tecnico-comunale.md",
+        "./agenti/lighting-designer.md",
+        "./agenti/paesaggista.md",
+        "./agenti/pianificatore-lavori.md",
+        "./agenti/professionista-antincendio.md",
+        "./agenti/progettista-firmatario.md",
+        "./agenti/redattore-capitolati.md",
+        "./agenti/ricerca-documenti.md",
+        "./agenti/rup-committente.md",
+        "./agenti/tecnico-acustico.md",
+        "./agenti/tecnico-catastale.md",
+        "./agenti/termotecnico.md",
+        "./agenti/urbanista.md"
+      ],
+      "commands": [
+        "./comandi/bozza-preventivo",
+        "./comandi/calcola-trasmittanza",
+        "./comandi/cerca-categoria-soa",
+        "./comandi/cerca-pericolosita-idraulica",
+        "./comandi/cerca-prezzo",
+        "./comandi/certificato-ultimazione-lavori",
+        "./comandi/confronta-sistemi-strutturali",
+        "./comandi/confronta-stratigrafie",
+        "./comandi/confronta-volumetrie",
+        "./comandi/conta-servizi-igienici",
+        "./comandi/dimensiona-cavedio",
+        "./comandi/dimensiona-griglia",
+        "./comandi/lettera-trasmissione",
+        "./comandi/nota-generale-tavola",
+        "./comandi/nota-revisione-elaborati",
+        "./comandi/ordine-di-servizio",
+        "./comandi/ordine-variante",
+        "./comandi/report-settimanale",
+        "./comandi/richiesta-prestazioni-aggiuntive",
+        "./comandi/risposta-chiarimento",
+        "./comandi/scrivi-email",
+        "./comandi/scrivi-lettera-ente",
+        "./comandi/scrivi-richiamo-tavola",
+        "./comandi/spiega-capitolato",
+        "./comandi/spiega-clausola-contratto",
+        "./comandi/spiega-freno-vapore",
+        "./comandi/spiega-geotecnica",
+        "./comandi/spiega-norma",
+        "./comandi/spiega-nta",
+        "./comandi/spiega-offerta",
+        "./comandi/spiega-percorso-carichi",
+        "./comandi/spiega-polizza",
+        "./comandi/spiega-schema-montanti",
+        "./comandi/spiega-schema-quadro",
+        "./comandi/spiega-servitu",
+        "./comandi/spiega-tavola",
+        "./comandi/spiega-timbro-approvazione",
+        "./comandi/spiega-trasmittanza",
+        "./comandi/stato-avanzamento-lavori",
+        "./comandi/verbale-sopralluogo",
+        "./comandi/verifica-accessibilita",
+        "./comandi/verifica-affollamento",
+        "./comandi/verifica-compartimento",
+        "./comandi/verifica-esodo",
+        "./comandi/verifica-indici",
+        "./comandi/verifica-parcheggi",
+        "./comandi/verifica-rampa",
+        "./comandi/verifica-rapporto-aeroilluminante",
+        "./comandi/verifica-resistenza-fuoco",
+        "./comandi/verifica-scala",
+        "./comandi/verifica-serramento",
+        "./comandi/verifica-standard-urbanistici",
+        "./comandi/verifica-trasmittanza-limite",
+        "./comandi/voce-capitolato"
       ]
     },
     {
@@ -265,67 +321,70 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Progettazione e tipologie: 36 skill, 19 agenti e 0 comandi. Dal brief al concept: programma, distribuzione, pianta, sezione, prospetti, interni e lettura critica del progetto, con i consulenti per tipologia edilizia.",
+      "description": "Progettazione e tipologie: 36 skill, 19 agenti e 1 comandi. Dal brief al concept: programma, distribuzione, pianta, sezione, prospetti, interni e lettura critica del progetto, con i consulenti per tipologia edilizia.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/progettazione",
       "skills": [
-        "./skills/analisi-sito",
-        "./skills/analisi-viste",
-        "./skills/confronto-opzioni",
-        "./skills/critica-per-riferimenti",
-        "./skills/critica-progetto",
-        "./skills/diagramma-distribuzione-piani",
-        "./skills/lettura-programma-funzionale",
-        "./skills/lettura-schizzo",
-        "./skills/matrice-adiacenze",
-        "./skills/misurazione-superfici",
-        "./skills/progetto-ampliamento",
-        "./skills/progetto-arredi-su-misura",
-        "./skills/progetto-bagno",
-        "./skills/progetto-cucina",
-        "./skills/progetto-ingresso",
-        "./skills/progetto-interni",
-        "./skills/progetto-nucleo-distributivo",
-        "./skills/progetto-tramezzi",
-        "./skills/programma-spazi",
-        "./skills/relazione-illustrativa",
-        "./skills/revisione-brief",
-        "./skills/revisione-pianta",
-        "./skills/revisione-prospetti",
-        "./skills/revisione-security",
-        "./skills/revisione-sezione",
-        "./skills/ricerca-riferimenti",
-        "./skills/riconciliazione-budget",
-        "./skills/rilievo-stato-di-fatto",
-        "./skills/sito-progetto-builder",
-        "./skills/studio-allestimento",
-        "./skills/studio-concept",
-        "./skills/studio-fasi-esecutive",
-        "./skills/studio-illuminazione-naturale",
-        "./skills/studio-ombre",
-        "./skills/studio-percorsi",
-        "./skills/verifica-capacita-lotto"
+        "./skill/analisi-sito",
+        "./skill/analisi-viste",
+        "./skill/confronto-opzioni",
+        "./skill/critica-per-riferimenti",
+        "./skill/critica-progetto",
+        "./skill/diagramma-distribuzione-piani",
+        "./skill/lettura-programma-funzionale",
+        "./skill/lettura-schizzo",
+        "./skill/matrice-adiacenze",
+        "./skill/misurazione-superfici",
+        "./skill/progetto-ampliamento",
+        "./skill/progetto-arredi-su-misura",
+        "./skill/progetto-bagno",
+        "./skill/progetto-cucina",
+        "./skill/progetto-ingresso",
+        "./skill/progetto-interni",
+        "./skill/progetto-nucleo-distributivo",
+        "./skill/progetto-tramezzi",
+        "./skill/programma-spazi",
+        "./skill/relazione-illustrativa",
+        "./skill/revisione-brief",
+        "./skill/revisione-pianta",
+        "./skill/revisione-prospetti",
+        "./skill/revisione-security",
+        "./skill/revisione-sezione",
+        "./skill/ricerca-riferimenti",
+        "./skill/riconciliazione-budget",
+        "./skill/rilievo-stato-di-fatto",
+        "./skill/sito-progetto-builder",
+        "./skill/studio-allestimento",
+        "./skill/studio-concept",
+        "./skill/studio-fasi-esecutive",
+        "./skill/studio-illuminazione-naturale",
+        "./skill/studio-ombre",
+        "./skill/studio-percorsi",
+        "./skill/verifica-capacita-lotto"
       ],
       "agents": [
-        "./agents/architetto-biblioteche.md",
-        "./agents/architetto-commerciale.md",
-        "./agents/architetto-edifici-pubblici.md",
-        "./agents/architetto-impianti-sportivi.md",
-        "./agents/architetto-industriale.md",
-        "./agents/architetto-interni.md",
-        "./agents/architetto-laboratori.md",
-        "./agents/architetto-residenziale-collettivo.md",
-        "./agents/architetto-residenziale-unifamiliare.md",
-        "./agents/architetto-restauro.md",
-        "./agents/architetto-ricettivo.md",
-        "./agents/architetto-ristorazione.md",
-        "./agents/architetto-riuso.md",
-        "./agents/architetto-rsa.md",
-        "./agents/architetto-sanita.md",
-        "./agents/architetto-scuole.md",
-        "./agents/architetto-senior.md",
-        "./agents/architetto-uffici.md",
-        "./agents/architetto-universita.md"
+        "./agenti/architetto-biblioteche.md",
+        "./agenti/architetto-commerciale.md",
+        "./agenti/architetto-edifici-pubblici.md",
+        "./agenti/architetto-impianti-sportivi.md",
+        "./agenti/architetto-industriale.md",
+        "./agenti/architetto-interni.md",
+        "./agenti/architetto-laboratori.md",
+        "./agenti/architetto-residenziale-collettivo.md",
+        "./agenti/architetto-residenziale-unifamiliare.md",
+        "./agenti/architetto-restauro.md",
+        "./agenti/architetto-ricettivo.md",
+        "./agenti/architetto-ristorazione.md",
+        "./agenti/architetto-riuso.md",
+        "./agenti/architetto-rsa.md",
+        "./agenti/architetto-sanita.md",
+        "./agenti/architetto-scuole.md",
+        "./agenti/architetto-senior.md",
+        "./agenti/architetto-uffici.md",
+        "./agenti/architetto-universita.md"
+      ],
+      "commands": [
+        "./comandi/confronta-volumetrie"
       ]
     },
     {
@@ -338,60 +397,80 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Normativa, urbanistica e sicurezza: 37 skill, 11 agenti e 0 comandi. Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.",
+      "description": "Normativa, urbanistica e sicurezza: 37 skill, 11 agenti e 18 comandi. Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/normativa",
       "skills": [
-        "./skills/accessibilita-lotto",
-        "./skills/affollamento",
-        "./skills/azioni-neve-vento",
-        "./skills/bagno-accessibile",
-        "./skills/barriere-architettoniche-tracker",
-        "./skills/compartimentazione",
-        "./skills/controllo-puntuale-norma",
-        "./skills/distanze-legali",
-        "./skills/lettura-norma",
-        "./skills/lettura-norma-uni",
-        "./skills/lettura-prg-comunale",
-        "./skills/lettura-provvedimento-ente",
-        "./skills/lettura-relazione-asseverata",
-        "./skills/parametri-sismici",
-        "./skills/permesso-in-deroga-builder",
-        "./skills/piano-attuativo-tracker",
-        "./skills/pratica-antincendio",
-        "./skills/pratiche-catastali",
-        "./skills/profilo-normativo",
-        "./skills/progetto-esodo",
-        "./skills/progetto-parcheggi",
-        "./skills/progetto-scala",
-        "./skills/quadro-normativo-builder",
-        "./skills/requisiti-igienico-sanitari",
-        "./skills/revisione-progetto-urbanizzazioni",
-        "./skills/revisione-relazione-geologica",
-        "./skills/revisione-rilievo",
-        "./skills/risposta-integrazioni-builder",
-        "./skills/sintesi-urbanistica",
-        "./skills/soluzione-alternativa-builder",
-        "./skills/stato-legittimo",
-        "./skills/titoli-abilitativi-tracker",
-        "./skills/verifica-applicabilita",
-        "./skills/verifica-citazioni",
-        "./skills/verifica-conformita-progetto",
-        "./skills/vincoli-paesaggistici",
-        "./skills/zona-climatica"
+        "./skill/accessibilita-lotto",
+        "./skill/affollamento",
+        "./skill/azioni-neve-vento",
+        "./skill/bagno-accessibile",
+        "./skill/barriere-architettoniche-tracker",
+        "./skill/compartimentazione",
+        "./skill/controllo-puntuale-norma",
+        "./skill/distanze-legali",
+        "./skill/lettura-norma",
+        "./skill/lettura-norma-uni",
+        "./skill/lettura-prg-comunale",
+        "./skill/lettura-provvedimento-ente",
+        "./skill/lettura-relazione-asseverata",
+        "./skill/parametri-sismici",
+        "./skill/permesso-in-deroga-builder",
+        "./skill/piano-attuativo-tracker",
+        "./skill/pratica-antincendio",
+        "./skill/pratiche-catastali",
+        "./skill/profilo-normativo",
+        "./skill/progetto-esodo",
+        "./skill/progetto-parcheggi",
+        "./skill/progetto-scala",
+        "./skill/quadro-normativo-builder",
+        "./skill/requisiti-igienico-sanitari",
+        "./skill/revisione-progetto-urbanizzazioni",
+        "./skill/revisione-relazione-geologica",
+        "./skill/revisione-rilievo",
+        "./skill/risposta-integrazioni-builder",
+        "./skill/sintesi-urbanistica",
+        "./skill/soluzione-alternativa-builder",
+        "./skill/stato-legittimo",
+        "./skill/titoli-abilitativi-tracker",
+        "./skill/verifica-applicabilita",
+        "./skill/verifica-citazioni",
+        "./skill/verifica-conformita-progetto",
+        "./skill/vincoli-paesaggistici",
+        "./skill/zona-climatica"
       ],
       "agents": [
-        "./agents/consulente-pratiche-edilizie.md",
-        "./agents/esperto-accessibilita.md",
-        "./agents/funzionario-soprintendenza.md",
-        "./agents/geologo-geotecnico.md",
-        "./agents/ingegnere-idraulico-infrastrutture.md",
-        "./agents/ingegnere-trasporti.md",
-        "./agents/istruttore-tecnico-comunale.md",
-        "./agents/paesaggista.md",
-        "./agents/professionista-antincendio.md",
-        "./agents/tecnico-catastale.md",
-        "./agents/urbanista.md"
+        "./agenti/consulente-pratiche-edilizie.md",
+        "./agenti/esperto-accessibilita.md",
+        "./agenti/funzionario-soprintendenza.md",
+        "./agenti/geologo-geotecnico.md",
+        "./agenti/ingegnere-idraulico-infrastrutture.md",
+        "./agenti/ingegnere-trasporti.md",
+        "./agenti/istruttore-tecnico-comunale.md",
+        "./agenti/paesaggista.md",
+        "./agenti/professionista-antincendio.md",
+        "./agenti/tecnico-catastale.md",
+        "./agenti/urbanista.md"
+      ],
+      "commands": [
+        "./comandi/cerca-pericolosita-idraulica",
+        "./comandi/conta-servizi-igienici",
+        "./comandi/scrivi-lettera-ente",
+        "./comandi/spiega-geotecnica",
+        "./comandi/spiega-norma",
+        "./comandi/spiega-nta",
+        "./comandi/spiega-servitu",
+        "./comandi/verifica-accessibilita",
+        "./comandi/verifica-affollamento",
+        "./comandi/verifica-compartimento",
+        "./comandi/verifica-esodo",
+        "./comandi/verifica-indici",
+        "./comandi/verifica-parcheggi",
+        "./comandi/verifica-rampa",
+        "./comandi/verifica-rapporto-aeroilluminante",
+        "./comandi/verifica-resistenza-fuoco",
+        "./comandi/verifica-scala",
+        "./comandi/verifica-standard-urbanistici"
       ]
     },
     {
@@ -404,37 +483,44 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Strutture e impianti: 18 skill, 7 agenti e 0 comandi. Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predimensionamenti, cavedi, locali tecnici, acustica e attraversamenti.",
+      "description": "Strutture e impianti: 18 skill, 7 agenti e 5 comandi. Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predimensionamenti, cavedi, locali tecnici, acustica e attraversamenti.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/strutture-impianti",
       "skills": [
-        "./skills/bilancio-potenze-quadro",
-        "./skills/dimensionamento-canali",
-        "./skills/lettura-relazione-calcolo",
-        "./skills/lettura-scheda-tecnica",
-        "./skills/lettura-tabelle-consulenti",
-        "./skills/predimensionamento-trave",
-        "./skills/progetto-ascensore",
-        "./skills/progetto-cabina-elettrica",
-        "./skills/progetto-centrale-termica",
-        "./skills/progetto-controsoffitto",
-        "./skills/progetto-isolamento-acustico",
-        "./skills/progetto-ventilazione",
-        "./skills/revisione-attraversamenti",
-        "./skills/revisione-impianti",
-        "./skills/revisione-tavole-consulenti",
-        "./skills/revisione-tavole-strutturali",
-        "./skills/verifica-pilastro",
-        "./skills/verifica-plinto"
+        "./skill/bilancio-potenze-quadro",
+        "./skill/dimensionamento-canali",
+        "./skill/lettura-relazione-calcolo",
+        "./skill/lettura-scheda-tecnica",
+        "./skill/lettura-tabelle-consulenti",
+        "./skill/predimensionamento-trave",
+        "./skill/progetto-ascensore",
+        "./skill/progetto-cabina-elettrica",
+        "./skill/progetto-centrale-termica",
+        "./skill/progetto-controsoffitto",
+        "./skill/progetto-isolamento-acustico",
+        "./skill/progetto-ventilazione",
+        "./skill/revisione-attraversamenti",
+        "./skill/revisione-impianti",
+        "./skill/revisione-tavole-consulenti",
+        "./skill/revisione-tavole-strutturali",
+        "./skill/verifica-pilastro",
+        "./skill/verifica-plinto"
       ],
       "agents": [
-        "./agents/collaudatore-impianti.md",
-        "./agents/consulente-ascensori.md",
-        "./agents/ingegnere-antincendio-impianti.md",
-        "./agents/ingegnere-impianti.md",
-        "./agents/ingegnere-strutturista.md",
-        "./agents/lighting-designer.md",
-        "./agents/tecnico-acustico.md"
+        "./agenti/collaudatore-impianti.md",
+        "./agenti/consulente-ascensori.md",
+        "./agenti/ingegnere-antincendio-impianti.md",
+        "./agenti/ingegnere-impianti.md",
+        "./agenti/ingegnere-strutturista.md",
+        "./agenti/lighting-designer.md",
+        "./agenti/tecnico-acustico.md"
+      ],
+      "commands": [
+        "./comandi/confronta-sistemi-strutturali",
+        "./comandi/dimensiona-cavedio",
+        "./comandi/spiega-percorso-carichi",
+        "./comandi/spiega-schema-montanti",
+        "./comandi/spiega-schema-quadro"
       ]
     },
     {
@@ -447,42 +533,51 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Involucro, energia e sostenibilità: 27 skill, 3 agenti e 0 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
+      "description": "Involucro, energia e sostenibilità: 27 skill, 3 agenti e 7 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/involucro-energia",
       "skills": [
-        "./skills/bonus-edilizi-tracker",
-        "./skills/cam-edilizia-tracker",
-        "./skills/carbonio-incorporato-tracker",
-        "./skills/checklist-involucro",
-        "./skills/confronto-involucro",
-        "./skills/continuita-strati-involucro",
-        "./skills/diagnosi-infiltrazioni",
-        "./skills/leed-tracker",
-        "./skills/lettura-ape",
-        "./skills/manutenzione-facciate",
-        "./skills/modulo-facciata",
-        "./skills/passivhaus-casaclima-tracker",
-        "./skills/posa-serramento",
-        "./skills/progetto-balcone",
-        "./skills/progetto-copertura",
-        "./skills/progetto-giunti",
-        "./skills/progetto-involucro",
-        "./skills/progetto-parapetto-copertura",
-        "./skills/progetto-parete-esterna",
-        "./skills/progetto-strutture-interrate",
-        "./skills/relazione-legge-10",
-        "./skills/revisione-facciata-continua",
-        "./skills/revisione-stratigrafia",
-        "./skills/smaltimento-acque-copertura",
-        "./skills/strategia-decarbonizzazione",
-        "./skills/tenuta-aria-tracker",
-        "./skills/verifica-condensa"
+        "./skill/bonus-edilizi-tracker",
+        "./skill/cam-edilizia-tracker",
+        "./skill/carbonio-incorporato-tracker",
+        "./skill/checklist-involucro",
+        "./skill/confronto-involucro",
+        "./skill/continuita-strati-involucro",
+        "./skill/diagnosi-infiltrazioni",
+        "./skill/leed-tracker",
+        "./skill/lettura-ape",
+        "./skill/manutenzione-facciate",
+        "./skill/modulo-facciata",
+        "./skill/passivhaus-casaclima-tracker",
+        "./skill/posa-serramento",
+        "./skill/progetto-balcone",
+        "./skill/progetto-copertura",
+        "./skill/progetto-giunti",
+        "./skill/progetto-involucro",
+        "./skill/progetto-parapetto-copertura",
+        "./skill/progetto-parete-esterna",
+        "./skill/progetto-strutture-interrate",
+        "./skill/relazione-legge-10",
+        "./skill/revisione-facciata-continua",
+        "./skill/revisione-stratigrafia",
+        "./skill/smaltimento-acque-copertura",
+        "./skill/strategia-decarbonizzazione",
+        "./skill/tenuta-aria-tracker",
+        "./skill/verifica-condensa"
       ],
       "agents": [
-        "./agents/consulente-impermeabilizzazioni.md",
-        "./agents/consulente-involucro.md",
-        "./agents/termotecnico.md"
+        "./agenti/consulente-impermeabilizzazioni.md",
+        "./agenti/consulente-involucro.md",
+        "./agenti/termotecnico.md"
+      ],
+      "commands": [
+        "./comandi/calcola-trasmittanza",
+        "./comandi/confronta-stratigrafie",
+        "./comandi/dimensiona-griglia",
+        "./comandi/spiega-freno-vapore",
+        "./comandi/spiega-trasmittanza",
+        "./comandi/verifica-serramento",
+        "./comandi/verifica-trasmittanza-limite"
       ]
     },
     {
@@ -495,55 +590,74 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Elaborati, appalto e direzione lavori: 34 skill, 9 agenti e 0 comandi. Elaborati e capitolati, computi e offerte, campionature, chiarimenti, varianti, SAL, sicurezza in cantiere, chiusura lavori e collaudo.",
+      "description": "Elaborati, appalto e direzione lavori: 34 skill, 9 agenti e 17 comandi. Elaborati e capitolati, computi e offerte, campionature, chiarimenti, varianti, SAL, sicurezza in cantiere, chiusura lavori e collaudo.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/cantiere",
       "skills": [
-        "./skills/abachi-builder",
-        "./skills/analisi-offerte",
-        "./skills/analisi-ritardi",
-        "./skills/audit-modello-bim",
-        "./skills/audit-standard-grafici",
-        "./skills/checklist-elaborati",
-        "./skills/chiusura-lavori-checklist",
-        "./skills/computo-metrico-builder",
-        "./skills/confronto-documenti",
-        "./skills/confronto-tavole",
-        "./skills/estrazione-abachi",
-        "./skills/giornale-lavori",
-        "./skills/indice-capitolato-builder",
-        "./skills/lettura-computo",
-        "./skills/lettura-correzioni-grafiche",
-        "./skills/lettura-documenti",
-        "./skills/lettura-foto-cantiere",
-        "./skills/lettura-set-elaborati",
-        "./skills/lettura-tavola",
-        "./skills/lista-lavorazioni-residue",
-        "./skills/ottimizzazione-costi",
-        "./skills/registro-campionature-builder",
-        "./skills/registro-coordinamento",
-        "./skills/registro-elaborati",
-        "./skills/revisione-campionature",
-        "./skills/revisione-capitolato",
-        "./skills/revisione-costruibilita",
-        "./skills/revisione-cronoprogramma",
-        "./skills/revisione-variante",
-        "./skills/richiesta-chiarimento-builder",
-        "./skills/richieste-chiarimento-tracker",
-        "./skills/segnalibri-tavole-pdf",
-        "./skills/sicurezza-cantiere-psc",
-        "./skills/varianti-tracker"
+        "./skill/abachi-builder",
+        "./skill/analisi-offerte",
+        "./skill/analisi-ritardi",
+        "./skill/audit-modello-bim",
+        "./skill/audit-standard-grafici",
+        "./skill/checklist-elaborati",
+        "./skill/chiusura-lavori-checklist",
+        "./skill/computo-metrico-builder",
+        "./skill/confronto-documenti",
+        "./skill/confronto-tavole",
+        "./skill/estrazione-abachi",
+        "./skill/giornale-lavori",
+        "./skill/indice-capitolato-builder",
+        "./skill/lettura-computo",
+        "./skill/lettura-correzioni-grafiche",
+        "./skill/lettura-documenti",
+        "./skill/lettura-foto-cantiere",
+        "./skill/lettura-set-elaborati",
+        "./skill/lettura-tavola",
+        "./skill/lista-lavorazioni-residue",
+        "./skill/ottimizzazione-costi",
+        "./skill/registro-campionature-builder",
+        "./skill/registro-coordinamento",
+        "./skill/registro-elaborati",
+        "./skill/revisione-campionature",
+        "./skill/revisione-capitolato",
+        "./skill/revisione-costruibilita",
+        "./skill/revisione-cronoprogramma",
+        "./skill/revisione-variante",
+        "./skill/richiesta-chiarimento-builder",
+        "./skill/richieste-chiarimento-tracker",
+        "./skill/segnalibri-tavole-pdf",
+        "./skill/sicurezza-cantiere-psc",
+        "./skill/varianti-tracker"
       ],
       "agents": [
-        "./agents/bim-manager.md",
-        "./agents/computista-senior.md",
-        "./agents/coordinatore-sicurezza.md",
-        "./agents/direttore-lavori.md",
-        "./agents/impresa-senior.md",
-        "./agents/pianificatore-lavori.md",
-        "./agents/redattore-capitolati.md",
-        "./agents/ricerca-documenti.md",
-        "./agents/rup-committente.md"
+        "./agenti/bim-manager.md",
+        "./agenti/computista-senior.md",
+        "./agenti/coordinatore-sicurezza.md",
+        "./agenti/direttore-lavori.md",
+        "./agenti/impresa-senior.md",
+        "./agenti/pianificatore-lavori.md",
+        "./agenti/redattore-capitolati.md",
+        "./agenti/ricerca-documenti.md",
+        "./agenti/rup-committente.md"
+      ],
+      "commands": [
+        "./comandi/cerca-categoria-soa",
+        "./comandi/cerca-prezzo",
+        "./comandi/certificato-ultimazione-lavori",
+        "./comandi/lettera-trasmissione",
+        "./comandi/nota-generale-tavola",
+        "./comandi/nota-revisione-elaborati",
+        "./comandi/ordine-di-servizio",
+        "./comandi/ordine-variante",
+        "./comandi/risposta-chiarimento",
+        "./comandi/scrivi-richiamo-tavola",
+        "./comandi/spiega-capitolato",
+        "./comandi/spiega-offerta",
+        "./comandi/spiega-tavola",
+        "./comandi/spiega-timbro-approvazione",
+        "./comandi/stato-avanzamento-lavori",
+        "./comandi/verbale-sopralluogo",
+        "./comandi/voce-capitolato"
       ]
     },
     {
@@ -556,38 +670,46 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Studio professionale e contratti: 24 skill, 2 agenti e 0 comandi. Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.",
+      "description": "Studio professionale e contratti: 24 skill, 2 agenti e 6 comandi. Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/studio",
       "skills": [
-        "./skills/avvio-progetto",
-        "./skills/calcolo-compenso",
-        "./skills/compensi-tracker",
-        "./skills/disciplinare-incarico-builder",
-        "./skills/genera-documenti",
-        "./skills/gestione-contenzioso",
-        "./skills/lettura-thread",
-        "./skills/lettura-verbali",
-        "./skills/lezioni-apprese",
-        "./skills/mappa-stakeholder",
-        "./skills/offerta-tecnica-builder",
-        "./skills/opportunita-tracker",
-        "./skills/ordine-del-giorno-builder",
-        "./skills/ore-commessa-tracker",
-        "./skills/organizza-cartelle",
-        "./skills/polizze-assicurative",
-        "./skills/pulizia-appunti-riunione",
-        "./skills/registro-progetto",
-        "./skills/requisiti-gara-builder",
-        "./skills/revisione-contratti-consulenti",
-        "./skills/revisione-contratto-incarico",
-        "./skills/traduttore-per-committente",
-        "./skills/valutazione-partecipazione-gara",
-        "./skills/valutazione-post-occupazione"
+        "./skill/avvio-progetto",
+        "./skill/calcolo-compenso",
+        "./skill/compensi-tracker",
+        "./skill/disciplinare-incarico-builder",
+        "./skill/genera-documenti",
+        "./skill/gestione-contenzioso",
+        "./skill/lettura-thread",
+        "./skill/lettura-verbali",
+        "./skill/lezioni-apprese",
+        "./skill/mappa-stakeholder",
+        "./skill/offerta-tecnica-builder",
+        "./skill/opportunita-tracker",
+        "./skill/ordine-del-giorno-builder",
+        "./skill/ore-commessa-tracker",
+        "./skill/organizza-cartelle",
+        "./skill/polizze-assicurative",
+        "./skill/pulizia-appunti-riunione",
+        "./skill/registro-progetto",
+        "./skill/requisiti-gara-builder",
+        "./skill/revisione-contratti-consulenti",
+        "./skill/revisione-contratto-incarico",
+        "./skill/traduttore-per-committente",
+        "./skill/valutazione-partecipazione-gara",
+        "./skill/valutazione-post-occupazione"
       ],
       "agents": [
-        "./agents/avvocato-edilizia.md",
-        "./agents/progettista-firmatario.md"
+        "./agenti/avvocato-edilizia.md",
+        "./agenti/progettista-firmatario.md"
+      ],
+      "commands": [
+        "./comandi/bozza-preventivo",
+        "./comandi/report-settimanale",
+        "./comandi/richiesta-prestazioni-aggiuntive",
+        "./comandi/scrivi-email",
+        "./comandi/spiega-clausola-contratto",
+        "./comandi/spiega-polizza"
       ]
     },
     {
@@ -608,7 +730,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-biblioteche.md"
+        "./agenti/architetto-biblioteche.md"
       ]
     },
     {
@@ -630,7 +752,7 @@
         "Interni"
       ],
       "agents": [
-        "./agents/architetto-commerciale.md"
+        "./agenti/architetto-commerciale.md"
       ]
     },
     {
@@ -651,7 +773,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-edifici-pubblici.md"
+        "./agenti/architetto-edifici-pubblici.md"
       ]
     },
     {
@@ -672,7 +794,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-impianti-sportivi.md"
+        "./agenti/architetto-impianti-sportivi.md"
       ]
     },
     {
@@ -694,7 +816,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-industriale.md"
+        "./agenti/architetto-industriale.md"
       ]
     },
     {
@@ -715,7 +837,7 @@
         "Materiali"
       ],
       "agents": [
-        "./agents/architetto-interni.md"
+        "./agenti/architetto-interni.md"
       ]
     },
     {
@@ -737,7 +859,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-laboratori.md"
+        "./agenti/architetto-laboratori.md"
       ]
     },
     {
@@ -758,7 +880,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-residenziale-collettivo.md"
+        "./agenti/architetto-residenziale-collettivo.md"
       ]
     },
     {
@@ -779,7 +901,7 @@
         "Committente"
       ],
       "agents": [
-        "./agents/architetto-residenziale-unifamiliare.md"
+        "./agenti/architetto-residenziale-unifamiliare.md"
       ]
     },
     {
@@ -801,7 +923,7 @@
         "Esistente"
       ],
       "agents": [
-        "./agents/architetto-restauro.md"
+        "./agenti/architetto-restauro.md"
       ]
     },
     {
@@ -822,7 +944,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-ricettivo.md"
+        "./agenti/architetto-ricettivo.md"
       ]
     },
     {
@@ -844,7 +966,7 @@
         "Interni"
       ],
       "agents": [
-        "./agents/architetto-ristorazione.md"
+        "./agenti/architetto-ristorazione.md"
       ]
     },
     {
@@ -866,7 +988,7 @@
         "Strategia"
       ],
       "agents": [
-        "./agents/architetto-riuso.md"
+        "./agenti/architetto-riuso.md"
       ]
     },
     {
@@ -888,7 +1010,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-rsa.md"
+        "./agenti/architetto-rsa.md"
       ]
     },
     {
@@ -909,7 +1031,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-sanita.md"
+        "./agenti/architetto-sanita.md"
       ]
     },
     {
@@ -931,7 +1053,7 @@
         "Lavori pubblici"
       ],
       "agents": [
-        "./agents/architetto-scuole.md"
+        "./agenti/architetto-scuole.md"
       ]
     },
     {
@@ -953,7 +1075,7 @@
         "Strategia"
       ],
       "agents": [
-        "./agents/architetto-senior.md"
+        "./agenti/architetto-senior.md"
       ]
     },
     {
@@ -975,7 +1097,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-uffici.md"
+        "./agenti/architetto-uffici.md"
       ]
     },
     {
@@ -996,7 +1118,7 @@
         "Tipologie"
       ],
       "agents": [
-        "./agents/architetto-universita.md"
+        "./agenti/architetto-universita.md"
       ]
     },
     {
@@ -1018,7 +1140,7 @@
         "Rischi"
       ],
       "agents": [
-        "./agents/avvocato-edilizia.md"
+        "./agenti/avvocato-edilizia.md"
       ]
     },
     {
@@ -1040,7 +1162,7 @@
         "Qualità"
       ],
       "agents": [
-        "./agents/bim-manager.md"
+        "./agenti/bim-manager.md"
       ]
     },
     {
@@ -1062,7 +1184,7 @@
         "Qualità"
       ],
       "agents": [
-        "./agents/collaudatore-impianti.md"
+        "./agenti/collaudatore-impianti.md"
       ]
     },
     {
@@ -1083,7 +1205,7 @@
         "Computo"
       ],
       "agents": [
-        "./agents/computista-senior.md"
+        "./agenti/computista-senior.md"
       ]
     },
     {
@@ -1104,7 +1226,7 @@
         "Accessibilità"
       ],
       "agents": [
-        "./agents/consulente-ascensori.md"
+        "./agenti/consulente-ascensori.md"
       ]
     },
     {
@@ -1126,7 +1248,7 @@
         "Coperture"
       ],
       "agents": [
-        "./agents/consulente-impermeabilizzazioni.md"
+        "./agenti/consulente-impermeabilizzazioni.md"
       ]
     },
     {
@@ -1148,7 +1270,7 @@
         "Revisione"
       ],
       "agents": [
-        "./agents/consulente-involucro.md"
+        "./agenti/consulente-involucro.md"
       ]
     },
     {
@@ -1169,7 +1291,7 @@
         "Strategia"
       ],
       "agents": [
-        "./agents/consulente-pratiche-edilizie.md"
+        "./agenti/consulente-pratiche-edilizie.md"
       ]
     },
     {
@@ -1190,7 +1312,7 @@
         "Cantiere"
       ],
       "agents": [
-        "./agents/coordinatore-sicurezza.md"
+        "./agenti/coordinatore-sicurezza.md"
       ]
     },
     {
@@ -1212,7 +1334,7 @@
         "Qualità"
       ],
       "agents": [
-        "./agents/direttore-lavori.md"
+        "./agenti/direttore-lavori.md"
       ]
     },
     {
@@ -1233,7 +1355,7 @@
         "Revisione"
       ],
       "agents": [
-        "./agents/esperto-accessibilita.md"
+        "./agenti/esperto-accessibilita.md"
       ]
     },
     {
@@ -1255,7 +1377,7 @@
         "Restauro"
       ],
       "agents": [
-        "./agents/funzionario-soprintendenza.md"
+        "./agenti/funzionario-soprintendenza.md"
       ]
     },
     {
@@ -1277,7 +1399,7 @@
         "Rischi"
       ],
       "agents": [
-        "./agents/geologo-geotecnico.md"
+        "./agenti/geologo-geotecnico.md"
       ]
     },
     {
@@ -1299,7 +1421,7 @@
         "Gare"
       ],
       "agents": [
-        "./agents/impresa-senior.md"
+        "./agenti/impresa-senior.md"
       ]
     },
     {
@@ -1320,7 +1442,7 @@
         "Impianti"
       ],
       "agents": [
-        "./agents/ingegnere-antincendio-impianti.md"
+        "./agenti/ingegnere-antincendio-impianti.md"
       ]
     },
     {
@@ -1342,7 +1464,7 @@
         "Urbanizzazioni"
       ],
       "agents": [
-        "./agents/ingegnere-idraulico-infrastrutture.md"
+        "./agenti/ingegnere-idraulico-infrastrutture.md"
       ]
     },
     {
@@ -1364,7 +1486,7 @@
         "Revisione"
       ],
       "agents": [
-        "./agents/ingegnere-impianti.md"
+        "./agenti/ingegnere-impianti.md"
       ]
     },
     {
@@ -1386,7 +1508,7 @@
         "Revisione"
       ],
       "agents": [
-        "./agents/ingegnere-strutturista.md"
+        "./agenti/ingegnere-strutturista.md"
       ]
     },
     {
@@ -1408,7 +1530,7 @@
         "Urbanistica"
       ],
       "agents": [
-        "./agents/ingegnere-trasporti.md"
+        "./agenti/ingegnere-trasporti.md"
       ]
     },
     {
@@ -1429,7 +1551,7 @@
         "Revisione"
       ],
       "agents": [
-        "./agents/istruttore-tecnico-comunale.md"
+        "./agenti/istruttore-tecnico-comunale.md"
       ]
     },
     {
@@ -1451,7 +1573,7 @@
         "Comfort"
       ],
       "agents": [
-        "./agents/lighting-designer.md"
+        "./agenti/lighting-designer.md"
       ]
     },
     {
@@ -1473,7 +1595,7 @@
         "Sostenibilità"
       ],
       "agents": [
-        "./agents/paesaggista.md"
+        "./agenti/paesaggista.md"
       ]
     },
     {
@@ -1494,7 +1616,7 @@
         "Cantiere"
       ],
       "agents": [
-        "./agents/pianificatore-lavori.md"
+        "./agenti/pianificatore-lavori.md"
       ]
     },
     {
@@ -1515,7 +1637,7 @@
         "Strategia"
       ],
       "agents": [
-        "./agents/professionista-antincendio.md"
+        "./agenti/professionista-antincendio.md"
       ]
     },
     {
@@ -1537,7 +1659,7 @@
         "Qualità"
       ],
       "agents": [
-        "./agents/progettista-firmatario.md"
+        "./agenti/progettista-firmatario.md"
       ]
     },
     {
@@ -1558,7 +1680,7 @@
         "Contratti"
       ],
       "agents": [
-        "./agents/redattore-capitolati.md"
+        "./agenti/redattore-capitolati.md"
       ]
     },
     {
@@ -1579,7 +1701,7 @@
         "Gestione documenti"
       ],
       "agents": [
-        "./agents/ricerca-documenti.md"
+        "./agenti/ricerca-documenti.md"
       ]
     },
     {
@@ -1601,7 +1723,7 @@
         "Decisioni"
       ],
       "agents": [
-        "./agents/rup-committente.md"
+        "./agenti/rup-committente.md"
       ]
     },
     {
@@ -1622,7 +1744,7 @@
         "Revisione"
       ],
       "agents": [
-        "./agents/tecnico-acustico.md"
+        "./agenti/tecnico-acustico.md"
       ]
     },
     {
@@ -1643,7 +1765,7 @@
         "Due diligence"
       ],
       "agents": [
-        "./agents/tecnico-catastale.md"
+        "./agenti/tecnico-catastale.md"
       ]
     },
     {
@@ -1664,7 +1786,7 @@
         "Revisione"
       ],
       "agents": [
-        "./agents/termotecnico.md"
+        "./agenti/termotecnico.md"
       ]
     },
     {
@@ -1686,7 +1808,1127 @@
         "Strategia"
       ],
       "agents": [
-        "./agents/urbanista.md"
+        "./agenti/urbanista.md"
+      ]
+    },
+    {
+      "name": "bozza-preventivo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un preventivo d'onorario che dice cosa non è incluso",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/bozza-preventivo",
+      "keywords": [
+        "Compensi",
+        "Contratti"
+      ],
+      "commands": [
+        "./comandi/bozza-preventivo"
+      ]
+    },
+    {
+      "name": "calcola-trasmittanza",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trasmittanza U di una stratigrafia dai λ che fornisci",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/calcola-trasmittanza",
+      "keywords": [
+        "Energia",
+        "Calcolo"
+      ],
+      "commands": [
+        "./comandi/calcola-trasmittanza"
+      ]
+    },
+    {
+      "name": "cerca-categoria-soa",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "La categoria OG/OS di una lavorazione, per qualificazione e subappalti",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/cerca-categoria-soa",
+      "keywords": [
+        "Appalto",
+        "Gare"
+      ],
+      "commands": [
+        "./comandi/cerca-categoria-soa"
+      ]
+    },
+    {
+      "name": "cerca-pericolosita-idraulica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Pericolosità idraulica e geomorfologica del lotto, con la fonte",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/cerca-pericolosita-idraulica",
+      "keywords": [
+        "Rischi",
+        "Urbanistica"
+      ],
+      "commands": [
+        "./comandi/cerca-pericolosita-idraulica"
+      ]
+    },
+    {
+      "name": "cerca-prezzo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un prezzo unitario o parametrico, citato con la fonte",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/cerca-prezzo",
+      "keywords": [
+        "Costi",
+        "Prezzari"
+      ],
+      "commands": [
+        "./comandi/cerca-prezzo"
+      ]
+    },
+    {
+      "name": "certificato-ultimazione-lavori",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il certificato, e la verifica che la data dichiarata sia reale",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/certificato-ultimazione-lavori",
+      "keywords": [
+        "Direzione lavori",
+        "Chiusura lavori"
+      ],
+      "commands": [
+        "./comandi/certificato-ultimazione-lavori"
+      ]
+    },
+    {
+      "name": "confronta-sistemi-strutturali",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Sistemi strutturali affiancati per ciò che fanno all'architettura",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/confronta-sistemi-strutturali",
+      "keywords": [
+        "Coordinamento",
+        "Calcolo"
+      ],
+      "commands": [
+        "./comandi/confronta-sistemi-strutturali"
+      ]
+    },
+    {
+      "name": "confronta-stratigrafie",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Più stratigrafie affiancate sui criteri che scegli",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/confronta-stratigrafie",
+      "keywords": [
+        "Involucro",
+        "Decisioni"
+      ],
+      "commands": [
+        "./comandi/confronta-stratigrafie"
+      ]
+    },
+    {
+      "name": "confronta-volumetrie",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Opzioni di massa confrontate per SL, altezza e superficie netta",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/confronta-volumetrie",
+      "keywords": [
+        "Fattibilità",
+        "Calcolo"
+      ],
+      "commands": [
+        "./comandi/confronta-volumetrie"
+      ]
+    },
+    {
+      "name": "conta-servizi-igienici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Numero di servizi igienici richiesti dalla tabella che fornisci",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/conta-servizi-igienici",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/conta-servizi-igienici"
+      ]
+    },
+    {
+      "name": "dimensiona-cavedio",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Somma ciò che deve stare in un cavedio, più lo spazio per posarlo e ispezionarlo",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/dimensiona-cavedio",
+      "keywords": [
+        "Coordinamento",
+        "Calcolo"
+      ],
+      "commands": [
+        "./comandi/dimensiona-cavedio"
+      ]
+    },
+    {
+      "name": "dimensiona-griglia",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Superficie di una griglia o presa d'aria dalla portata e dai dati del produttore",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/dimensiona-griglia",
+      "keywords": [
+        "Involucro",
+        "Impianti",
+        "Calcolo"
+      ],
+      "commands": [
+        "./comandi/dimensiona-griglia"
+      ]
+    },
+    {
+      "name": "lettera-trasmissione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il foglio che accompagna un invio di elaborati",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/lettera-trasmissione",
+      "keywords": [
+        "Elaborati",
+        "Corrispondenza"
+      ],
+      "commands": [
+        "./comandi/lettera-trasmissione"
+      ]
+    },
+    {
+      "name": "nota-generale-tavola",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una nota generale che dica qualcosa, sulla tavola giusta",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/nota-generale-tavola",
+      "keywords": [
+        "Elaborati",
+        "Capitolati"
+      ],
+      "commands": [
+        "./comandi/nota-generale-tavola"
+      ]
+    },
+    {
+      "name": "nota-revisione-elaborati",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "La lettera che accompagna una revisione o un'integrazione al progetto",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/nota-revisione-elaborati",
+      "keywords": [
+        "Elaborati",
+        "Varianti"
+      ],
+      "commands": [
+        "./comandi/nota-revisione-elaborati"
+      ]
+    },
+    {
+      "name": "ordine-di-servizio",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un'istruzione della DL all'impresa senza variazioni di costo o tempo",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/ordine-di-servizio",
+      "keywords": [
+        "Direzione lavori",
+        "Corrispondenza"
+      ],
+      "commands": [
+        "./comandi/ordine-di-servizio"
+      ]
+    },
+    {
+      "name": "ordine-variante",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Disporre una modifica prima che costo e tempo siano concordati",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/ordine-variante",
+      "keywords": [
+        "Direzione lavori",
+        "Varianti"
+      ],
+      "commands": [
+        "./comandi/ordine-variante"
+      ]
+    },
+    {
+      "name": "report-settimanale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Lo stato del progetto in una pagina",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/report-settimanale",
+      "keywords": [
+        "Gestione progetto",
+        "Comunicazione"
+      ],
+      "commands": [
+        "./comandi/report-settimanale"
+      ]
+    },
+    {
+      "name": "richiesta-prestazioni-aggiuntive",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Chiedere le prestazioni aggiuntive prima di farle, non dopo",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/richiesta-prestazioni-aggiuntive",
+      "keywords": [
+        "Compensi",
+        "Committente"
+      ],
+      "commands": [
+        "./comandi/richiesta-prestazioni-aggiuntive"
+      ]
+    },
+    {
+      "name": "risposta-chiarimento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Rispondere senza regalare perimetro, costi o tempi",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/risposta-chiarimento",
+      "keywords": [
+        "Direzione lavori",
+        "Corrispondenza"
+      ],
+      "commands": [
+        "./comandi/risposta-chiarimento"
+      ]
+    },
+    {
+      "name": "scrivi-email",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "L'email di progetto, e se dovrebbe essere un'email",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/scrivi-email",
+      "keywords": [
+        "Comunicazione"
+      ],
+      "commands": [
+        "./comandi/scrivi-email"
+      ]
+    },
+    {
+      "name": "scrivi-lettera-ente",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una lettera o PEC a Comune, SUE/SUAP, VVF o Soprintendenza",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/scrivi-lettera-ente",
+      "keywords": [
+        "Corrispondenza",
+        "Titoli abilitativi"
+      ],
+      "commands": [
+        "./comandi/scrivi-lettera-ente"
+      ]
+    },
+    {
+      "name": "scrivi-richiamo-tavola",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Il testo dentro un richiamo o un'etichetta di tavola",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/scrivi-richiamo-tavola",
+      "keywords": [
+        "Elaborati"
+      ],
+      "commands": [
+        "./comandi/scrivi-richiamo-tavola"
+      ]
+    },
+    {
+      "name": "spiega-capitolato",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un articolo di capitolato in parole semplici",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-capitolato",
+      "keywords": [
+        "Capitolati",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-capitolato"
+      ]
+    },
+    {
+      "name": "spiega-clausola-contratto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una clausola letta dalle tre parti: committente, progettista, impresa",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-clausola-contratto",
+      "keywords": [
+        "Contratti",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-clausola-contratto"
+      ]
+    },
+    {
+      "name": "spiega-freno-vapore",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "A cosa serve uno strato di controllo del vapore, qui",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-freno-vapore",
+      "keywords": [
+        "Involucro",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-freno-vapore"
+      ]
+    },
+    {
+      "name": "spiega-geotecnica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una raccomandazione della relazione geologica in parole semplici",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-geotecnica",
+      "keywords": [
+        "Spiegazione",
+        "Fondazioni"
+      ],
+      "commands": [
+        "./comandi/spiega-geotecnica"
+      ]
+    },
+    {
+      "name": "spiega-norma",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un articolo di legge o di regolamento in parole semplici",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-norma",
+      "keywords": [
+        "Spiegazione",
+        "Normativa"
+      ],
+      "commands": [
+        "./comandi/spiega-norma"
+      ]
+    },
+    {
+      "name": "spiega-nta",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un articolo delle norme tecniche del piano, applicato al tuo lotto",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-nta",
+      "keywords": [
+        "Spiegazione",
+        "Urbanistica"
+      ],
+      "commands": [
+        "./comandi/spiega-nta"
+      ]
+    },
+    {
+      "name": "spiega-offerta",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Separa costi reali e trasferimenti di rischio nel testo di un'offerta",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-offerta",
+      "keywords": [
+        "Costi",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-offerta"
+      ]
+    },
+    {
+      "name": "spiega-percorso-carichi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Come scendono i carichi dalla copertura alle fondazioni",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-percorso-carichi",
+      "keywords": [
+        "Coordinamento",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-percorso-carichi"
+      ]
+    },
+    {
+      "name": "spiega-polizza",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa dimostra un certificato di polizza, e cosa no",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-polizza",
+      "keywords": [
+        "Rischi",
+        "Contratti"
+      ],
+      "commands": [
+        "./comandi/spiega-polizza"
+      ]
+    },
+    {
+      "name": "spiega-schema-montanti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Uno schema verticale degli impianti e dove non coincide con le piante",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-schema-montanti",
+      "keywords": [
+        "Coordinamento",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-schema-montanti"
+      ]
+    },
+    {
+      "name": "spiega-schema-quadro",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa significa uno schema elettrico per l'architettura",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-schema-quadro",
+      "keywords": [
+        "Coordinamento",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-schema-quadro"
+      ]
+    },
+    {
+      "name": "spiega-servitu",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa fa una servitù al progetto",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-servitu",
+      "keywords": [
+        "Spiegazione",
+        "Due diligence"
+      ],
+      "commands": [
+        "./comandi/spiega-servitu"
+      ]
+    },
+    {
+      "name": "spiega-tavola",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un dettaglio, una sezione o un richiamo in parole semplici",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-tavola",
+      "keywords": [
+        "Elaborati",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-tavola"
+      ]
+    },
+    {
+      "name": "spiega-timbro-approvazione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa ti impegna il timbro su una campionatura o un costruttivo",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-timbro-approvazione",
+      "keywords": [
+        "Campionature",
+        "Responsabilità"
+      ],
+      "commands": [
+        "./comandi/spiega-timbro-approvazione"
+      ]
+    },
+    {
+      "name": "spiega-trasmittanza",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa significa la U di un elemento e cosa la muove",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/spiega-trasmittanza",
+      "keywords": [
+        "Energia",
+        "Spiegazione"
+      ],
+      "commands": [
+        "./comandi/spiega-trasmittanza"
+      ]
+    },
+    {
+      "name": "stato-avanzamento-lavori",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "SAL e certificato di pagamento dalle misure",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/stato-avanzamento-lavori",
+      "keywords": [
+        "Direzione lavori",
+        "Contabilità"
+      ],
+      "commands": [
+        "./comandi/stato-avanzamento-lavori"
+      ]
+    },
+    {
+      "name": "verbale-sopralluogo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un verbale di visita in cantiere con foto e osservazioni",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verbale-sopralluogo",
+      "keywords": [
+        "Direzione lavori",
+        "Cantiere"
+      ],
+      "commands": [
+        "./comandi/verbale-sopralluogo"
+      ]
+    },
+    {
+      "name": "verifica-accessibilita",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Controllo puntuale di una misura per l'accessibilità",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-accessibilita",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-accessibilita"
+      ]
+    },
+    {
+      "name": "verifica-affollamento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Calcola l'affollamento quando hai già la riga della tabella",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-affollamento",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-affollamento"
+      ]
+    },
+    {
+      "name": "verifica-compartimento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "La superficie massima di un compartimento antincendio",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-compartimento",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-compartimento"
+      ]
+    },
+    {
+      "name": "verifica-esodo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una domanda sull'esodo: conforme, non conforme o al limite",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-esodo",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-esodo"
+      ]
+    },
+    {
+      "name": "verifica-indici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Indice, copertura, altezza e distanze di un progetto",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-indici",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-indici"
+      ]
+    },
+    {
+      "name": "verifica-parcheggi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dotazione di parcheggi e posti riservati",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-parcheggi",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-parcheggi"
+      ]
+    },
+    {
+      "name": "verifica-rampa",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Pendenza, ripiani e corrimano di una rampa",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-rampa",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-rampa"
+      ]
+    },
+    {
+      "name": "verifica-rapporto-aeroilluminante",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Superficie finestrata apribile rispetto al pavimento, locale per locale",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-rapporto-aeroilluminante",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-rapporto-aeroilluminante"
+      ]
+    },
+    {
+      "name": "verifica-resistenza-fuoco",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "La classe di resistenza al fuoco richiesta per un elemento",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-resistenza-fuoco",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-resistenza-fuoco"
+      ]
+    },
+    {
+      "name": "verifica-scala",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Geometria di una scala quando hai già il testo della norma",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-scala",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-scala"
+      ]
+    },
+    {
+      "name": "verifica-serramento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Uw e fattore solare di un serramento contro i limiti forniti",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-serramento",
+      "keywords": [
+        "Energia",
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-serramento"
+      ]
+    },
+    {
+      "name": "verifica-standard-urbanistici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dotazioni di standard e aree da cedere o monetizzare",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-standard-urbanistici",
+      "keywords": [
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-standard-urbanistici"
+      ]
+    },
+    {
+      "name": "verifica-trasmittanza-limite",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un elemento contro il limite della tua zona climatica",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/verifica-trasmittanza-limite",
+      "keywords": [
+        "Energia",
+        "Verifica"
+      ],
+      "commands": [
+        "./comandi/verifica-trasmittanza-limite"
+      ]
+    },
+    {
+      "name": "voce-capitolato",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un articolo di capitolato per un prodotto o una lavorazione",
+      "category": "comando",
+      "homepage": "https://max3007.github.io/architettura-skill/#/comando/voce-capitolato",
+      "keywords": [
+        "Capitolati"
+      ],
+      "commands": [
+        "./comandi/voce-capitolato"
       ]
     },
     {
@@ -1708,7 +2950,7 @@
         "Computo"
       ],
       "skills": [
-        "./skills/abachi-builder"
+        "./skill/abachi-builder"
       ]
     },
     {
@@ -1730,7 +2972,7 @@
         "Progetto preliminare"
       ],
       "skills": [
-        "./skills/accessibilita-lotto"
+        "./skill/accessibilita-lotto"
       ]
     },
     {
@@ -1751,7 +2993,7 @@
         "Calcolo"
       ],
       "skills": [
-        "./skills/affollamento"
+        "./skill/affollamento"
       ]
     },
     {
@@ -1773,7 +3015,7 @@
         "Gare"
       ],
       "skills": [
-        "./skills/analisi-offerte"
+        "./skill/analisi-offerte"
       ]
     },
     {
@@ -1795,7 +3037,7 @@
         "Cronoprogramma"
       ],
       "skills": [
-        "./skills/analisi-ritardi"
+        "./skill/analisi-ritardi"
       ]
     },
     {
@@ -1817,7 +3059,7 @@
         "Progetto preliminare"
       ],
       "skills": [
-        "./skills/analisi-sito"
+        "./skill/analisi-sito"
       ]
     },
     {
@@ -1839,7 +3081,7 @@
         "Comfort"
       ],
       "skills": [
-        "./skills/analisi-viste"
+        "./skill/analisi-viste"
       ]
     },
     {
@@ -1861,7 +3103,7 @@
         "Lavori pubblici"
       ],
       "skills": [
-        "./skills/audit-modello-bim"
+        "./skill/audit-modello-bim"
       ]
     },
     {
@@ -1883,7 +3125,7 @@
         "Qualità"
       ],
       "skills": [
-        "./skills/audit-standard-grafici"
+        "./skill/audit-standard-grafici"
       ]
     },
     {
@@ -1904,7 +3146,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/avvio-progetto"
+        "./skill/avvio-progetto"
       ]
     },
     {
@@ -1926,7 +3168,7 @@
         "Progetto preliminare"
       ],
       "skills": [
-        "./skills/azioni-neve-vento"
+        "./skill/azioni-neve-vento"
       ]
     },
     {
@@ -1947,7 +3189,7 @@
         "Progettazione"
       ],
       "skills": [
-        "./skills/bagno-accessibile"
+        "./skill/bagno-accessibile"
       ]
     },
     {
@@ -1969,7 +3211,7 @@
         "Titoli abilitativi"
       ],
       "skills": [
-        "./skills/barriere-architettoniche-tracker"
+        "./skill/barriere-architettoniche-tracker"
       ]
     },
     {
@@ -1991,7 +3233,7 @@
         "Energia"
       ],
       "skills": [
-        "./skills/bilancio-potenze-quadro"
+        "./skill/bilancio-potenze-quadro"
       ]
     },
     {
@@ -2013,7 +3255,7 @@
         "Residenziale"
       ],
       "skills": [
-        "./skills/bonus-edilizi-tracker"
+        "./skill/bonus-edilizi-tracker"
       ]
     },
     {
@@ -2035,7 +3277,7 @@
         "Lavori pubblici"
       ],
       "skills": [
-        "./skills/calcolo-compenso"
+        "./skill/calcolo-compenso"
       ]
     },
     {
@@ -2057,7 +3299,7 @@
         "Verifica"
       ],
       "skills": [
-        "./skills/cam-edilizia-tracker"
+        "./skill/cam-edilizia-tracker"
       ]
     },
     {
@@ -2079,7 +3321,7 @@
         "Materiali"
       ],
       "skills": [
-        "./skills/carbonio-incorporato-tracker"
+        "./skill/carbonio-incorporato-tracker"
       ]
     },
     {
@@ -2101,7 +3343,7 @@
         "Titoli abilitativi"
       ],
       "skills": [
-        "./skills/checklist-elaborati"
+        "./skill/checklist-elaborati"
       ]
     },
     {
@@ -2123,7 +3365,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/checklist-involucro"
+        "./skill/checklist-involucro"
       ]
     },
     {
@@ -2145,7 +3387,7 @@
         "Scadenze"
       ],
       "skills": [
-        "./skills/chiusura-lavori-checklist"
+        "./skill/chiusura-lavori-checklist"
       ]
     },
     {
@@ -2167,7 +3409,7 @@
         "Dettagli"
       ],
       "skills": [
-        "./skills/compartimentazione"
+        "./skill/compartimentazione"
       ]
     },
     {
@@ -2189,7 +3431,7 @@
         "Gestione"
       ],
       "skills": [
-        "./skills/compensi-tracker"
+        "./skill/compensi-tracker"
       ]
     },
     {
@@ -2211,7 +3453,7 @@
         "Prezzari"
       ],
       "skills": [
-        "./skills/computo-metrico-builder"
+        "./skill/computo-metrico-builder"
       ]
     },
     {
@@ -2233,7 +3475,7 @@
         "Revisione"
       ],
       "skills": [
-        "./skills/confronto-documenti"
+        "./skill/confronto-documenti"
       ]
     },
     {
@@ -2255,7 +3497,7 @@
         "Costi"
       ],
       "skills": [
-        "./skills/confronto-involucro"
+        "./skill/confronto-involucro"
       ]
     },
     {
@@ -2277,7 +3519,7 @@
         "Concept"
       ],
       "skills": [
-        "./skills/confronto-opzioni"
+        "./skill/confronto-opzioni"
       ]
     },
     {
@@ -2299,7 +3541,7 @@
         "Varianti"
       ],
       "skills": [
-        "./skills/confronto-tavole"
+        "./skill/confronto-tavole"
       ]
     },
     {
@@ -2321,7 +3563,7 @@
         "Ponti termici"
       ],
       "skills": [
-        "./skills/continuita-strati-involucro"
+        "./skill/continuita-strati-involucro"
       ]
     },
     {
@@ -2342,7 +3584,7 @@
         "Revisione"
       ],
       "skills": [
-        "./skills/controllo-puntuale-norma"
+        "./skill/controllo-puntuale-norma"
       ]
     },
     {
@@ -2364,7 +3606,7 @@
         "Concept"
       ],
       "skills": [
-        "./skills/critica-per-riferimenti"
+        "./skill/critica-per-riferimenti"
       ]
     },
     {
@@ -2386,7 +3628,7 @@
         "Concorsi"
       ],
       "skills": [
-        "./skills/critica-progetto"
+        "./skill/critica-progetto"
       ]
     },
     {
@@ -2408,7 +3650,7 @@
         "Contenzioso"
       ],
       "skills": [
-        "./skills/diagnosi-infiltrazioni"
+        "./skill/diagnosi-infiltrazioni"
       ]
     },
     {
@@ -2430,7 +3672,7 @@
         "Distribuzione"
       ],
       "skills": [
-        "./skills/diagramma-distribuzione-piani"
+        "./skill/diagramma-distribuzione-piani"
       ]
     },
     {
@@ -2452,7 +3694,7 @@
         "Coordinamento"
       ],
       "skills": [
-        "./skills/dimensionamento-canali"
+        "./skill/dimensionamento-canali"
       ]
     },
     {
@@ -2474,7 +3716,7 @@
         "Committente"
       ],
       "skills": [
-        "./skills/disciplinare-incarico-builder"
+        "./skill/disciplinare-incarico-builder"
       ]
     },
     {
@@ -2496,7 +3738,7 @@
         "Contenzioso"
       ],
       "skills": [
-        "./skills/distanze-legali"
+        "./skill/distanze-legali"
       ]
     },
     {
@@ -2518,7 +3760,7 @@
         "Dati"
       ],
       "skills": [
-        "./skills/estrazione-abachi"
+        "./skill/estrazione-abachi"
       ]
     },
     {
@@ -2539,7 +3781,7 @@
         "Comunicazione"
       ],
       "skills": [
-        "./skills/genera-documenti"
+        "./skill/genera-documenti"
       ]
     },
     {
@@ -2561,7 +3803,7 @@
         "Scadenze"
       ],
       "skills": [
-        "./skills/gestione-contenzioso"
+        "./skill/gestione-contenzioso"
       ]
     },
     {
@@ -2583,7 +3825,7 @@
         "Lavori pubblici"
       ],
       "skills": [
-        "./skills/giornale-lavori"
+        "./skill/giornale-lavori"
       ]
     },
     {
@@ -2605,7 +3847,7 @@
         "Elaborati"
       ],
       "skills": [
-        "./skills/indice-capitolato-builder"
+        "./skill/indice-capitolato-builder"
       ]
     },
     {
@@ -2627,7 +3869,7 @@
         "Verifica"
       ],
       "skills": [
-        "./skills/leed-tracker"
+        "./skill/leed-tracker"
       ]
     },
     {
@@ -2649,7 +3891,7 @@
         "Due diligence"
       ],
       "skills": [
-        "./skills/lettura-ape"
+        "./skill/lettura-ape"
       ]
     },
     {
@@ -2670,7 +3912,7 @@
         "Lettura documenti"
       ],
       "skills": [
-        "./skills/lettura-computo"
+        "./skill/lettura-computo"
       ]
     },
     {
@@ -2692,7 +3934,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/lettura-correzioni-grafiche"
+        "./skill/lettura-correzioni-grafiche"
       ]
     },
     {
@@ -2712,7 +3954,7 @@
         "Lettura documenti"
       ],
       "skills": [
-        "./skills/lettura-documenti"
+        "./skill/lettura-documenti"
       ]
     },
     {
@@ -2734,7 +3976,7 @@
         "Sopralluogo"
       ],
       "skills": [
-        "./skills/lettura-foto-cantiere"
+        "./skill/lettura-foto-cantiere"
       ]
     },
     {
@@ -2755,7 +3997,7 @@
         "Verifica"
       ],
       "skills": [
-        "./skills/lettura-norma"
+        "./skill/lettura-norma"
       ]
     },
     {
@@ -2776,7 +4018,7 @@
         "Capitolati"
       ],
       "skills": [
-        "./skills/lettura-norma-uni"
+        "./skill/lettura-norma-uni"
       ]
     },
     {
@@ -2797,7 +4039,7 @@
         "Lettura documenti"
       ],
       "skills": [
-        "./skills/lettura-prg-comunale"
+        "./skill/lettura-prg-comunale"
       ]
     },
     {
@@ -2819,7 +4061,7 @@
         "Avvio progetto"
       ],
       "skills": [
-        "./skills/lettura-programma-funzionale"
+        "./skill/lettura-programma-funzionale"
       ]
     },
     {
@@ -2841,7 +4083,7 @@
         "Scadenze"
       ],
       "skills": [
-        "./skills/lettura-provvedimento-ente"
+        "./skill/lettura-provvedimento-ente"
       ]
     },
     {
@@ -2863,7 +4105,7 @@
         "Due diligence"
       ],
       "skills": [
-        "./skills/lettura-relazione-asseverata"
+        "./skill/lettura-relazione-asseverata"
       ]
     },
     {
@@ -2885,7 +4127,7 @@
         "Lettura documenti"
       ],
       "skills": [
-        "./skills/lettura-relazione-calcolo"
+        "./skill/lettura-relazione-calcolo"
       ]
     },
     {
@@ -2907,7 +4149,7 @@
         "Campionature"
       ],
       "skills": [
-        "./skills/lettura-scheda-tecnica"
+        "./skill/lettura-scheda-tecnica"
       ]
     },
     {
@@ -2928,7 +4170,7 @@
         "Lettura documenti"
       ],
       "skills": [
-        "./skills/lettura-schizzo"
+        "./skill/lettura-schizzo"
       ]
     },
     {
@@ -2949,7 +4191,7 @@
         "Elaborati"
       ],
       "skills": [
-        "./skills/lettura-set-elaborati"
+        "./skill/lettura-set-elaborati"
       ]
     },
     {
@@ -2971,7 +4213,7 @@
         "Impianti"
       ],
       "skills": [
-        "./skills/lettura-tabelle-consulenti"
+        "./skill/lettura-tabelle-consulenti"
       ]
     },
     {
@@ -2992,7 +4234,7 @@
         "Elaborati"
       ],
       "skills": [
-        "./skills/lettura-tavola"
+        "./skill/lettura-tavola"
       ]
     },
     {
@@ -3014,7 +4256,7 @@
         "Contenzioso"
       ],
       "skills": [
-        "./skills/lettura-thread"
+        "./skill/lettura-thread"
       ]
     },
     {
@@ -3036,7 +4278,7 @@
         "Lettura documenti"
       ],
       "skills": [
-        "./skills/lettura-verbali"
+        "./skill/lettura-verbali"
       ]
     },
     {
@@ -3058,7 +4300,7 @@
         "Avvio progetto"
       ],
       "skills": [
-        "./skills/lezioni-apprese"
+        "./skill/lezioni-apprese"
       ]
     },
     {
@@ -3079,7 +4321,7 @@
         "Chiusura lavori"
       ],
       "skills": [
-        "./skills/lista-lavorazioni-residue"
+        "./skill/lista-lavorazioni-residue"
       ]
     },
     {
@@ -3101,7 +4343,7 @@
         "Manutenzione"
       ],
       "skills": [
-        "./skills/manutenzione-facciate"
+        "./skill/manutenzione-facciate"
       ]
     },
     {
@@ -3123,7 +4365,7 @@
         "Avvio progetto"
       ],
       "skills": [
-        "./skills/mappa-stakeholder"
+        "./skill/mappa-stakeholder"
       ]
     },
     {
@@ -3145,7 +4387,7 @@
         "Distribuzione"
       ],
       "skills": [
-        "./skills/matrice-adiacenze"
+        "./skill/matrice-adiacenze"
       ]
     },
     {
@@ -3167,7 +4409,7 @@
         "Programma"
       ],
       "skills": [
-        "./skills/misurazione-superfici"
+        "./skill/misurazione-superfici"
       ]
     },
     {
@@ -3189,7 +4431,7 @@
         "Prospetti"
       ],
       "skills": [
-        "./skills/modulo-facciata"
+        "./skill/modulo-facciata"
       ]
     },
     {
@@ -3211,7 +4453,7 @@
         "Comunicazione"
       ],
       "skills": [
-        "./skills/offerta-tecnica-builder"
+        "./skill/offerta-tecnica-builder"
       ]
     },
     {
@@ -3233,7 +4475,7 @@
         "Strategia"
       ],
       "skills": [
-        "./skills/opportunita-tracker"
+        "./skill/opportunita-tracker"
       ]
     },
     {
@@ -3254,7 +4496,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/ordine-del-giorno-builder"
+        "./skill/ordine-del-giorno-builder"
       ]
     },
     {
@@ -3276,7 +4518,7 @@
         "Gestione"
       ],
       "skills": [
-        "./skills/ore-commessa-tracker"
+        "./skill/ore-commessa-tracker"
       ]
     },
     {
@@ -3297,7 +4539,7 @@
         "Gestione documenti"
       ],
       "skills": [
-        "./skills/organizza-cartelle"
+        "./skill/organizza-cartelle"
       ]
     },
     {
@@ -3319,7 +4561,7 @@
         "Decisioni"
       ],
       "skills": [
-        "./skills/ottimizzazione-costi"
+        "./skill/ottimizzazione-costi"
       ]
     },
     {
@@ -3341,7 +4583,7 @@
         "Progetto preliminare"
       ],
       "skills": [
-        "./skills/parametri-sismici"
+        "./skill/parametri-sismici"
       ]
     },
     {
@@ -3363,7 +4605,7 @@
         "Sostenibilità"
       ],
       "skills": [
-        "./skills/passivhaus-casaclima-tracker"
+        "./skill/passivhaus-casaclima-tracker"
       ]
     },
     {
@@ -3385,7 +4627,7 @@
         "Corrispondenza"
       ],
       "skills": [
-        "./skills/permesso-in-deroga-builder"
+        "./skill/permesso-in-deroga-builder"
       ]
     },
     {
@@ -3407,7 +4649,7 @@
         "Scadenze"
       ],
       "skills": [
-        "./skills/piano-attuativo-tracker"
+        "./skill/piano-attuativo-tracker"
       ]
     },
     {
@@ -3429,7 +4671,7 @@
         "Studio"
       ],
       "skills": [
-        "./skills/polizze-assicurative"
+        "./skill/polizze-assicurative"
       ]
     },
     {
@@ -3451,7 +4693,7 @@
         "Cantiere"
       ],
       "skills": [
-        "./skills/posa-serramento"
+        "./skill/posa-serramento"
       ]
     },
     {
@@ -3472,7 +4714,7 @@
         "Titoli abilitativi"
       ],
       "skills": [
-        "./skills/pratica-antincendio"
+        "./skill/pratica-antincendio"
       ]
     },
     {
@@ -3494,7 +4736,7 @@
         "Due diligence"
       ],
       "skills": [
-        "./skills/pratiche-catastali"
+        "./skill/pratiche-catastali"
       ]
     },
     {
@@ -3516,7 +4758,7 @@
         "Concept"
       ],
       "skills": [
-        "./skills/predimensionamento-trave"
+        "./skill/predimensionamento-trave"
       ]
     },
     {
@@ -3538,7 +4780,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/profilo-normativo"
+        "./skill/profilo-normativo"
       ]
     },
     {
@@ -3560,7 +4802,7 @@
         "Strutture"
       ],
       "skills": [
-        "./skills/progetto-ampliamento"
+        "./skill/progetto-ampliamento"
       ]
     },
     {
@@ -3582,7 +4824,7 @@
         "Capitolati"
       ],
       "skills": [
-        "./skills/progetto-arredi-su-misura"
+        "./skill/progetto-arredi-su-misura"
       ]
     },
     {
@@ -3604,7 +4846,7 @@
         "Esistente"
       ],
       "skills": [
-        "./skills/progetto-ascensore"
+        "./skill/progetto-ascensore"
       ]
     },
     {
@@ -3626,7 +4868,7 @@
         "Impianti"
       ],
       "skills": [
-        "./skills/progetto-bagno"
+        "./skill/progetto-bagno"
       ]
     },
     {
@@ -3648,7 +4890,7 @@
         "Ponti termici"
       ],
       "skills": [
-        "./skills/progetto-balcone"
+        "./skill/progetto-balcone"
       ]
     },
     {
@@ -3670,7 +4912,7 @@
         "Coordinamento"
       ],
       "skills": [
-        "./skills/progetto-cabina-elettrica"
+        "./skill/progetto-cabina-elettrica"
       ]
     },
     {
@@ -3692,7 +4934,7 @@
         "Antincendio"
       ],
       "skills": [
-        "./skills/progetto-centrale-termica"
+        "./skill/progetto-centrale-termica"
       ]
     },
     {
@@ -3714,7 +4956,7 @@
         "Interni"
       ],
       "skills": [
-        "./skills/progetto-controsoffitto"
+        "./skill/progetto-controsoffitto"
       ]
     },
     {
@@ -3736,7 +4978,7 @@
         "Energia"
       ],
       "skills": [
-        "./skills/progetto-copertura"
+        "./skill/progetto-copertura"
       ]
     },
     {
@@ -3758,7 +5000,7 @@
         "Ristorazione"
       ],
       "skills": [
-        "./skills/progetto-cucina"
+        "./skill/progetto-cucina"
       ]
     },
     {
@@ -3780,7 +5022,7 @@
         "Progetto preliminare"
       ],
       "skills": [
-        "./skills/progetto-esodo"
+        "./skill/progetto-esodo"
       ]
     },
     {
@@ -3802,7 +5044,7 @@
         "Involucro"
       ],
       "skills": [
-        "./skills/progetto-giunti"
+        "./skill/progetto-giunti"
       ]
     },
     {
@@ -3824,7 +5066,7 @@
         "Distribuzione"
       ],
       "skills": [
-        "./skills/progetto-ingresso"
+        "./skill/progetto-ingresso"
       ]
     },
     {
@@ -3846,7 +5088,7 @@
         "Programma"
       ],
       "skills": [
-        "./skills/progetto-interni"
+        "./skill/progetto-interni"
       ]
     },
     {
@@ -3868,7 +5110,7 @@
         "Energia"
       ],
       "skills": [
-        "./skills/progetto-involucro"
+        "./skill/progetto-involucro"
       ]
     },
     {
@@ -3890,7 +5132,7 @@
         "Verifica"
       ],
       "skills": [
-        "./skills/progetto-isolamento-acustico"
+        "./skill/progetto-isolamento-acustico"
       ]
     },
     {
@@ -3912,7 +5154,7 @@
         "Concept"
       ],
       "skills": [
-        "./skills/progetto-nucleo-distributivo"
+        "./skill/progetto-nucleo-distributivo"
       ]
     },
     {
@@ -3934,7 +5176,7 @@
         "Dettagli"
       ],
       "skills": [
-        "./skills/progetto-parapetto-copertura"
+        "./skill/progetto-parapetto-copertura"
       ]
     },
     {
@@ -3956,7 +5198,7 @@
         "Antincendio"
       ],
       "skills": [
-        "./skills/progetto-parcheggi"
+        "./skill/progetto-parcheggi"
       ]
     },
     {
@@ -3978,7 +5220,7 @@
         "Dettagli"
       ],
       "skills": [
-        "./skills/progetto-parete-esterna"
+        "./skill/progetto-parete-esterna"
       ]
     },
     {
@@ -4000,7 +5242,7 @@
         "Accessibilità"
       ],
       "skills": [
-        "./skills/progetto-scala"
+        "./skill/progetto-scala"
       ]
     },
     {
@@ -4022,7 +5264,7 @@
         "Dettagli"
       ],
       "skills": [
-        "./skills/progetto-strutture-interrate"
+        "./skill/progetto-strutture-interrate"
       ]
     },
     {
@@ -4044,7 +5286,7 @@
         "Dettagli"
       ],
       "skills": [
-        "./skills/progetto-tramezzi"
+        "./skill/progetto-tramezzi"
       ]
     },
     {
@@ -4066,7 +5308,7 @@
         "Calcolo"
       ],
       "skills": [
-        "./skills/progetto-ventilazione"
+        "./skill/progetto-ventilazione"
       ]
     },
     {
@@ -4087,7 +5329,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/programma-spazi"
+        "./skill/programma-spazi"
       ]
     },
     {
@@ -4108,7 +5350,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/pulizia-appunti-riunione"
+        "./skill/pulizia-appunti-riunione"
       ]
     },
     {
@@ -4130,7 +5372,7 @@
         "Verifica"
       ],
       "skills": [
-        "./skills/quadro-normativo-builder"
+        "./skill/quadro-normativo-builder"
       ]
     },
     {
@@ -4152,7 +5394,7 @@
         "Cronoprogramma"
       ],
       "skills": [
-        "./skills/registro-campionature-builder"
+        "./skill/registro-campionature-builder"
       ]
     },
     {
@@ -4174,7 +5416,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/registro-coordinamento"
+        "./skill/registro-coordinamento"
       ]
     },
     {
@@ -4195,7 +5437,7 @@
         "Gestione documenti"
       ],
       "skills": [
-        "./skills/registro-elaborati"
+        "./skill/registro-elaborati"
       ]
     },
     {
@@ -4216,7 +5458,7 @@
         "Riunioni"
       ],
       "skills": [
-        "./skills/registro-progetto"
+        "./skill/registro-progetto"
       ]
     },
     {
@@ -4238,7 +5480,7 @@
         "Concorsi"
       ],
       "skills": [
-        "./skills/relazione-illustrativa"
+        "./skill/relazione-illustrativa"
       ]
     },
     {
@@ -4260,7 +5502,7 @@
         "Coordinamento"
       ],
       "skills": [
-        "./skills/relazione-legge-10"
+        "./skill/relazione-legge-10"
       ]
     },
     {
@@ -4282,7 +5524,7 @@
         "Studio"
       ],
       "skills": [
-        "./skills/requisiti-gara-builder"
+        "./skill/requisiti-gara-builder"
       ]
     },
     {
@@ -4304,7 +5546,7 @@
         "Agibilità"
       ],
       "skills": [
-        "./skills/requisiti-igienico-sanitari"
+        "./skill/requisiti-igienico-sanitari"
       ]
     },
     {
@@ -4326,7 +5568,7 @@
         "Involucro"
       ],
       "skills": [
-        "./skills/revisione-attraversamenti"
+        "./skill/revisione-attraversamenti"
       ]
     },
     {
@@ -4348,7 +5590,7 @@
         "Lavori pubblici"
       ],
       "skills": [
-        "./skills/revisione-brief"
+        "./skill/revisione-brief"
       ]
     },
     {
@@ -4370,7 +5612,7 @@
         "Revisione"
       ],
       "skills": [
-        "./skills/revisione-campionature"
+        "./skill/revisione-campionature"
       ]
     },
     {
@@ -4392,7 +5634,7 @@
         "Gare"
       ],
       "skills": [
-        "./skills/revisione-capitolato"
+        "./skill/revisione-capitolato"
       ]
     },
     {
@@ -4414,7 +5656,7 @@
         "Rischi"
       ],
       "skills": [
-        "./skills/revisione-contratti-consulenti"
+        "./skill/revisione-contratti-consulenti"
       ]
     },
     {
@@ -4436,7 +5678,7 @@
         "Rischi"
       ],
       "skills": [
-        "./skills/revisione-contratto-incarico"
+        "./skill/revisione-contratto-incarico"
       ]
     },
     {
@@ -4458,7 +5700,7 @@
         "Dettagli"
       ],
       "skills": [
-        "./skills/revisione-costruibilita"
+        "./skill/revisione-costruibilita"
       ]
     },
     {
@@ -4479,7 +5721,7 @@
         "Direzione lavori"
       ],
       "skills": [
-        "./skills/revisione-cronoprogramma"
+        "./skill/revisione-cronoprogramma"
       ]
     },
     {
@@ -4501,7 +5743,7 @@
         "Dettagli"
       ],
       "skills": [
-        "./skills/revisione-facciata-continua"
+        "./skill/revisione-facciata-continua"
       ]
     },
     {
@@ -4523,7 +5765,7 @@
         "Revisione"
       ],
       "skills": [
-        "./skills/revisione-impianti"
+        "./skill/revisione-impianti"
       ]
     },
     {
@@ -4545,7 +5787,7 @@
         "Elaborati"
       ],
       "skills": [
-        "./skills/revisione-pianta"
+        "./skill/revisione-pianta"
       ]
     },
     {
@@ -4567,7 +5809,7 @@
         "Esterni"
       ],
       "skills": [
-        "./skills/revisione-progetto-urbanizzazioni"
+        "./skill/revisione-progetto-urbanizzazioni"
       ]
     },
     {
@@ -4589,7 +5831,7 @@
         "Paesaggio"
       ],
       "skills": [
-        "./skills/revisione-prospetti"
+        "./skill/revisione-prospetti"
       ]
     },
     {
@@ -4611,7 +5853,7 @@
         "Fondazioni"
       ],
       "skills": [
-        "./skills/revisione-relazione-geologica"
+        "./skill/revisione-relazione-geologica"
       ]
     },
     {
@@ -4633,7 +5875,7 @@
         "Fattibilità"
       ],
       "skills": [
-        "./skills/revisione-rilievo"
+        "./skill/revisione-rilievo"
       ]
     },
     {
@@ -4655,7 +5897,7 @@
         "Distribuzione"
       ],
       "skills": [
-        "./skills/revisione-security"
+        "./skill/revisione-security"
       ]
     },
     {
@@ -4677,7 +5919,7 @@
         "Impianti"
       ],
       "skills": [
-        "./skills/revisione-sezione"
+        "./skill/revisione-sezione"
       ]
     },
     {
@@ -4698,7 +5940,7 @@
         "Revisione"
       ],
       "skills": [
-        "./skills/revisione-stratigrafia"
+        "./skill/revisione-stratigrafia"
       ]
     },
     {
@@ -4720,7 +5962,7 @@
         "Impianti"
       ],
       "skills": [
-        "./skills/revisione-tavole-consulenti"
+        "./skill/revisione-tavole-consulenti"
       ]
     },
     {
@@ -4742,7 +5984,7 @@
         "Revisione"
       ],
       "skills": [
-        "./skills/revisione-tavole-strutturali"
+        "./skill/revisione-tavole-strutturali"
       ]
     },
     {
@@ -4764,7 +6006,7 @@
         "Costi"
       ],
       "skills": [
-        "./skills/revisione-variante"
+        "./skill/revisione-variante"
       ]
     },
     {
@@ -4786,7 +6028,7 @@
         "Ricerca"
       ],
       "skills": [
-        "./skills/ricerca-riferimenti"
+        "./skill/ricerca-riferimenti"
       ]
     },
     {
@@ -4807,7 +6049,7 @@
         "Corrispondenza"
       ],
       "skills": [
-        "./skills/richiesta-chiarimento-builder"
+        "./skill/richiesta-chiarimento-builder"
       ]
     },
     {
@@ -4828,7 +6070,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/richieste-chiarimento-tracker"
+        "./skill/richieste-chiarimento-tracker"
       ]
     },
     {
@@ -4850,7 +6092,7 @@
         "Fattibilità"
       ],
       "skills": [
-        "./skills/riconciliazione-budget"
+        "./skill/riconciliazione-budget"
       ]
     },
     {
@@ -4872,7 +6114,7 @@
         "Restauro"
       ],
       "skills": [
-        "./skills/rilievo-stato-di-fatto"
+        "./skill/rilievo-stato-di-fatto"
       ]
     },
     {
@@ -4893,7 +6135,7 @@
         "Corrispondenza"
       ],
       "skills": [
-        "./skills/risposta-integrazioni-builder"
+        "./skill/risposta-integrazioni-builder"
       ]
     },
     {
@@ -4915,7 +6157,7 @@
         "Gestione documenti"
       ],
       "skills": [
-        "./skills/segnalibri-tavole-pdf"
+        "./skill/segnalibri-tavole-pdf"
       ]
     },
     {
@@ -4937,7 +6179,7 @@
         "Normativa"
       ],
       "skills": [
-        "./skills/sicurezza-cantiere-psc"
+        "./skill/sicurezza-cantiere-psc"
       ]
     },
     {
@@ -4959,7 +6201,7 @@
         "Fattibilità"
       ],
       "skills": [
-        "./skills/sintesi-urbanistica"
+        "./skill/sintesi-urbanistica"
       ]
     },
     {
@@ -4980,7 +6222,7 @@
         "Presentazione"
       ],
       "skills": [
-        "./skills/sito-progetto-builder"
+        "./skill/sito-progetto-builder"
       ]
     },
     {
@@ -5002,7 +6244,7 @@
         "Calcolo"
       ],
       "skills": [
-        "./skills/smaltimento-acque-copertura"
+        "./skill/smaltimento-acque-copertura"
       ]
     },
     {
@@ -5024,7 +6266,7 @@
         "Esistente"
       ],
       "skills": [
-        "./skills/soluzione-alternativa-builder"
+        "./skill/soluzione-alternativa-builder"
       ]
     },
     {
@@ -5046,7 +6288,7 @@
         "Due diligence"
       ],
       "skills": [
-        "./skills/stato-legittimo"
+        "./skill/stato-legittimo"
       ]
     },
     {
@@ -5068,7 +6310,7 @@
         "Strategia"
       ],
       "skills": [
-        "./skills/strategia-decarbonizzazione"
+        "./skill/strategia-decarbonizzazione"
       ]
     },
     {
@@ -5090,7 +6332,7 @@
         "Commerciale"
       ],
       "skills": [
-        "./skills/studio-allestimento"
+        "./skill/studio-allestimento"
       ]
     },
     {
@@ -5112,7 +6354,7 @@
         "Concorsi"
       ],
       "skills": [
-        "./skills/studio-concept"
+        "./skill/studio-concept"
       ]
     },
     {
@@ -5134,7 +6376,7 @@
         "Esistente"
       ],
       "skills": [
-        "./skills/studio-fasi-esecutive"
+        "./skill/studio-fasi-esecutive"
       ]
     },
     {
@@ -5156,7 +6398,7 @@
         "Concept"
       ],
       "skills": [
-        "./skills/studio-illuminazione-naturale"
+        "./skill/studio-illuminazione-naturale"
       ]
     },
     {
@@ -5178,7 +6420,7 @@
         "Concept"
       ],
       "skills": [
-        "./skills/studio-ombre"
+        "./skill/studio-ombre"
       ]
     },
     {
@@ -5200,7 +6442,7 @@
         "Concept"
       ],
       "skills": [
-        "./skills/studio-percorsi"
+        "./skill/studio-percorsi"
       ]
     },
     {
@@ -5222,7 +6464,7 @@
         "Certificazioni"
       ],
       "skills": [
-        "./skills/tenuta-aria-tracker"
+        "./skill/tenuta-aria-tracker"
       ]
     },
     {
@@ -5244,7 +6486,7 @@
         "Scadenze"
       ],
       "skills": [
-        "./skills/titoli-abilitativi-tracker"
+        "./skill/titoli-abilitativi-tracker"
       ]
     },
     {
@@ -5265,7 +6507,7 @@
         "Committente"
       ],
       "skills": [
-        "./skills/traduttore-per-committente"
+        "./skill/traduttore-per-committente"
       ]
     },
     {
@@ -5287,7 +6529,7 @@
         "Studio"
       ],
       "skills": [
-        "./skills/valutazione-partecipazione-gara"
+        "./skill/valutazione-partecipazione-gara"
       ]
     },
     {
@@ -5309,7 +6551,7 @@
         "Committente"
       ],
       "skills": [
-        "./skills/valutazione-post-occupazione"
+        "./skill/valutazione-post-occupazione"
       ]
     },
     {
@@ -5331,7 +6573,7 @@
         "Gestione progetto"
       ],
       "skills": [
-        "./skills/varianti-tracker"
+        "./skill/varianti-tracker"
       ]
     },
     {
@@ -5353,7 +6595,7 @@
         "Avvio progetto"
       ],
       "skills": [
-        "./skills/verifica-applicabilita"
+        "./skill/verifica-applicabilita"
       ]
     },
     {
@@ -5375,7 +6617,7 @@
         "Calcolo"
       ],
       "skills": [
-        "./skills/verifica-capacita-lotto"
+        "./skill/verifica-capacita-lotto"
       ]
     },
     {
@@ -5396,7 +6638,7 @@
         "Lettura documenti"
       ],
       "skills": [
-        "./skills/verifica-citazioni"
+        "./skill/verifica-citazioni"
       ]
     },
     {
@@ -5418,7 +6660,7 @@
         "Verifica"
       ],
       "skills": [
-        "./skills/verifica-condensa"
+        "./skill/verifica-condensa"
       ]
     },
     {
@@ -5440,7 +6682,7 @@
         "Accessibilità"
       ],
       "skills": [
-        "./skills/verifica-conformita-progetto"
+        "./skill/verifica-conformita-progetto"
       ]
     },
     {
@@ -5461,7 +6703,7 @@
         "Calcolo"
       ],
       "skills": [
-        "./skills/verifica-pilastro"
+        "./skill/verifica-pilastro"
       ]
     },
     {
@@ -5483,7 +6725,7 @@
         "Calcolo"
       ],
       "skills": [
-        "./skills/verifica-plinto"
+        "./skill/verifica-plinto"
       ]
     },
     {
@@ -5505,7 +6747,7 @@
         "Titoli abilitativi"
       ],
       "skills": [
-        "./skills/vincoli-paesaggistici"
+        "./skill/vincoli-paesaggistici"
       ]
     },
     {
@@ -5527,7 +6769,7 @@
         "Verifica"
       ],
       "skills": [
-        "./skills/zona-climatica"
+        "./skill/zona-climatica"
       ]
     }
   ]

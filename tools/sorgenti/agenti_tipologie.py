@@ -1,6 +1,6 @@
 """Sorgente degli agenti per tipologia edilizia (area progettazione).
 
-Eseguito una tantum per generare agents/*.md; i file generati sono poi la fonte
+Eseguito una tantum per generare agenti/*.md; i file generati sono poi la fonte
 unica e si modificano a mano. Conservato per trasparenza su come sono stati scritti.
 """
 from pathlib import Path
@@ -257,7 +257,7 @@ Comune) e dichiara su cosa si basa la tua lettura.
 
 
 if __name__ == "__main__":
-    out = Path(__file__).resolve().parents[2] / "agents"
+    out = Path(__file__).resolve().parents[2] / "agenti"
     for a in AGENTI:
         (out / f"{a['name']}.md").write_text(render(a), encoding="utf-8")
     print(len(AGENTI), "agenti scritti")

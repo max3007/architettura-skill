@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build e validazione del catalogo architettura-skill.
 
-Fonte unica: skills/<nome>/SKILL.md, agents/<nome>.md, commands/<nome>.md.
+Fonte unica: skill/<nome>/SKILL.md, agenti/<nome>.md, comandi/<nome>.md.
 Genera:
   - .claude-plugin/marketplace.json  (bundle per area + un plugin per strumento)
   - CATALOGO.md                       (indice leggibile su GitHub)
@@ -65,7 +65,7 @@ def tags(v):
 
 def load():
     errors, items = [], []
-    for d in sorted((ROOT / "skills").iterdir()):
+    for d in sorted((ROOT / "skill").iterdir()):
         if not d.is_dir():
             continue
         f = d / "SKILL.md"
@@ -79,15 +79,17 @@ def load():
         if fm.get("name") != d.name:
             errors.append(f"{f}: name '{fm.get('name')}' diverso dalla cartella '{d.name}'")
         files = sorted(str(p.relative_to(d)) for p in d.rglob("*") if p.is_file() and p.name != "SKILL.md" and "__pycache__" not in p.parts)
-        items.append(dict(tipo="skill", nome=d.name, path=f"skills/{d.name}", fm=fm, meta=meta, body=body, file=files, src=f))
-    for kind, folder in (("agente", "agents"), ("comando", "commands")):
-        for f in sorted((ROOT / folder).glob("*.md")):
+        items.append(dict(tipo="skill", nome=d.name, path=f"skill/{d.name}", fm=fm, meta=meta, body=body, file=files, src=f))
+    for kind, folder, pattern in (("agente", "agenti", "*.md"), ("comando", "comandi", "*/*.md")):
+        for f in sorted((ROOT / folder).glob(pattern)):
             fm, body = frontmatter(f)
             nome = f.stem
+            if kind == "comando" and f.parent.name != nome:
+                errors.append(f"{f}: il comando deve stare in comandi/{nome}/{nome}.md")
             if kind == "agente" and fm.get("name") != nome:
                 errors.append(f"{f}: name '{fm.get('name')}' diverso dal file")
             meta = {k: fm.get(k) for k in ("titolo", "sintesi", "area", "tag", "sostituisce")}
-            items.append(dict(tipo=kind, nome=nome, path=f"{folder}/{f.name}", fm=fm, meta=meta, body=body, file=[], src=f))
+            items.append(dict(tipo=kind, nome=nome, path=(f"{folder}/{nome}" if kind == "comando" else f"{folder}/{f.name}"), fm=fm, meta=meta, body=body, file=[], src=f))
     seen = {}
     for it in items:
         m, fm = it["meta"], it["fm"]
@@ -113,14 +115,14 @@ def load():
 
 def check_registro(errors):
     master = (ROOT / "tools" / "registro.py").read_bytes()
-    for p in ROOT.glob("skills/*/scripts/registro.py"):
+    for p in ROOT.glob("skill/*/scripts/registro.py"):
         if p.read_bytes() != master:
             errors.append(f"{p}: diverso da tools/registro.py (esegui tools/build.py --sync)")
 
 
 def sync_registro():
     master = (ROOT / "tools" / "registro.py").read_bytes()
-    for p in ROOT.glob("skills/*/scripts/registro.py"):
+    for p in ROOT.glob("skill/*/scripts/registro.py"):
         p.write_bytes(master)
 
 
@@ -201,7 +203,7 @@ def build_catalogo_md(items):
             lines += [f"### {label} ({len(s)})", "", "| Nome | Titolo | Cosa fa |", "|---|---|---|"]
             for i in s:
                 pre = "/" if tipo == "comando" else ""
-                lines.append(f"| [`{pre}{i['nome']}`]({i['path']}) | {i['meta']['titolo']} | {i['meta']['sintesi']} |")
+                lines.append(f"| [`{pre}{i['nome']}`]({i['path'] + ('/' + i['nome'] + '.md' if tipo == 'comando' else '')}) | {i['meta']['titolo']} | {i['meta']['sintesi']} |")
             lines.append("")
     return "\n".join(lines)
 
