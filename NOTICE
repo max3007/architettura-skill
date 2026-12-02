@@ -1,0 +1,17 @@
+Architettura Skill
+==================
+
+Questo progetto adatta al contesto italiano il catalogo "archaiflow-skills"
+(https://github.com/DavidCho1999/archaiflow-skills), Copyright (c) 2026 AI
+Architecture Lab, distribuito con licenza MIT.
+
+Dal progetto originale derivano:
+- la struttura del catalogo (skill, agenti, comandi, bundle per disciplina);
+- l'impostazione "i limiti normativi li fornisce l'utente";
+- lo script skill/confronto-tavole/scripts/confronta_tavola.py, copiato da
+  drawing-diff/scripts/compare_sheet.py con modifiche minime;
+- l'impostazione degli script abbina_tavole.py, applica_segnalibri.py e
+  normalizza_abaco.py, riscritti per le convenzioni italiane.
+
+I testi delle skill, degli agenti e dei comandi sono stati riscritti in
+italiano per il sistema normativo e professionale italiano.

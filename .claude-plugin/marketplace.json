@@ -20,7 +20,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Tutto il catalogo per la professione di architetto in Italia: 176 skill, 51 agenti e 54 comandi.",
+      "description": "Tutto il catalogo per la professione di architetto in Italia: 177 skill, 51 agenti e 54 comandi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/",
       "skills": [
@@ -154,6 +154,7 @@
         "./skill/revisione-cronoprogramma",
         "./skill/revisione-facciata-continua",
         "./skill/revisione-impianti",
+        "./skill/revisione-mockup",
         "./skill/revisione-pianta",
         "./skill/revisione-progetto-urbanizzazioni",
         "./skill/revisione-prospetti",
@@ -533,7 +534,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Involucro, energia e sostenibilità: 27 skill, 3 agenti e 7 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
+      "description": "Involucro, energia e sostenibilità: 28 skill, 3 agenti e 7 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/involucro-energia",
       "skills": [
@@ -559,6 +560,7 @@
         "./skill/progetto-strutture-interrate",
         "./skill/relazione-legge-10",
         "./skill/revisione-facciata-continua",
+        "./skill/revisione-mockup",
         "./skill/revisione-stratigrafia",
         "./skill/smaltimento-acque-copertura",
         "./skill/strategia-decarbonizzazione",
@@ -5766,6 +5768,28 @@
       ],
       "skills": [
         "./skill/revisione-impianti"
+      ]
+    },
+    {
+      "name": "revisione-mockup",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Esamina un mock-up rispetto a ciò che i documenti chiedevano davvero",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-mockup",
+      "keywords": [
+        "Campionature",
+        "Involucro",
+        "Direzione lavori"
+      ],
+      "skills": [
+        "./skill/revisione-mockup"
       ]
     },
     {

@@ -208,6 +208,29 @@ def build_catalogo_md(items):
     return "\n".join(lines)
 
 
+def build_mappatura(items):
+    orig = dict(json.loads((ROOT / "tools" / "originale-archaiflow.json").read_text()))
+    by = {i["meta"].get("sostituisce"): i for i in items if i["meta"].get("sostituisce")}
+    tipo_it = {"skill": "skill", "agent": "agente", "command": "comando"}
+    lines = ["# Corrispondenza con il catalogo originale", "",
+             "File generato da `tools/build.py`. Ogni strumento di "
+             "[archaiflow-skills](https://github.com/DavidCho1999/archaiflow-skills) e il suo corrispondente italiano.", "",
+             "| Originale (USA) | Tipo | Strumento italiano | Area | Note |", "|---|---|---|---|---|"]
+    mancanti = []
+    for nome, cat in sorted(orig.items()):
+        i = by.get(nome)
+        if not i:
+            mancanti.append(nome); lines.append(f"| `{nome}` | {tipo_it[cat]} | — | — | non ancora adattato |"); continue
+        cambio = "" if tipo_it[cat] == i["tipo"] else f"tipo cambiato in {i['tipo']}"
+        lines.append(f"| `{nome}` | {tipo_it[cat]} | [`{i['nome']}`](../{i['path']}) {i['meta']['titolo']} | {i['meta']['area']} | {cambio} |")
+    nuovi = sorted([i for i in items if not i["meta"].get("sostituisce")], key=lambda x: x["nome"])
+    lines += ["", f"## Strumenti nuovi, senza corrispondente nell'originale ({len(nuovi)})", "",
+              "| Strumento | Tipo | Area | Cosa fa |", "|---|---|---|---|"]
+    lines += [f"| [`{i['nome']}`](../{i['path']}) | {i['tipo']} | {i['meta']['area']} | {i['meta']['sintesi']} |" for i in nuovi]
+    lines += ["", f"Totale originali: {len(orig)}; adattati: {len(orig) - len(mancanti)}; nuovi: {len(nuovi)}.", ""]
+    return "\n".join(lines), mancanti
+
+
 def dump(obj):
     return json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
 
@@ -227,7 +250,11 @@ def main():
         for e in errors:
             print("ERRORE", e)
         sys.exit(1)
+    mappa, mancanti = build_mappatura(items)
+    for m in mancanti:
+        print("AVVISO originale senza corrispondente:", m)
     outputs = {
+        ROOT / "docs" / "MAPPATURA.md": mappa,
         ROOT / ".claude-plugin" / "marketplace.json": dump(build_marketplace(items)),
         ROOT / "sito" / "dati" / "catalogo.json": json.dumps(build_site(items), ensure_ascii=False, separators=(",", ":")) + "\n",
         ROOT / "CATALOGO.md": build_catalogo_md(items),

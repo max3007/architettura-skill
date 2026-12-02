@@ -225,7 +225,7 @@ Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CA
 
 Plugin: `involucro-energia@architettura-skill`
 
-### Skill (27)
+### Skill (28)
 
 | Nome | Titolo | Cosa fa |
 |---|---|---|
@@ -251,6 +251,7 @@ Plugin: `involucro-energia@architettura-skill`
 | [`progetto-strutture-interrate`](skill/progetto-strutture-interrate) | Progetto strutture interrate | Pareti e platee contro terra: prima l'acqua, poi il resto |
 | [`relazione-legge-10`](skill/relazione-legge-10) | Relazione Legge 10 | Organizza la relazione energetica: schema, verifiche e dati da fornire |
 | [`revisione-facciata-continua`](skill/revisione-facciata-continua) | Revisione facciata continua | Cosa controllare nei costruttivi di una facciata continua |
+| [`revisione-mockup`](skill/revisione-mockup) | Revisione mock-up | Esamina un mock-up rispetto a ciò che i documenti chiedevano davvero |
 | [`revisione-stratigrafia`](skill/revisione-stratigrafia) | Revisione stratigrafia | Leggi una stratigrafia altrui e dì cosa non fa |
 | [`smaltimento-acque-copertura`](skill/smaltimento-acque-copertura) | Smaltimento acque di copertura | Togli l'acqua dalla copertura e dì dove va se un bocchettone si ostruisce |
 | [`strategia-decarbonizzazione`](skill/strategia-decarbonizzazione) | Strategia di decarbonizzazione | Un percorso pluriennale verso emissioni più basse per edificio o patrimonio |

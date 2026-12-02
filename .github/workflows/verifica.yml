@@ -1,0 +1,25 @@
+name: Verifica catalogo
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dipendenze
+        run: pip install pyyaml PyMuPDF
+      - name: Validazione e file generati aggiornati
+        run: python3 tools/build.py --check
+      - name: Test degli script
+        run: python3 tools/test_script.py
+      - name: Sintassi JavaScript del sito
+        run: node --check sito/app.js
