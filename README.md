@@ -39,7 +39,7 @@ poi installa un bundle di area o un singolo strumento.
 | `progettazione-tipologie` | Progettazione e tipologie | 36 | 19 | 1 |
 | `normativa-urbanistica` | Normativa, urbanistica e sicurezza | 37 | 11 | 18 |
 | `strutture-impianti` | Strutture e impianti | 18 | 7 | 5 |
-| `involucro-energia` | Involucro, energia e sostenibilità | 29 | 3 | 7 |
+| `involucro-energia` | Involucro, energia e sostenibilità | 28 | 3 | 7 |
 | `appalto-cantiere` | Elaborati, appalto e direzione lavori | 34 | 9 | 17 |
 | `studio-professionale` | Studio professionale e contratti | 24 | 2 | 6 |
 | `architettura-completo` | Tutto il catalogo | 177 | 51 | 54 |
