@@ -1,0 +1,971 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "architettura-skill",
+  "owner": {
+    "name": "architettura-skill",
+    "url": "https://github.com/max3007/architettura-skill"
+  },
+  "metadata": {
+    "description": "Skill, agenti e comandi di Claude per la professione di architetto in Italia: sei bundle per area, poi ogni strumento singolarmente.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "architettura-completo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Tutto il catalogo per la professione di architetto in Italia: 36 skill, 0 agenti e 0 comandi.",
+      "category": "bundle",
+      "homepage": "https://max3007.github.io/architettura-skill/",
+      "skills": [
+        "./skills/accessibilita-lotto",
+        "./skills/affollamento",
+        "./skills/azioni-neve-vento",
+        "./skills/bagno-accessibile",
+        "./skills/barriere-architettoniche-tracker",
+        "./skills/compartimentazione",
+        "./skills/controllo-puntuale-norma",
+        "./skills/distanze-legali",
+        "./skills/lettura-norma",
+        "./skills/lettura-norma-uni",
+        "./skills/lettura-prg-comunale",
+        "./skills/lettura-provvedimento-ente",
+        "./skills/lettura-relazione-asseverata",
+        "./skills/parametri-sismici",
+        "./skills/permesso-in-deroga-builder",
+        "./skills/piano-attuativo-tracker",
+        "./skills/pratica-antincendio",
+        "./skills/profilo-normativo",
+        "./skills/progetto-esodo",
+        "./skills/progetto-parcheggi",
+        "./skills/progetto-scala",
+        "./skills/quadro-normativo-builder",
+        "./skills/requisiti-igienico-sanitari",
+        "./skills/revisione-progetto-urbanizzazioni",
+        "./skills/revisione-relazione-geologica",
+        "./skills/revisione-rilievo",
+        "./skills/risposta-integrazioni-builder",
+        "./skills/sintesi-urbanistica",
+        "./skills/soluzione-alternativa-builder",
+        "./skills/stato-legittimo",
+        "./skills/titoli-abilitativi-tracker",
+        "./skills/verifica-applicabilita",
+        "./skills/verifica-citazioni",
+        "./skills/verifica-conformita-progetto",
+        "./skills/vincoli-paesaggistici",
+        "./skills/zona-climatica"
+      ]
+    },
+    {
+      "name": "progettazione-tipologie",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Progettazione e tipologie: 0 skill, 0 agenti e 0 comandi. Dal brief al concept: programma, distribuzione, pianta, sezione, prospetti, interni e lettura critica del progetto, con i consulenti per tipologia edilizia.",
+      "category": "bundle",
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/progettazione"
+    },
+    {
+      "name": "normativa-urbanistica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Normativa, urbanistica e sicurezza: 36 skill, 0 agenti e 0 comandi. Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.",
+      "category": "bundle",
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/normativa",
+      "skills": [
+        "./skills/accessibilita-lotto",
+        "./skills/affollamento",
+        "./skills/azioni-neve-vento",
+        "./skills/bagno-accessibile",
+        "./skills/barriere-architettoniche-tracker",
+        "./skills/compartimentazione",
+        "./skills/controllo-puntuale-norma",
+        "./skills/distanze-legali",
+        "./skills/lettura-norma",
+        "./skills/lettura-norma-uni",
+        "./skills/lettura-prg-comunale",
+        "./skills/lettura-provvedimento-ente",
+        "./skills/lettura-relazione-asseverata",
+        "./skills/parametri-sismici",
+        "./skills/permesso-in-deroga-builder",
+        "./skills/piano-attuativo-tracker",
+        "./skills/pratica-antincendio",
+        "./skills/profilo-normativo",
+        "./skills/progetto-esodo",
+        "./skills/progetto-parcheggi",
+        "./skills/progetto-scala",
+        "./skills/quadro-normativo-builder",
+        "./skills/requisiti-igienico-sanitari",
+        "./skills/revisione-progetto-urbanizzazioni",
+        "./skills/revisione-relazione-geologica",
+        "./skills/revisione-rilievo",
+        "./skills/risposta-integrazioni-builder",
+        "./skills/sintesi-urbanistica",
+        "./skills/soluzione-alternativa-builder",
+        "./skills/stato-legittimo",
+        "./skills/titoli-abilitativi-tracker",
+        "./skills/verifica-applicabilita",
+        "./skills/verifica-citazioni",
+        "./skills/verifica-conformita-progetto",
+        "./skills/vincoli-paesaggistici",
+        "./skills/zona-climatica"
+      ]
+    },
+    {
+      "name": "strutture-impianti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Strutture e impianti: 0 skill, 0 agenti e 0 comandi. Coordinamento con strutturista e impiantisti: lettura di calcoli e tavole, predimensionamenti, cavedi, locali tecnici, acustica e attraversamenti.",
+      "category": "bundle",
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/strutture-impianti"
+    },
+    {
+      "name": "involucro-energia",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Involucro, energia e sostenibilità: 0 skill, 0 agenti e 0 comandi. Stratigrafie, nodi, condensa, tenuta all'aria, infiltrazioni, Legge 10 e APE, CAM edilizia, LEED, CasaClima/Passivhaus, carbonio incorporato e bonus edilizi.",
+      "category": "bundle",
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/involucro-energia"
+    },
+    {
+      "name": "appalto-cantiere",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Elaborati, appalto e direzione lavori: 0 skill, 0 agenti e 0 comandi. Elaborati e capitolati, computi e offerte, campionature, chiarimenti, varianti, SAL, sicurezza in cantiere, chiusura lavori e collaudo.",
+      "category": "bundle",
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/cantiere"
+    },
+    {
+      "name": "studio-professionale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Studio professionale e contratti: 0 skill, 0 agenti e 0 comandi. Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.",
+      "category": "bundle",
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/studio"
+    },
+    {
+      "name": "accessibilita-lotto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Come arrivano al lotto auto, servizi, rifiuti e mezzi di soccorso",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/accessibilita-lotto",
+      "keywords": [
+        "Esterni",
+        "Antincendio",
+        "Progetto preliminare"
+      ],
+      "skills": [
+        "./skills/accessibilita-lotto"
+      ]
+    },
+    {
+      "name": "affollamento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Calcola l'affollamento per locale, compartimento e piano",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/affollamento",
+      "keywords": [
+        "Antincendio",
+        "Calcolo"
+      ],
+      "skills": [
+        "./skills/affollamento"
+      ]
+    },
+    {
+      "name": "azioni-neve-vento",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Parametri di sito per neve, vento e temperatura secondo le NTC",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/azioni-neve-vento",
+      "keywords": [
+        "Strutture",
+        "Involucro",
+        "Progetto preliminare"
+      ],
+      "skills": [
+        "./skills/azioni-neve-vento"
+      ]
+    },
+    {
+      "name": "bagno-accessibile",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Disegna un bagno accessibile dagli spazi di manovra che si sovrappongono",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/bagno-accessibile",
+      "keywords": [
+        "Accessibilità",
+        "Progettazione"
+      ],
+      "skills": [
+        "./skills/bagno-accessibile"
+      ]
+    },
+    {
+      "name": "barriere-architettoniche-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Checklist di accessibilità, visitabilità e adattabilità per il progetto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/barriere-architettoniche-tracker",
+      "keywords": [
+        "Accessibilità",
+        "Verifica",
+        "Titoli abilitativi"
+      ],
+      "skills": [
+        "./skills/barriere-architettoniche-tracker"
+      ]
+    },
+    {
+      "name": "compartimentazione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trova dove una compartimentazione REI/EI smette di esserlo",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/compartimentazione",
+      "keywords": [
+        "Antincendio",
+        "Revisione",
+        "Dettagli"
+      ],
+      "skills": [
+        "./skills/compartimentazione"
+      ]
+    },
+    {
+      "name": "controllo-puntuale-norma",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Confronta un elaborato con il testo che incolli, voce per voce",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/controllo-puntuale-norma",
+      "keywords": [
+        "Verifica",
+        "Revisione"
+      ],
+      "skills": [
+        "./skills/controllo-puntuale-norma"
+      ]
+    },
+    {
+      "name": "distanze-legali",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Distanze tra fabbricati, dai confini, dalle strade e vedute",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/distanze-legali",
+      "keywords": [
+        "Urbanistica",
+        "Verifica",
+        "Contenzioso"
+      ],
+      "skills": [
+        "./skills/distanze-legali"
+      ]
+    },
+    {
+      "name": "lettura-norma",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Scomponi un articolo nei requisiti che contiene, comma per comma",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-norma",
+      "keywords": [
+        "Lettura documenti",
+        "Verifica"
+      ],
+      "skills": [
+        "./skills/lettura-norma"
+      ]
+    },
+    {
+      "name": "lettura-norma-uni",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa copre una norma tecnica UNI/EN/CEI e quando è obbligatoria",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-norma-uni",
+      "keywords": [
+        "Lettura documenti",
+        "Capitolati"
+      ],
+      "skills": [
+        "./skills/lettura-norma-uni"
+      ]
+    },
+    {
+      "name": "lettura-prg-comunale",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Risponde sulle NTA del piano comunale citando articolo e pagina",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-prg-comunale",
+      "keywords": [
+        "Urbanistica",
+        "Lettura documenti"
+      ],
+      "skills": [
+        "./skills/lettura-prg-comunale"
+      ]
+    },
+    {
+      "name": "lettura-provvedimento-ente",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa richiede davvero un atto ricevuto da Comune, VVF o Soprintendenza",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-provvedimento-ente",
+      "keywords": [
+        "Lettura documenti",
+        "Titoli abilitativi",
+        "Scadenze"
+      ],
+      "skills": [
+        "./skills/lettura-provvedimento-ente"
+      ]
+    },
+    {
+      "name": "lettura-relazione-asseverata",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trova cosa ha assunto, senza mostrarlo, la relazione di qualcun altro",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-relazione-asseverata",
+      "keywords": [
+        "Lettura documenti",
+        "Revisione",
+        "Due diligence"
+      ],
+      "skills": [
+        "./skills/lettura-relazione-asseverata"
+      ]
+    },
+    {
+      "name": "parametri-sismici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Parametri NTC 2018 del sito dai nodi del reticolo, con la fonte di ognuno",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/parametri-sismici",
+      "keywords": [
+        "Sismica",
+        "Strutture",
+        "Progetto preliminare"
+      ],
+      "skills": [
+        "./skills/parametri-sismici"
+      ]
+    },
+    {
+      "name": "permesso-in-deroga-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Costruisci la richiesta di deroga sui presupposti che la legge richiede",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/permesso-in-deroga-builder",
+      "keywords": [
+        "Titoli abilitativi",
+        "Urbanistica",
+        "Corrispondenza"
+      ],
+      "skills": [
+        "./skills/permesso-in-deroga-builder"
+      ]
+    },
+    {
+      "name": "piano-attuativo-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Segui un piano attuativo dall'istanza alla convenzione e ai suoi obblighi",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/piano-attuativo-tracker",
+      "keywords": [
+        "Urbanistica",
+        "Gestione progetto",
+        "Scadenze"
+      ],
+      "skills": [
+        "./skills/piano-attuativo-tracker"
+      ]
+    },
+    {
+      "name": "pratica-antincendio",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Assoggettabilità DPR 151/2011, procedimento e documenti per i VVF",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/pratica-antincendio",
+      "keywords": [
+        "Antincendio",
+        "Titoli abilitativi"
+      ],
+      "skills": [
+        "./skills/pratica-antincendio"
+      ]
+    },
+    {
+      "name": "profilo-normativo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Registra una volta i limiti delle tue norme, con la fonte, e riusali",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/profilo-normativo",
+      "keywords": [
+        "Verifica",
+        "Avvio progetto",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/profilo-normativo"
+      ]
+    },
+    {
+      "name": "progetto-esodo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Verifica numero di uscite, larghezze, lunghezze d'esodo e corridoi ciechi",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-esodo",
+      "keywords": [
+        "Antincendio",
+        "Verifica",
+        "Progetto preliminare"
+      ],
+      "skills": [
+        "./skills/progetto-esodo"
+      ]
+    },
+    {
+      "name": "progetto-parcheggi",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Organizza stalli, corsie e rampe e conta i posti rispetto alla dotazione",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-parcheggi",
+      "keywords": [
+        "Progettazione",
+        "Urbanistica",
+        "Antincendio"
+      ],
+      "skills": [
+        "./skills/progetto-parcheggi"
+      ]
+    },
+    {
+      "name": "progetto-scala",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dimensiona e verifica una rampa di scale con i limiti delle tue fonti",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/progetto-scala",
+      "keywords": [
+        "Progettazione",
+        "Verifica",
+        "Accessibilità"
+      ],
+      "skills": [
+        "./skills/progetto-scala"
+      ]
+    },
+    {
+      "name": "quadro-normativo-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Componi la tabella dei dati e delle verifiche per tavola e relazione",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/quadro-normativo-builder",
+      "keywords": [
+        "Titoli abilitativi",
+        "Elaborati",
+        "Verifica"
+      ],
+      "skills": [
+        "./skills/quadro-normativo-builder"
+      ]
+    },
+    {
+      "name": "requisiti-igienico-sanitari",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Altezze, superfici minime e rapporti aeroilluminanti locale per locale",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/requisiti-igienico-sanitari",
+      "keywords": [
+        "Verifica",
+        "Residenziale",
+        "Agibilità"
+      ],
+      "skills": [
+        "./skills/requisiti-igienico-sanitari"
+      ]
+    },
+    {
+      "name": "revisione-progetto-urbanizzazioni",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Confronta opere esterne e urbanizzazioni con il progetto architettonico",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-progetto-urbanizzazioni",
+      "keywords": [
+        "Coordinamento",
+        "Revisione",
+        "Esterni"
+      ],
+      "skills": [
+        "./skills/revisione-progetto-urbanizzazioni"
+      ]
+    },
+    {
+      "name": "revisione-relazione-geologica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi la relazione geologica e geotecnica per ciò che ti impegna",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-relazione-geologica",
+      "keywords": [
+        "Strutture",
+        "Lettura documenti",
+        "Fondazioni"
+      ],
+      "skills": [
+        "./skills/revisione-relazione-geologica"
+      ]
+    },
+    {
+      "name": "revisione-rilievo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi un rilievo per ciò che non dice, prima di progettarci sopra",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-rilievo",
+      "keywords": [
+        "Esistente",
+        "Lettura documenti",
+        "Fattibilità"
+      ],
+      "skills": [
+        "./skills/revisione-rilievo"
+      ]
+    },
+    {
+      "name": "risposta-integrazioni-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Una matrice che risponde a ogni richiesta dell'ente, agli atti",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/risposta-integrazioni-builder",
+      "keywords": [
+        "Titoli abilitativi",
+        "Corrispondenza"
+      ],
+      "skills": [
+        "./skills/risposta-integrazioni-builder"
+      ]
+    },
+    {
+      "name": "sintesi-urbanistica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dal CDU e dalle NTA a una scheda urbanistica di una pagina",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/sintesi-urbanistica",
+      "keywords": [
+        "Urbanistica",
+        "Progetto preliminare",
+        "Fattibilità"
+      ],
+      "skills": [
+        "./skills/sintesi-urbanistica"
+      ]
+    },
+    {
+      "name": "soluzione-alternativa-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dimostra che un'alternativa raggiunge l'obiettivo di una regola che non puoi rispettare",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/soluzione-alternativa-builder",
+      "keywords": [
+        "Antincendio",
+        "Accessibilità",
+        "Esistente"
+      ],
+      "skills": [
+        "./skills/soluzione-alternativa-builder"
+      ]
+    },
+    {
+      "name": "stato-legittimo",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Ricostruisci titoli e difformità di un immobile prima di progettare",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/stato-legittimo",
+      "keywords": [
+        "Titoli abilitativi",
+        "Esistente",
+        "Due diligence"
+      ],
+      "skills": [
+        "./skills/stato-legittimo"
+      ]
+    },
+    {
+      "name": "titoli-abilitativi-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Registro unico di titoli, pareri, depositi e scadenze dell'intervento",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/titoli-abilitativi-tracker",
+      "keywords": [
+        "Titoli abilitativi",
+        "Gestione progetto",
+        "Scadenze"
+      ],
+      "skills": [
+        "./skills/titoli-abilitativi-tracker"
+      ]
+    },
+    {
+      "name": "verifica-applicabilita",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Capisci se un requisito ti riguarda prima di leggerlo tutto",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/verifica-applicabilita",
+      "keywords": [
+        "Verifica",
+        "Titoli abilitativi",
+        "Avvio progetto"
+      ],
+      "skills": [
+        "./skills/verifica-applicabilita"
+      ]
+    },
+    {
+      "name": "verifica-citazioni",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Controlla che una citazione normativa sia reale, esatta e vigente",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/verifica-citazioni",
+      "keywords": [
+        "Verifica",
+        "Lettura documenti"
+      ],
+      "skills": [
+        "./skills/verifica-citazioni"
+      ]
+    },
+    {
+      "name": "verifica-conformita-progetto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Audit di un progetto su otto assi di esodo e accessibilità",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/verifica-conformita-progetto",
+      "keywords": [
+        "Verifica",
+        "Antincendio",
+        "Accessibilità"
+      ],
+      "skills": [
+        "./skills/verifica-conformita-progetto"
+      ]
+    },
+    {
+      "name": "vincoli-paesaggistici",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Capisci se e quale autorizzazione paesaggistica o culturale serve",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/vincoli-paesaggistici",
+      "keywords": [
+        "Paesaggio",
+        "Beni culturali",
+        "Titoli abilitativi"
+      ],
+      "skills": [
+        "./skills/vincoli-paesaggistici"
+      ]
+    },
+    {
+      "name": "zona-climatica",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Zona climatica del Comune e requisiti energetici che ne dipendono",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/zona-climatica",
+      "keywords": [
+        "Energia",
+        "Involucro",
+        "Verifica"
+      ],
+      "skills": [
+        "./skills/zona-climatica"
+      ]
+    }
+  ]
+}
