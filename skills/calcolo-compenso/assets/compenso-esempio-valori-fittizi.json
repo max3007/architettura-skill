@@ -1,0 +1,8 @@
+{"opere": [
+  {"id": "E.XX", "descrizione": "Esempio con valori fittizi: sostituire G e Q con quelli del DM", "V": 650000, "G": 1.0,
+   "prestazioni": [
+     {"codice": "Qx.01", "descrizione": "Prestazione di esempio A", "Q": 0.10},
+     {"codice": "Qx.02", "descrizione": "Prestazione di esempio B", "Q": 0.05}
+   ]}
+],
+ "spese_percentuale": null}

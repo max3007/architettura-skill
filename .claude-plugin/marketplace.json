@@ -20,7 +20,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Tutto il catalogo per la professione di architetto in Italia: 151 skill, 0 agenti e 0 comandi.",
+      "description": "Tutto il catalogo per la professione di architetto in Italia: 176 skill, 0 agenti e 0 comandi.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/",
       "skills": [
@@ -33,17 +33,20 @@
         "./skills/analisi-viste",
         "./skills/audit-modello-bim",
         "./skills/audit-standard-grafici",
+        "./skills/avvio-progetto",
         "./skills/azioni-neve-vento",
         "./skills/bagno-accessibile",
         "./skills/barriere-architettoniche-tracker",
         "./skills/bilancio-potenze-quadro",
         "./skills/bonus-edilizi-tracker",
+        "./skills/calcolo-compenso",
         "./skills/cam-edilizia-tracker",
         "./skills/carbonio-incorporato-tracker",
         "./skills/checklist-elaborati",
         "./skills/checklist-involucro",
         "./skills/chiusura-lavori-checklist",
         "./skills/compartimentazione",
+        "./skills/compensi-tracker",
         "./skills/computo-metrico-builder",
         "./skills/confronto-documenti",
         "./skills/confronto-involucro",
@@ -56,8 +59,11 @@
         "./skills/diagnosi-infiltrazioni",
         "./skills/diagramma-distribuzione-piani",
         "./skills/dimensionamento-canali",
+        "./skills/disciplinare-incarico-builder",
         "./skills/distanze-legali",
         "./skills/estrazione-abachi",
+        "./skills/genera-documenti",
+        "./skills/gestione-contenzioso",
         "./skills/giornale-lavori",
         "./skills/indice-capitolato-builder",
         "./skills/leed-tracker",
@@ -78,18 +84,29 @@
         "./skills/lettura-set-elaborati",
         "./skills/lettura-tabelle-consulenti",
         "./skills/lettura-tavola",
+        "./skills/lettura-thread",
+        "./skills/lettura-verbali",
+        "./skills/lezioni-apprese",
         "./skills/lista-lavorazioni-residue",
         "./skills/manutenzione-facciate",
+        "./skills/mappa-stakeholder",
         "./skills/matrice-adiacenze",
         "./skills/misurazione-superfici",
         "./skills/modulo-facciata",
+        "./skills/offerta-tecnica-builder",
+        "./skills/opportunita-tracker",
+        "./skills/ordine-del-giorno-builder",
+        "./skills/ore-commessa-tracker",
+        "./skills/organizza-cartelle",
         "./skills/ottimizzazione-costi",
         "./skills/parametri-sismici",
         "./skills/passivhaus-casaclima-tracker",
         "./skills/permesso-in-deroga-builder",
         "./skills/piano-attuativo-tracker",
+        "./skills/polizze-assicurative",
         "./skills/posa-serramento",
         "./skills/pratica-antincendio",
+        "./skills/pratiche-catastali",
         "./skills/predimensionamento-trave",
         "./skills/profilo-normativo",
         "./skills/progetto-ampliamento",
@@ -117,17 +134,22 @@
         "./skills/progetto-tramezzi",
         "./skills/progetto-ventilazione",
         "./skills/programma-spazi",
+        "./skills/pulizia-appunti-riunione",
         "./skills/quadro-normativo-builder",
         "./skills/registro-campionature-builder",
         "./skills/registro-coordinamento",
         "./skills/registro-elaborati",
+        "./skills/registro-progetto",
         "./skills/relazione-illustrativa",
         "./skills/relazione-legge-10",
+        "./skills/requisiti-gara-builder",
         "./skills/requisiti-igienico-sanitari",
         "./skills/revisione-attraversamenti",
         "./skills/revisione-brief",
         "./skills/revisione-campionature",
         "./skills/revisione-capitolato",
+        "./skills/revisione-contratti-consulenti",
+        "./skills/revisione-contratto-incarico",
         "./skills/revisione-costruibilita",
         "./skills/revisione-cronoprogramma",
         "./skills/revisione-facciata-continua",
@@ -165,6 +187,9 @@
         "./skills/studio-percorsi",
         "./skills/tenuta-aria-tracker",
         "./skills/titoli-abilitativi-tracker",
+        "./skills/traduttore-per-committente",
+        "./skills/valutazione-partecipazione-gara",
+        "./skills/valutazione-post-occupazione",
         "./skills/varianti-tracker",
         "./skills/verifica-applicabilita",
         "./skills/verifica-capacita-lotto",
@@ -239,7 +264,7 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Normativa, urbanistica e sicurezza: 36 skill, 0 agenti e 0 comandi. Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.",
+      "description": "Normativa, urbanistica e sicurezza: 37 skill, 0 agenti e 0 comandi. Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barriere architettoniche, requisiti igienico-sanitari, sismica e rapporti con gli enti.",
       "category": "bundle",
       "homepage": "https://max3007.github.io/architettura-skill/#/area/normativa",
       "skills": [
@@ -260,6 +285,7 @@
         "./skills/permesso-in-deroga-builder",
         "./skills/piano-attuativo-tracker",
         "./skills/pratica-antincendio",
+        "./skills/pratiche-catastali",
         "./skills/profilo-normativo",
         "./skills/progetto-esodo",
         "./skills/progetto-parcheggi",
@@ -418,9 +444,35 @@
       "source": "./",
       "strict": false,
       "version": "1.0.0",
-      "description": "Studio professionale e contratti: 0 skill, 0 agenti e 0 comandi. Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.",
+      "description": "Studio professionale e contratti: 24 skill, 0 agenti e 0 comandi. Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.",
       "category": "bundle",
-      "homepage": "https://max3007.github.io/architettura-skill/#/area/studio"
+      "homepage": "https://max3007.github.io/architettura-skill/#/area/studio",
+      "skills": [
+        "./skills/avvio-progetto",
+        "./skills/calcolo-compenso",
+        "./skills/compensi-tracker",
+        "./skills/disciplinare-incarico-builder",
+        "./skills/genera-documenti",
+        "./skills/gestione-contenzioso",
+        "./skills/lettura-thread",
+        "./skills/lettura-verbali",
+        "./skills/lezioni-apprese",
+        "./skills/mappa-stakeholder",
+        "./skills/offerta-tecnica-builder",
+        "./skills/opportunita-tracker",
+        "./skills/ordine-del-giorno-builder",
+        "./skills/ore-commessa-tracker",
+        "./skills/organizza-cartelle",
+        "./skills/polizze-assicurative",
+        "./skills/pulizia-appunti-riunione",
+        "./skills/registro-progetto",
+        "./skills/requisiti-gara-builder",
+        "./skills/revisione-contratti-consulenti",
+        "./skills/revisione-contratto-incarico",
+        "./skills/traduttore-per-committente",
+        "./skills/valutazione-partecipazione-gara",
+        "./skills/valutazione-post-occupazione"
+      ]
     },
     {
       "name": "abachi-builder",
@@ -620,6 +672,27 @@
       ]
     },
     {
+      "name": "avvio-progetto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa decidere subito e cosa può aspettare, all'inizio dell'incarico",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/avvio-progetto",
+      "keywords": [
+        "Avvio progetto",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/avvio-progetto"
+      ]
+    },
+    {
       "name": "azioni-neve-vento",
       "author": {
         "name": "architettura-skill",
@@ -726,6 +799,28 @@
       ],
       "skills": [
         "./skills/bonus-edilizi-tracker"
+      ]
+    },
+    {
+      "name": "calcolo-compenso",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Stima il compenso con il DM 17/06/2016 e altri metodi, ripartito per fase",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/calcolo-compenso",
+      "keywords": [
+        "Compensi",
+        "Studio",
+        "Lavori pubblici"
+      ],
+      "skills": [
+        "./skills/calcolo-compenso"
       ]
     },
     {
@@ -858,6 +953,28 @@
       ],
       "skills": [
         "./skills/compartimentazione"
+      ]
+    },
+    {
+      "name": "compensi-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Compenso maturato contro fatturato e incassato, fattura per fattura",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/compensi-tracker",
+      "keywords": [
+        "Compensi",
+        "Studio",
+        "Gestione"
+      ],
+      "skills": [
+        "./skills/compensi-tracker"
       ]
     },
     {
@@ -1124,6 +1241,28 @@
       ]
     },
     {
+      "name": "disciplinare-incarico-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Preventivo scritto e disciplinare d'incarico chiari su cosa è escluso",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/disciplinare-incarico-builder",
+      "keywords": [
+        "Contratti",
+        "Compensi",
+        "Committente"
+      ],
+      "skills": [
+        "./skills/disciplinare-incarico-builder"
+      ]
+    },
+    {
       "name": "distanze-legali",
       "author": {
         "name": "architettura-skill",
@@ -1165,6 +1304,49 @@
       ],
       "skills": [
         "./skills/estrazione-abachi"
+      ]
+    },
+    {
+      "name": "genera-documenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Da Markdown a Word, Excel o PDF pronti da trasmettere",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/genera-documenti",
+      "keywords": [
+        "Documenti",
+        "Comunicazione"
+      ],
+      "skills": [
+        "./skills/genera-documenti"
+      ]
+    },
+    {
+      "name": "gestione-contenzioso",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Trova il prossimo passo obbligato e la scadenza in una controversia",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/gestione-contenzioso",
+      "keywords": [
+        "Contenzioso",
+        "Contratti",
+        "Scadenze"
+      ],
+      "skills": [
+        "./skills/gestione-contenzioso"
       ]
     },
     {
@@ -1599,6 +1781,72 @@
       ]
     },
     {
+      "name": "lettura-thread",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Cosa è stato davvero deciso in una catena di email o messaggi",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-thread",
+      "keywords": [
+        "Comunicazione",
+        "Lettura documenti",
+        "Contenzioso"
+      ],
+      "skills": [
+        "./skills/lettura-thread"
+      ]
+    },
+    {
+      "name": "lettura-verbali",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi i verbali altrui per ciò che registrano su di te",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lettura-verbali",
+      "keywords": [
+        "Riunioni",
+        "Contenzioso",
+        "Lettura documenti"
+      ],
+      "skills": [
+        "./skills/lettura-verbali"
+      ]
+    },
+    {
+      "name": "lezioni-apprese",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Registra cosa ha insegnato un progetto e rileggilo al prossimo",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/lezioni-apprese",
+      "keywords": [
+        "Studio",
+        "Qualità",
+        "Avvio progetto"
+      ],
+      "skills": [
+        "./skills/lezioni-apprese"
+      ]
+    },
+    {
       "name": "lista-lavorazioni-residue",
       "author": {
         "name": "architettura-skill",
@@ -1639,6 +1887,28 @@
       ],
       "skills": [
         "./skills/manutenzione-facciate"
+      ]
+    },
+    {
+      "name": "mappa-stakeholder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Chi decide cosa e chi parla con chi",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/mappa-stakeholder",
+      "keywords": [
+        "Gestione progetto",
+        "Comunicazione",
+        "Avvio progetto"
+      ],
+      "skills": [
+        "./skills/mappa-stakeholder"
       ]
     },
     {
@@ -1705,6 +1975,114 @@
       ],
       "skills": [
         "./skills/modulo-facciata"
+      ]
+    },
+    {
+      "name": "offerta-tecnica-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Un'offerta tecnica che risponde a ciò che è chiesto, nell'ordine dei criteri",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/offerta-tecnica-builder",
+      "keywords": [
+        "Gare",
+        "Lavori pubblici",
+        "Comunicazione"
+      ],
+      "skills": [
+        "./skills/offerta-tecnica-builder"
+      ]
+    },
+    {
+      "name": "opportunita-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Ogni opportunità dalla prima voce all'esito, e quanto è costata",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/opportunita-tracker",
+      "keywords": [
+        "Studio",
+        "Gare",
+        "Strategia"
+      ],
+      "skills": [
+        "./skills/opportunita-tracker"
+      ]
+    },
+    {
+      "name": "ordine-del-giorno-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Costruisci la riunione attorno a ciò che deve essere deciso",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/ordine-del-giorno-builder",
+      "keywords": [
+        "Riunioni",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/ordine-del-giorno-builder"
+      ]
+    },
+    {
+      "name": "ore-commessa-tracker",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Ore contro compenso per fase: vedi lo sforamento finché è piccolo",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/ore-commessa-tracker",
+      "keywords": [
+        "Studio",
+        "Compensi",
+        "Gestione"
+      ],
+      "skills": [
+        "./skills/ore-commessa-tracker"
+      ]
+    },
+    {
+      "name": "organizza-cartelle",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Riordina una cartella con una tassonomia che approvi prima",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/organizza-cartelle",
+      "keywords": [
+        "Studio",
+        "Gestione documenti"
+      ],
+      "skills": [
+        "./skills/organizza-cartelle"
       ]
     },
     {
@@ -1818,6 +2196,28 @@
       ]
     },
     {
+      "name": "polizze-assicurative",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Quali polizze e garanzie servono e se coprono ciò che il contratto chiede",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/polizze-assicurative",
+      "keywords": [
+        "Rischi",
+        "Contratti",
+        "Studio"
+      ],
+      "skills": [
+        "./skills/polizze-assicurative"
+      ]
+    },
+    {
       "name": "posa-serramento",
       "author": {
         "name": "architettura-skill",
@@ -1858,6 +2258,28 @@
       ],
       "skills": [
         "./skills/pratica-antincendio"
+      ]
+    },
+    {
+      "name": "pratiche-catastali",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Quando e quali pratiche catastali servono, e in che ordine",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/pratiche-catastali",
+      "keywords": [
+        "Catasto",
+        "Titoli abilitativi",
+        "Due diligence"
+      ],
+      "skills": [
+        "./skills/pratiche-catastali"
       ]
     },
     {
@@ -2454,6 +2876,27 @@
       ]
     },
     {
+      "name": "pulizia-appunti-riunione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Da appunti grezzi a verbale con decisioni e azioni",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/pulizia-appunti-riunione",
+      "keywords": [
+        "Riunioni",
+        "Gestione progetto"
+      ],
+      "skills": [
+        "./skills/pulizia-appunti-riunione"
+      ]
+    },
+    {
       "name": "quadro-normativo-builder",
       "author": {
         "name": "architettura-skill",
@@ -2541,6 +2984,27 @@
       ]
     },
     {
+      "name": "registro-progetto",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Azioni, questioni, decisioni e rischi in un registro datato",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/registro-progetto",
+      "keywords": [
+        "Gestione progetto",
+        "Riunioni"
+      ],
+      "skills": [
+        "./skills/registro-progetto"
+      ]
+    },
+    {
       "name": "relazione-illustrativa",
       "author": {
         "name": "architettura-skill",
@@ -2582,6 +3046,28 @@
       ],
       "skills": [
         "./skills/relazione-legge-10"
+      ]
+    },
+    {
+      "name": "requisiti-gara-builder",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Servizi, referenze e requisiti per partecipare a una gara di progettazione",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/requisiti-gara-builder",
+      "keywords": [
+        "Gare",
+        "Lavori pubblici",
+        "Studio"
+      ],
+      "skills": [
+        "./skills/requisiti-gara-builder"
       ]
     },
     {
@@ -2692,6 +3178,50 @@
       ],
       "skills": [
         "./skills/revisione-capitolato"
+      ]
+    },
+    {
+      "name": "revisione-contratti-consulenti",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Verifica che i contratti dei consulenti coprano ciò che hai promesso",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-contratti-consulenti",
+      "keywords": [
+        "Contratti",
+        "Studio",
+        "Rischi"
+      ],
+      "skills": [
+        "./skills/revisione-contratti-consulenti"
+      ]
+    },
+    {
+      "name": "revisione-contratto-incarico",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Leggi un contratto del committente per ciò che sposta su di te",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/revisione-contratto-incarico",
+      "keywords": [
+        "Contratti",
+        "Studio",
+        "Rischi"
+      ],
+      "skills": [
+        "./skills/revisione-contratto-incarico"
       ]
     },
     {
@@ -3500,6 +4030,71 @@
       ],
       "skills": [
         "./skills/titoli-abilitativi-tracker"
+      ]
+    },
+    {
+      "name": "traduttore-per-committente",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Dal linguaggio tecnico a quello del committente, e ritorno",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/traduttore-per-committente",
+      "keywords": [
+        "Comunicazione",
+        "Committente"
+      ],
+      "skills": [
+        "./skills/traduttore-per-committente"
+      ]
+    },
+    {
+      "name": "valutazione-partecipazione-gara",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Decidi se partecipare a una gara prima che ti costi",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/valutazione-partecipazione-gara",
+      "keywords": [
+        "Gare",
+        "Strategia",
+        "Studio"
+      ],
+      "skills": [
+        "./skills/valutazione-partecipazione-gara"
+      ]
+    },
+    {
+      "name": "valutazione-post-occupazione",
+      "author": {
+        "name": "architettura-skill",
+        "url": "https://github.com/max3007/architettura-skill"
+      },
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Scopri come l'edificio è usato davvero, e dillo a qualcuno",
+      "category": "skill",
+      "homepage": "https://max3007.github.io/architettura-skill/#/skill/valutazione-post-occupazione",
+      "keywords": [
+        "Qualità",
+        "Sostenibilità",
+        "Committente"
+      ],
+      "skills": [
+        "./skills/valutazione-post-occupazione"
       ]
     },
     {

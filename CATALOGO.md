@@ -57,7 +57,7 @@ Titoli abilitativi, stato legittimo, PRG e vincoli, prevenzione incendi, barrier
 
 Plugin: `normativa-urbanistica@architettura-skill`
 
-### Skill (36)
+### Skill (37)
 
 | Nome | Titolo | Cosa fa |
 |---|---|---|
@@ -78,6 +78,7 @@ Plugin: `normativa-urbanistica@architettura-skill`
 | [`permesso-in-deroga-builder`](skills/permesso-in-deroga-builder) | Permesso in deroga builder | Costruisci la richiesta di deroga sui presupposti che la legge richiede |
 | [`piano-attuativo-tracker`](skills/piano-attuativo-tracker) | Piano attuativo tracker | Segui un piano attuativo dall'istanza alla convenzione e ai suoi obblighi |
 | [`pratica-antincendio`](skills/pratica-antincendio) | Pratica antincendio | Assoggettabilità DPR 151/2011, procedimento e documenti per i VVF |
+| [`pratiche-catastali`](skills/pratiche-catastali) | Pratiche catastali | Quando e quali pratiche catastali servono, e in che ordine |
 | [`profilo-normativo`](skills/profilo-normativo) | Profilo normativo | Registra una volta i limiti delle tue norme, con la fonte, e riusali |
 | [`progetto-esodo`](skills/progetto-esodo) | Progetto esodo | Verifica numero di uscite, larghezze, lunghezze d'esodo e corridoi ciechi |
 | [`progetto-parcheggi`](skills/progetto-parcheggi) | Progetto parcheggi | Organizza stalli, corsie e rampe e conta i posti rispetto alla dotazione |
@@ -215,3 +216,32 @@ Plugin: `appalto-cantiere@architettura-skill`
 Compensi (DM 17/06/2016), disciplinari d'incarico, gare, polizze, contenzioso, organizzazione dello studio e comunicazione con il committente.
 
 Plugin: `studio-professionale@architettura-skill`
+
+### Skill (24)
+
+| Nome | Titolo | Cosa fa |
+|---|---|---|
+| [`avvio-progetto`](skills/avvio-progetto) | Avvio progetto | Cosa decidere subito e cosa può aspettare, all'inizio dell'incarico |
+| [`calcolo-compenso`](skills/calcolo-compenso) | Calcolo compenso | Stima il compenso con il DM 17/06/2016 e altri metodi, ripartito per fase |
+| [`compensi-tracker`](skills/compensi-tracker) | Compensi tracker | Compenso maturato contro fatturato e incassato, fattura per fattura |
+| [`disciplinare-incarico-builder`](skills/disciplinare-incarico-builder) | Disciplinare d'incarico builder | Preventivo scritto e disciplinare d'incarico chiari su cosa è escluso |
+| [`genera-documenti`](skills/genera-documenti) | Genera documenti | Da Markdown a Word, Excel o PDF pronti da trasmettere |
+| [`gestione-contenzioso`](skills/gestione-contenzioso) | Gestione contenzioso | Trova il prossimo passo obbligato e la scadenza in una controversia |
+| [`lettura-thread`](skills/lettura-thread) | Lettura thread | Cosa è stato davvero deciso in una catena di email o messaggi |
+| [`lettura-verbali`](skills/lettura-verbali) | Lettura verbali | Leggi i verbali altrui per ciò che registrano su di te |
+| [`lezioni-apprese`](skills/lezioni-apprese) | Lezioni apprese | Registra cosa ha insegnato un progetto e rileggilo al prossimo |
+| [`mappa-stakeholder`](skills/mappa-stakeholder) | Mappa stakeholder | Chi decide cosa e chi parla con chi |
+| [`offerta-tecnica-builder`](skills/offerta-tecnica-builder) | Offerta tecnica builder | Un'offerta tecnica che risponde a ciò che è chiesto, nell'ordine dei criteri |
+| [`opportunita-tracker`](skills/opportunita-tracker) | Opportunità tracker | Ogni opportunità dalla prima voce all'esito, e quanto è costata |
+| [`ordine-del-giorno-builder`](skills/ordine-del-giorno-builder) | Ordine del giorno builder | Costruisci la riunione attorno a ciò che deve essere deciso |
+| [`ore-commessa-tracker`](skills/ore-commessa-tracker) | Ore commessa tracker | Ore contro compenso per fase: vedi lo sforamento finché è piccolo |
+| [`organizza-cartelle`](skills/organizza-cartelle) | Organizza cartelle | Riordina una cartella con una tassonomia che approvi prima |
+| [`polizze-assicurative`](skills/polizze-assicurative) | Polizze assicurative | Quali polizze e garanzie servono e se coprono ciò che il contratto chiede |
+| [`pulizia-appunti-riunione`](skills/pulizia-appunti-riunione) | Pulizia appunti riunione | Da appunti grezzi a verbale con decisioni e azioni |
+| [`registro-progetto`](skills/registro-progetto) | Registro di progetto | Azioni, questioni, decisioni e rischi in un registro datato |
+| [`requisiti-gara-builder`](skills/requisiti-gara-builder) | Requisiti gara builder | Servizi, referenze e requisiti per partecipare a una gara di progettazione |
+| [`revisione-contratti-consulenti`](skills/revisione-contratti-consulenti) | Revisione contratti consulenti | Verifica che i contratti dei consulenti coprano ciò che hai promesso |
+| [`revisione-contratto-incarico`](skills/revisione-contratto-incarico) | Revisione contratto d'incarico | Leggi un contratto del committente per ciò che sposta su di te |
+| [`traduttore-per-committente`](skills/traduttore-per-committente) | Traduttore per il committente | Dal linguaggio tecnico a quello del committente, e ritorno |
+| [`valutazione-partecipazione-gara`](skills/valutazione-partecipazione-gara) | Valutazione partecipazione gara | Decidi se partecipare a una gara prima che ti costi |
+| [`valutazione-post-occupazione`](skills/valutazione-post-occupazione) | Valutazione post-occupazione | Scopri come l'edificio è usato davvero, e dillo a qualcuno |
